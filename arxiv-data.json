@@ -416,6 +416,61 @@
   },
   {
     "authors": [
+      "Stavros Anangou",
+      "Christoph Salge"
+    ],
+    "categories": [],
+    "field": "AI Ethics",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-11",
+    "publishedAt": "2026-11-30T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "大規模言語モデル（LLM）などのAIシステムが制度の中に組み込まれると、個々の振る舞いだけでは集団として何をするかを説明できなくなる。政治ボットが選挙に影響したり、価格設定アルゴリズムが暗黙に共謀したりする例がそれである。規範はAIと人間-AI集団の創発的な振る舞いを理解し制御する鍵だが、既存の定義はこの課題に適していない。Westraら（2024）が動物について論じたように、従来の定義は共有された意図性や高度な信念帰属といった人間的な規範心理を前提としているため、AIに適用すると人間的な認知が生む規範だけを探すことになり、異なる経路で生じる規範的な過程を見逃してしまう。<br><br>本論文は認知に依存しない行動主義的な定義を提案し、個々の心理的能力ではなく集団レベルの規則性の中に規範を探す。比較研究にならい、規則性が規範的であるのはそれが社会的に維持されている場合に限るとし、社会的維持を3つの測定可能な性質――最小限の社会的相互作用（情報の流れ）、利害、そしてその利害に影響を与える手段――として操作化する。さらに多重均衡の基準を加え、類似の条件下で異なるコミュニティが異なる安定した規則性に収束しうることを、規範に特徴的な任意性の表れとして捉える。この定義から、任意のマルチエージェントシステムで実行できる3つのテストが導かれる。<br><br>2件のLLMケーススタディへの適用から、現在の研究はLLMに人間的な心理を求めるか、エージェントに利害を明示的に与えるかのいずれかであり、LLM自身がもたらす利害を明らかにできないと論じる。そこでまず規範的な規則性を行動的に検出し、次に学習を通じて受け継がれた模倣的な利害を含め、その背後のメカニズムを調べる二段階のアプローチを提案する。出典：arXiv",
+    "timestamp": 1795996800000,
+    "title": "In Search of Machine Normativity: Towards an Approach to Study Normativity in Large Language Models",
+    "titleJa": "機械の規範性を探る――大規模言語モデルにおける規範の研究へのアプローチ",
+    "url": "https://arxiv.org/abs/2611.41836"
+  },
+  {
+    "authors": [
+      "Ben Krause"
+    ],
+    "categories": [],
+    "field": "Language Models",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-11",
+    "publishedAt": "2026-11-30T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "1770億パラメータの言語モデルを100万トークンの文脈で、RAM 12GBのスマートフォン上で動かす「Millie 2」が提案された。その長さでは圧縮した重みと注意データが69.5GBを占める。iPhone 18 Proでは短い文脈で毎秒14.1トークン、100万トークンの文書への回答時でも毎秒9.9トークンを生成する。<br><br>仕組みは、層が使うエキスパートを予測して重みをストリーミングし、すでにRAMにあるエキスパートを優先する方式と、Residency-Biased Attention（RBA）と呼ばれるストリーミング注意機構である。RBAは先行する層の状態で全履歴のコンパクトな索引を評価し、キーと値がRAMにあるブロックを優遇する。不足するブロックは先行層の計算中に取得し、目的の層は選択されたブロックのトークンごとのキーと値で注意を計算する。<br><br>品質回復のため圧縮重みは固定し、共有スケールだけを携帯電話上のエキスパート選択制約のもとで学習した結果、推論・コーディング・指示追従・エージェントの各ベンチマークで元のモデルに近い性能を示した。ブラウザやAndroidのエージェントでも携帯電話上の推論で評価した。重みと注意履歴の合計がRAMを大幅に超えても、長文脈の大規模言語モデルを携帯電話で実用的に動かせることが示された。出典：arXiv",
+    "timestamp": 1795996800000,
+    "title": "Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context",
+    "titleJa": "Millie 2――1770億パラメータの言語モデルを100万トークンの文脈でスマートフォン上で動かす",
+    "url": "https://arxiv.org/abs/2611.41874"
+  },
+  {
+    "authors": [
+      "Chenchen Jing",
+      "Hongli Guo",
+      "Huarong Jia",
+      "Tianwei Bai",
+      "Che Sun",
+      "Yang Liu",
+      "Chunhua Shen"
+    ],
+    "categories": [],
+    "field": "AI Safety",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-11",
+    "publishedAt": "2026-11-30T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "マルチモーダル大規模言語モデル（MLLM）は強い視覚言語推論能力をもつ一方、微妙なクロスモーダルの手がかりを突くジェイルブレイク攻撃に脆弱である。有害データは少なく急速に変化するため、既知のパターンで学習した検出器は汎化しにくい。本論文はマルチモーダル・ジェイルブレイク検出を自己教師ありの逸脱モデリングとして定式化し、良性データのみから汎化可能な逸脱シグナルを学習する「SelfGuard」を提案した。<br><br>SelfGuardは良性のマルチモーダルな規則性をモデル化し、制御された疑似有害な逸脱によって構造化された違反をスコア化する。疑似有害サンプルは、クロスモーダルな意味的不整合、形式の操作、意味的な毒性という3つの代表的な手がかりを狙った変換で合成し、不整合の識別、再構成に基づく毒性のモデル化、対照的な形式のモデル化というマルチタスクの自己教師あり学習で補完的な逸脱統計を学習する。推論時はタスクごとの逸脱スコアを集約して多視点の逸脱推定を行う。<br><br>複数のベンチマークでの広範な実験により有効性が示された。コードが公開されている。出典：arXiv",
+    "timestamp": 1795996800000,
+    "title": "SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection",
+    "titleJa": "SelfGuard――自己教師ありの逸脱モデリングによるマルチモーダル・ジェイルブレイク検出",
+    "url": "https://arxiv.org/abs/2611.41910"
+  },
+  {
+    "authors": [
       "Jean-Sébastien Vayre"
     ],
     "categories": [],
@@ -620,6 +675,29 @@
     "title": "Space and Time in Human Construals of AI",
     "titleJa": "人間はAIをどう空間・時間の中に位置づけるか",
     "url": "https://arxiv.org/abs/2611.38839v1"
+  },
+  {
+    "authors": [
+      "Zongru Wu",
+      "Hongbo Qiu",
+      "Yi Ren",
+      "Bobo Li",
+      "Tianjie Ju",
+      "Kelvin J. L. Koa",
+      "Wynne Hsu",
+      "Mong Li Lee"
+    ],
+    "categories": [],
+    "field": "Agent Systems",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-11",
+    "publishedAt": "2026-11-28T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "人工エージェントは複雑な実世界タスクを解決できるようになったが、配備後はほぼ固定されたままであり、動的で開放的な環境での適用が限られている。生涯にわたるシステムに求められる継続的な適応には、エージェント進化へのパラダイムシフトが必要である。エージェントの適応は近年のものと見られがちだが、実際には人手による保守に頼る初期のチャットボットまで数十年さかのぼる。既存の進化手法は、適応の管理と監督の獲得における自律性や、最適化する構成要素の範囲が異なり、統一的な枠組みが求められていた。<br><br>本論文は進化的戦略によってエージェント進化を形式化し、継続的な適応の編成方法を特徴づける。この形式化に基づき、エージェント進化を進化的自律性・監督の自律性・最適化の範囲と協調という3次元に沿って、人手による保守から再帰的なメタ進化までの5段階のスペクトルに整理する。この枠組みに基礎づけて、段階4のメタ認知的自己進化を狙うプロトタイプ「Metacognitive Unison Self-Evolution（MUSE）」を提案する。MUSEは、（i）いつ進化するかを決め、能力の不足を診断し、最適化の要求を振り分けるメタ認知的ゲーティング、（ii）相互作用の証拠から補完的なタスクと報酬を構築する相互作用基盤の自己監督、（iii）パラメトリックな中核と記号的な資産にわたる要素内改良と要素間同期を組み合わせた協調的な構成要素進化、という3つの仕組みからなる。<br><br>APPWorldでの実験によりこれらの仕組みの実用的な実現可能性が支持され、構成要素の比較、監督の監査、複数ラウンドの分析によって、能力向上と進化の効率への寄与が特徴づけられた。出典：arXiv",
+    "timestamp": 1795824000000,
+    "title": "Metacognitive Unison Self-Evolution",
+    "titleJa": "メタ認知的ユニゾン自己進化――エージェントの継続的適応のための統一枠組み",
+    "url": "https://arxiv.org/abs/2611.38731"
   },
   {
     "authors": [
@@ -1577,94 +1655,5 @@
     "title": "SAVE-WAM: Speculative Action Verification with Environment Feedback for Asynchronous World-Action Models",
     "titleJa": "SAVE-WAM――非同期ワールド・アクションモデルのための環境フィードバック付き投機的行動検証",
     "url": "https://arxiv.org/abs/2611.36361"
-  },
-  {
-    "authors": [
-      "Sumukh Shrote",
-      "Shenbagaraj Kannapiran",
-      "Eric Eaton",
-      "Camillo Jose Taylor"
-    ],
-    "categories": [
-      "cs.RO"
-    ],
-    "field": "arXiv",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-25T18:57:52Z",
-    "source": "arXiv",
-    "summaryHtml": "視覚言語モデル（VLM）はロボットが対象物の確認やナビゲーションを行うのを助け、持続的な記憶は現場での冗長な探索を減らす。だが記憶はいつまで行動の指針であり続けるべきか。繰り返し対象が見つからないことは、記憶が古くなった証拠にも見える。著者らは、VLMによる知覚のもとではこの証拠が曖昧でありうることを実験で示した。Boston DynamicsのSpotに4台の固定カメラと持続的な時空間視覚記憶を搭載し、対象・視点・言語クエリ・再訪を変えて否定的検証の振る舞いを測った。<br><br>偽陰性率は対象によって大きく異なり、近傍での再訪は同じ検出結果を再現することが多く、対象が存在する場合と除去した場合で同一の見逃し履歴になることもあった。この曖昧さは、観測の幾何条件を変えても、同一性を保ったクエリの言い換えでも、以前に確認済みの対象画像で条件づけても残った。著者らは、相関する見逃しを二重に数えない依存性認識型の可逆的な記憶更新機構を導入し、裏づけのない記憶を直接のナビゲーション目標として使わないようにした。後の肯定的証拠があれば記憶の利用は復活する。<br><br>条件を揃えた3つの実ロボットによる意思決定場面では、エピソード局所的なベースラインは毎回古い記憶を目標に選んだのに対し、提案手法は3回とも意味的フロンティアを選んだ。移動中の再検証で対象を確認し、新しい記憶へ昇格させる試行も補完的に行われた。検出失敗を対象の不在と解釈するのではなく、記憶の「行動可能性」を見直すべきだという提案である。出典：arXiv",
-    "timestamp": 1795633072000,
-    "title": "Memory Is Not Ground Truth: Revising Navigation Authority under Unreliable VLM Evidence for Persistent Semantic Navigation",
-    "titleJa": "記憶は正解ではない――信頼できないVLMの証拠のもとでナビゲーションの権威を見直す",
-    "url": "https://arxiv.org/abs/2611.34915"
-  },
-  {
-    "authors": [
-      "Agelos Kratimenos",
-      "Kostas Daniilidis",
-      "Evangelos Chatzipantazis"
-    ],
-    "categories": [
-      "cs.RO",
-      "cs.CV"
-    ],
-    "field": "cs.RO",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-25T18:57:29Z",
-    "source": "arXiv",
-    "summaryHtml": "視覚言語行動モデル（VLA）は有能な低レベル制御器だが、物体の行き先を学習時の配置に結び付けており、物体が動かされたり障害物があると誤った場所に運んだり衝突したりする。新しい配置へのファインチューニングは配置ごとにロボットデータを要し、既習の技能を損なう。CairnはVLAを凍結したまま、把持した物体の学習済み3D軌道に沿ってテスト時に操縦する手法である。<br><br>小さな事前分布モデルが場面と把持物体の点群、把持時の姿勢、指示を読み、障害物を回避し隙間に合わせて向きを変えるSE(3)軌道を解放までサンプリングする。事前分布とVLAは双方向フィードバックのある階層プランナをなし、VLAの意図する動きが軌道を選び・整形し、選ばれた軌道がVLAのデノイジングを導く。予測された行動は把持を介して物体姿勢に写像され、次のウェイポイントへ引き寄せられる一方、VLAの重みは変更されない。<br><br>物体をずらし障害物を置いた1941のLIBERO場面で、凍結したπ0.5の成功率は24.5%から95.1%へ上昇し、学習配置でファインチューニングしたπ0.5をも上回った。標準LIBEROの性能は損なわれなかった。第三者ベンチマークLIBERO-PROでは27.3%から38.0%へ、操縦したエピソードでは54.4%から81.1%へ上昇した。実機Frankaではシミュレーションのみで学習した事前分布でも障害物を回避し、到達限界の配置に成功した。出典：arXiv",
-    "timestamp": 1795633049000,
-    "title": "Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs",
-    "titleJa": "Cairn――凍結した視覚言語行動モデルを物体中心の3D軌道事前分布で操る",
-    "url": "https://arxiv.org/abs/2611.34914"
-  },
-  {
-    "authors": [
-      "Tianru Zhang",
-      "Mayank Nautiyal",
-      "Hugo Eidmann",
-      "Prashant Singh",
-      "Ekta Vats"
-    ],
-    "categories": [
-      "cs.CV"
-    ],
-    "field": "cs.CV",
-    "genre": "Vision / Multimodal",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-25T18:53:10Z",
-    "source": "arXiv",
-    "summaryHtml": "長尺動画をマルチモーダル大規模言語モデル（MLLM）で処理するコストは大きく、情報量の多いフレーム選択が動画理解の精度に直結する。従来の均等サンプリングは重要フレームを見逃しやすく、近年の学習不要な選択手法は画像テキスト整合（ITA）スコアでフレームを選ぶが、ITAの順位は下流精度との相関が弱く、40%超の設問では負の相関すら示した。一方、MLLM内部のyes/no判断ははるかに強い信号だった。<br><br>ProbFaSは学習・ラベル不要の確率的パイプラインで両信号を融合する。密なITAスコアを安価で偏りのある測定、疎なMLLM判断を正確で高コストな測定とみなし、多忠実度ガウス過程（co-kriging）で全フレームの関連度を較正する。時間的determinantal point processが関連度のピークを捉えつつ時間的カバレッジを保ってフレームを選ぶ。<br><br>Video-MME、MLVU、LongVideoBenchで、14の最先端学習不要セレクタと均等サンプリングの中で15設定中13設定で最も高精度となり、最強のベースラインを最大3.1ポイント上回った。MLVUとLongVideoBenchでは32フレームで、128フレームの最強ベースラインや最大768フレームの均等サンプリングに匹敵・凌駕した。出典：arXiv",
-    "timestamp": 1795632790000,
-    "title": "ProbFaS: Probabilistic Video Frame Selection for MLLMs via Multi-Fidelity Calibration",
-    "titleJa": "ProbFaS――多忠実度キャリブレーションによるマルチモーダルLLM向け確率的動画フレーム選択",
-    "url": "https://arxiv.org/abs/2611.34903"
-  },
-  {
-    "authors": [
-      "Insup Lee",
-      "Hojin Jeon",
-      "Sunguk Shin",
-      "Seoungbin Bae",
-      "Taekwan Kim",
-      "Jinwoo Shin",
-      "Dongsu Han"
-    ],
-    "categories": [
-      "cs.RO",
-      "cs.AI"
-    ],
-    "field": "arXiv",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-25T18:30:43Z",
-    "source": "arXiv",
-    "summaryHtml": "視覚言語行動（VLA）ポリシーは人間の実演の遅さをそのまま引き継ぐため、微調整の前に実演を加速すれば、実行時に速度選択モジュールを追加せずに高速なポリシーが得られる。既存のオフライン加速は、精密さを要しない区間を特定して固定の加速率を割り当てるものだった。しかし同じ区間内でも、定常的な動きに適した加速率が、精密な位置合わせの場面では高すぎる場合がある。RePaceは、実演の各部分をどれだけ加速するかを推論で決めるオフラインの枠組みである。<br><br>同じ記録された動きについて、候補となる各加速率が系列をどれだけ短縮するか、また学習に使う観測・行動ペアがどう変わるかを測る。タスク指示を与えられた事前学習済み言語モデルが、連続するウィンドウの視覚的文脈と元の動きから、候補の再タイミング効果を解釈し、エピソード全体の加速プロファイルを選択する。<br><br>LIBEROとRoboCasa-Kitchenでの実験では、RePaceはタスク実行効率の全体でベースラインを上回った。Franka Research 3アームを用いた3タスクすべてで、成功率は加速ベースラインと同等以上を保ちつつ、成功した試行をより速く完了した。実演の速度設計を推論に委ねることで、精度と速度の両立を図った研究である。出典：arXiv",
-    "timestamp": 1795631443000,
-    "title": "RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies",
-    "titleJa": "RePace――実演の加速を推論で決め、視覚言語行動ポリシーを高速化する",
-    "url": "https://arxiv.org/abs/2611.34864"
   }
 ]
