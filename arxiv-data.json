@@ -246,6 +246,113 @@
   },
   {
     "authors": [
+      "Chi-Chih Chang",
+      "Chien-Yu Lin",
+      "Yahya Emara",
+      "Ziang Song",
+      "Zihao Lin",
+      "Xilai Dai",
+      "Xuan Kelvin Zou",
+      "Kai-Chiang Wu",
+      "Carole-Jean Wu",
+      "Yang Song",
+      "Qifan Wang",
+      "Ziheng Jiang",
+      "Mohamed S. Abdelfattah"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "大規模言語モデルの応答では、共有プレフィックスの計算済み状態を再利用することで冗長なプリフィル計算を省き、初回トークンまでの時間を短縮できる。だが文脈長と再利用可能なプレフィックスが増えると、限られたキャッシュ容量では追い出しと高コストな再計算が避けられず、保存効率が重要になる。さらに近年のハイブリッドアーキテクチャはKVキャッシュに加えて回帰型やスライディングウィンドウの状態も持つため、圧縮策はモデル構造や作業負荷、再構成コストを踏まえる必要があった。<br><br>本研究は、プレフィックスキャッシュの圧縮・再構成プログラムを自動で発見するエージェント型フレームワークAutoCacheを提案する。モデル、データセット、精度目標を与えると、圧縮手法の広大な組合せ空間を探索し、効果的な圧縮レシピを構成したり、既存手法を改良したり、データやモデル構造に特有の圧縮機会を発見したりする。32K文脈のRULERベンチマークでは、Qwen3.5-9BでKVキャッシュ291.1倍の圧縮を達成し、最強の比較手法の16.0倍を大きく上回った。<br><br>分解、量子化、エントロピー符号化、重要度の高いキャッシュ項目の保護を組み合わせることで、手作業では設計しにくい圧縮を実現した。さらにKVキャッシュを超えてハイブリッドモデルの回帰状態にも拡張し、未活用だった低ランク構造を発見してキャッシュ全体のメモリを222.6倍圧縮した。モデル構造と作業負荷に合わせた圧縮アルゴリズムの自動発見が、LLMサービングの大幅な省メモリ化につながるとしている。出典：arXiv",
+    "timestamp": 1796169600000,
+    "title": "AutoCache: Agentic Search for LLM Prefix Cache Compression",
+    "titleJa": "エージェントが探すLLMプレフィックスキャッシュ圧縮――KVキャッシュ291倍圧縮を自動発見する手法",
+    "url": "https://arxiv.org/abs/2612.03651v1"
+  },
+  {
+    "authors": [
+      "Kaihua Tang",
+      "Ziqing Xia",
+      "Ruijie Rao",
+      "Jinggang Zhuo",
+      "Xindong Ding",
+      "Ling Fan",
+      "Xian-Sheng Hua"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "大規模言語モデルは自由度の高い課題で似通った出力を繰り返しがちで、アイデア探索の支えになりにくい。モデル規模を大きくしても出力の多様性は改善せず、創造性は従来のスケーリング則とは別の能力次元だと考えられる。既存手法は高温サンプリングによるトークン単位の無秩序な乱数や、モデル自身から採った離散的な概念プロンプトに頼り、支配的な生成様式を超えた新しい振る舞いには届かなかった。<br><br>本研究は、離散的なプロンプト空間ではなく連続的な行動概念空間を探索する探索的デコーディングを提案する。モデルの概念条件付き振る舞いをソフトプロンプトの原型へ蒸留し、ベクトル空間の外挿で新しい行動方向を合成する。ソフトプロンプトに触れられないクローズドモデル向けには、探索したソフトプロンプトをテキストの代理物で移す文脈内変種も用意した。<br><br>製品設計、ペルソナに基づく応答生成、広告作成を扱う3つの多言語ベンチマークを構築し、妥当性を意識した評価手順とともに検証したところ、オープンソースとクローズドの両モデルで出力の多様性と有用性が一貫して向上した。行動空間の探索が、パラメータの拡大を補う自由な生成知能の枠組みになるとしている。出典：arXiv",
+    "timestamp": 1796169600000,
+    "title": "Exploratory Decoding: Navigating Continuous Behavioral Spaces for Diverse Open-Ended LLM Generation",
+    "titleJa": "探索的デコーディング――行動空間の探索でLLMの多様な生成を広げる手法",
+    "url": "https://arxiv.org/abs/2612.03587v1"
+  },
+  {
+    "authors": [
+      "Zhengqiang Zhang",
+      "Qiaosi Yi",
+      "Lingchen Sun",
+      "Xiangtao Kong",
+      "Rongyuan Wu",
+      "Lei Zhang"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "複数のツールを操るテキスト画像生成エージェントが注目されているが、手作りのツール連鎖に依存するため、反復が遅く設計空間も狭く、性能は最適とは言えなかった。本研究は、テキスト画像生成エージェントを実行可能プログラムとして表し、最小の種から自動で進化させるメタエージェントの枠組みCode-as-Agentを提案する。<br><br>1回の画像生成呼び出しだけを含むプログラムから始め、メタエージェントが限界を診断し、コードを改訂し、改訂版を評価する診断・改訂・評価のループを繰り返す。固定したツール連鎖ではなくプログラム空間で操作するため、エージェントの機能と制御フローを同時に進化させ、可能な設計の幅を大きく広げられる。進化したプログラムはそのまま展開時のエージェントとして働く。<br><br>実験では、進化したエージェントは手作業で設計したワークフローを上回り、複数のテキスト画像生成エージェントのベンチマークで最先端の性能を達成した。手作り設計とはかなり異なるワークフロー構造や機能モジュールも現れ、プログラム空間での進化が手作業の範囲を超えた有用なエージェント設計を発見できることが示されたとしている。出典：arXiv",
+    "timestamp": 1796169600000,
+    "title": "Code-as-Agent: A Meta-Agent Automatically Evolving T2I Agents as Executable Programs",
+    "titleJa": "コード即エージェント――メタエージェントが画像生成エージェントを実行可能プログラムとして進化させる",
+    "url": "https://arxiv.org/abs/2612.03558v1"
+  },
+  {
+    "authors": [
+      "Jeremy Canale",
+      "Fabien Soulis"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "モデルコンテキストプロトコルでつながった自律コーディングエージェントは、シェルの起動、テスト実行、設定ファイルの編集、ネットワーク接続を日常的に行うため、通常のソフトウェア開発がエンドポイント検知ツールには侵入後の活動に見えてしまう。本研究は、エージェント経由の侵害を定式化し、境界を越える攻撃と、認可された範囲内の意味的な攻撃を区別した。<br><br>提案するLotAGuardは、LinuxのeBPFとWindowsのSysmon/ETWを用いたミリ秒未満の横断層ランタイム監視である。MCPのツール呼び出しとOSのプロセスツリーを結び付ける因果帰属、永続的なルールファイルの差分系譜追跡、課題単位の評価という3つの仕組みを備える。AgentDojoとInjecAgentのベンチマークでは、境界を越える攻撃を16件中16件検出し、誤検知はゼロだった。<br><br>一方、認可範囲内の意味的な編集は設計上OSの監視対象外とした。SWE-bench Verifiedの100課題では、ブロックする誤検知はゼロで、追加確認の発生は1％、14日間の常駐状態は15KB未満に収まった。署名型EDRや全体グラフの来歴追跡、引数だけの防御を上回り、セッションをまたぐ流れの制御とコード差分レビューが必要な領域も示したとしている。出典：arXiv",
+    "timestamp": 1796169600000,
+    "title": "Living-off-the-Agent: Enforcing MCP-to-Kernel Capability Boundaries",
+    "titleJa": "エージェント経由の攻撃に境界を――MCPとカーネルの能力境界を強制する監視手法",
+    "url": "https://arxiv.org/abs/2612.03557v1"
+  },
+  {
+    "authors": [
+      "Zhenyu He",
+      "Xihao Piao",
+      "Lingwei Zhu",
+      "Zheng Chen"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "エージェント主導のバイオインフォマティクスでは、科学的な問いに合った分析選択と、意図した分析を保つ修正行動が信頼性の鍵になる。だが課題全体のスコアだけでは、意思決定のどこが失敗したのかは分からない。本研究は、66の公開Snakemakeワークフローから作った290件の人間レビュー済み事例で、ワークフロー選択と失敗回復を評価するVerioBenchを導入した。<br><br>固定された文脈で意思決定を試し、正解は伏せたまま評価したところ、5つのエージェント構成はいずれも、選択課題でレビュー済みワークフローを半数以上特定できなかった。初回の呼び出し誤りの多くは上位5件の外にあった。回復では、10件に1件だけがレビュー済みの診断または対処と一致した。一方、Verioを用いた121課題の別コホートでは97課題が提出目標を達成し、92課題が課題全体の基準を満たした。<br><br>不合格23件のうち18件は目標達成の前に生じており、評価により意思決定の失敗と実行上の障壁や採点規則の不一致を区別できた。エージェントの科学的判断を測る物差しとして、選択と回復を分けて評価する枠組みを示したとしている。出典：arXiv",
+    "timestamp": 1796169600000,
+    "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
+    "titleJa": "エージェント主導バイオインフォマティクスの意思決定を可視化する――VerioBenchによる選択と回復の評価",
+    "url": "https://arxiv.org/abs/2612.03627v1"
+  },
+  {
+    "authors": [
       "Lihui Cai",
       "Zhelun Cheng",
       "Yujie Li",
@@ -1526,101 +1633,5 @@
     "title": "MExAS: Measuring Exhaustive Agentic Search",
     "titleJa": "網羅的なエージェント検索を測る――ベンチマークMExAS",
     "url": "https://arxiv.org/abs/2611.41869"
-  },
-  {
-    "authors": [
-      "Jiashuo Sun",
-      "Xueqiang Xu",
-      "Hao Zhang",
-      "Chengsong Huang",
-      "Shaokun Zhang",
-      "Yixuan Xie",
-      "Heng Wang",
-      "Pengcheng Jiang"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-30T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "オンポリシー自己蒸留（OPSD）は、特権情報を伴う学習問題でモデル自身の出力を教師する手法だが、学習価値はモデルごとに変わるため、有効な問題対の選定が難しい。本研究は、データを一切使わず、モデル自身が合成者となって問題を書く「On-Policy Self-Evolution（OPSE）」を提案する。<br><br>モデルは、解法者として見落としがちな戦略をめぐる問題を合成し、各戦略を教師だけが見るヒントとして表現する。合成者のGRPO報酬は、ヒントがモデルの多数派回答を保ちつつ完了率を高める場合にのみ、ヒントによる教師と生徒の乖離に応じて大きくなる。各ラウンドでは、生徒の回答初期における乖離が最も小さい問題・ヒント対で蒸留し、更新された生徒が次のラウンドの出発点となる。<br><br>3つのモデルファミリーと4つの数学ベンチマークで、1ラウンドで平均精度が1.5〜3.3ポイント向上し、ゼロデータのベースライン（最大0.7）や厳選データでのOPSD・GRPO（0.3）を上回った。Qwen3-4Bは学習前55.7%から1ラウンド後59.0%、3ラウンド後62.6%に達した。出典：Hugging Face Papers",
-    "timestamp": 1795996800000,
-    "title": "Zero-Data On-Policy Self-Evolution of Large Language Models",
-    "titleJa": "データゼロのオンポリシー自己進化――大規模言語モデルの自己生成による学習",
-    "url": "https://arxiv.org/abs/2612.00577"
-  },
-  {
-    "authors": [
-      "Chengxing Xie",
-      "Deyao Hong",
-      "Erle Zhu",
-      "Mingyu Su",
-      "Tongkai Yang",
-      "Hongning Wang"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-30T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "LLMエージェントは、思考中に環境が変わらない安定した作業空間で評価されることが多いが、実世界のタスクでは動的な環境とのリアルタイムな知覚と相互作用が求められる。本研究は、Minecraft上に構築した、長時間・視覚型エージェントのためのリアルタイム・オープンワールドベンチマーク「LiveCraft」を提案する。<br><br>エンダードラゴン討伐へ至る8つのサバイバルステージと連続するメインライン、70のコミュニティマップからなる。基本設定のScreen-RTでは、エージェントはスクリーンショットとキーボード・マウス操作だけで、進行し続ける世界の中でタスクをこなす。進捗はゲームの世界状態から直接検証される。<br><br>Claude CodeやCodexを基盤とする4つの最先端エージェントを評価した結果、最も成績の良いClaude Opus 5.5でもステージ平均30.3点、Liteマップ10.8点（100点満点）にとどまった。スクリーンショットや操作をツール呼び出しに置き換えるとスコアは1.7〜2.7倍に上がり、現在のエージェントには長時間の視覚的・リアルタイム相互作用に大きな改善余地があることが示された。出典：Hugging Face Papers",
-    "timestamp": 1795996800000,
-    "title": "LiveCraft: Benchmarking Long-Horizon Visual Agents in Real-Time Open Worlds",
-    "titleJa": "LiveCraft――リアルタイム・オープンワールドにおける長時間視覚エージェントのベンチマーク",
-    "url": "https://arxiv.org/abs/2611.40397"
-  },
-  {
-    "authors": [
-      "Jiwook Kim",
-      "Jinwoo Lee",
-      "Byunghyun Jeon",
-      "Hyunjung Shim"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-30T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "オンポリシー自己蒸留（OPSD）はモデル自身を教師としてトークンレベルの監督で事後学習する手法だが、モデルが教師になれるのは人間のアノテーションによる特権情報がある場合に限られる。動画のアノテーションは高コストで学習前に固定されるため、生徒はすでに正解できる問題で学習を続けてしまう。<br><br>本研究はマルチモーダル大規模言語モデル（MLLM）が学習の各ステップで生動画にアノテーションを付けるオンライン生成ループMLLM-as-an-Annotatorを提案する。MLLMアノテーターが質問・擬似回答・特権情報を生成して人間のアノテーションを置き換え、生徒は生成されたアノテーションで学習し、アノテーターは生徒からのフィードバックで学習するという閉ループを形成する。<br><br>人間のアノテーションなしで、Qwen3-VL-4Bは10の動画ベンチマークで平均3.7ポイント向上し、全ベンチマークで最良となった。人間アノテーションで学習したOPSDも上回った。動画の事後学習用アノテーションは事前に集めるのではなく学習中に学べることが示された。出典：Hugging Face Papers",
-    "timestamp": 1795996800000,
-    "title": "MLLM-as-an-Annotator: Online Video Annotation for On-Policy Self Distillation",
-    "titleJa": "MLLM-as-an-Annotator――動画アノテーションを学習中に生成し自己蒸留を回す",
-    "url": "https://arxiv.org/abs/2611.40814"
-  },
-  {
-    "authors": [
-      "Jean-Sébastien Vayre"
-    ],
-    "categories": [],
-    "field": "OSF Preprints",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-29T00:00:00Z",
-    "source": "OSF Preprints",
-    "summaryHtml": "大規模言語モデルの発展により、機械の知能と意識をめぐる長年の論争が再燃している。本論文はAIを認知の科学的モデリングの企てとして歴史的・認識論的に検討し、知能と意識がどのように構成され、測定され、認識されるのかを、認知科学と社会科学の知見を引きながら問い直す。AIの達成を、大規模言語モデルにおける知的能力や意識関連機能の研究と結びつけて位置づける。<br><br>探究を導くのは四つの命題である。第一に、知能と意識の一定の側面は二重の人工性をもつ。社会文化的・技術的環境のなかで部分的に構成されることと、その評価・認識のための道具や基準が人工的であることの両方である。第二に、認知的複雑さは内的メカニズム・学習・環境の関係から理解すべきである。第三に、共有の概念・記述子・演算子により、自然・集合・人工の認知能力を、メカニズムを混同したり主観的経験を前提したりせずに比較できる。第四に、自然認知の人工的モデリングと、機械が獲得した能力の科学的探究は互いに知らせ合う。<br><br>目指すのは、認知科学と社会科学を統合し、比較的で累積的な「知識の科学」を築くことである。その科学が、AIシステムをよりよく理解し、説明し、評価し、制御する助けになる。出典：OSF Preprints",
-    "timestamp": 1795910400000,
-    "title": "Intelligence and Consciousness in Artificial Intelligence: Foundations and Extensions of an Interdisciplinary Science of Knowledge",
-    "titleJa": "AIにおける知能と意識――知識の学際的科学の基礎と展開",
-    "url": "https://doi.org/10.31234/osf.io/v2n47"
-  },
-  {
-    "authors": [
-      "Jonathan Appel",
-      "Dohee Kim-Appel"
-    ],
-    "categories": [],
-    "field": "OSF Preprints",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-11",
-    "publishedAt": "2026-11-29T00:00:00Z",
-    "source": "OSF Preprints",
-    "summaryHtml": "生成AIは人々の学び方と働き方を大きく変える。本論文は「ヒューマン・ファースト」の哲学のもと、AIが当面代替しにくい人間の資質や属性の成長を促す概念として「人間知性（HQ）」を提案する。心理学的・教育学的基盤に立ち、HQは分析的推論、感情知性、対人理解、倫理的推論、創造性などの人間の能力を含む。さらに、認知能力を高めるためにAIをいつ・どう使うかを見極める判断力もHQの一部だ。<br><br>著者らが示す「アペルAI利用連続体」は、AI不使用、軽微な強化、認知的拡張、認知的オフロード、認知的降伏という5つの関わり方を区別する。とりわけ重要なのは、人の発達を促しうる認知的拡張と、認知的責任を手放す認知的降伏の違いだ。「認知的責任の境界（CRB）」は、認知活動の委譲が人の発達に有害になり、場合によっては非倫理的になる時点を定義する。<br><br>「認知的オーナーシップ」とは、外部の支援の有無にかかわらず、人が自分の判断や知識を説明し擁護できる度合いを指す。「認知的責任のゴルディロックス・ゾーン」は、理解を深めるのに必要な認知活動へ人を向かわせる適切な支援量を示す。HQを多次元の心理構成概念として作成・検証する可能性や、教育・心理アセスメント・実践での活用、教育・職場での能力発達度を測る「人間基盤発達アセスメント（HGDA）」も検討される。出典：OSF Preprints",
-    "timestamp": 1795910400000,
-    "title": "Human Intelligence (HQ) in the Age of Generative AI: A “Human First” Psychological Framework for Agency, Development, and Cognitive Responsibility",
-    "titleJa": "生成AI時代の人間知性（HQ）：主体性・発達・認知的責任のための「ヒューマン・ファースト」枠組み",
-    "url": "https://osf.io/preprints/psyarxiv/a39qz_v3/"
   }
 ]
