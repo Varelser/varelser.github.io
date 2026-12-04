@@ -575,6 +575,68 @@
   },
   {
     "authors": [
+      "Abduljalil Radman",
+      "Iram Fatima Aulakh",
+      "Ines Riahi",
+      "Zixin Guo",
+      "Jorma Laaksonen"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "正答だけでは、マルチモーダル大規模言語モデルが予測を支える音声映像の根拠を本当に捉えているかは分からない。本研究は、時間的な根拠づけと回答予測の両方を明示的に教師するデータセット「PunctumOmni」と、人手で査読したベンチマーク「PunctumOmni-Bench」を提案する。データセットはすべてオープンウェイトモデルだけで構築された。<br><br>PunctumOmniでQwen2.5-Omni、Qwen3-Omni、MiniCPM-o-4.5を教師あり微調整し、Qwen2.5-Omniには強化学習も適用してPunctumOmniモデルを開発した。ベンチマークでは、教師あり微調整後に強化学習を施したモデルが時間的根拠づけでmIoU 38.02%を達成し、基盤モデルから29.93ポイント改善した。<br><br>Gemini-2.5-Proを13.41ポイント、Gemini-3.5-Flashを5.27ポイント上回り、外部ベンチマークでも時間的根拠づけの転移と回答精度の向上が確認された。ただし最良のモデルでもmIoUは38.02%にとどまり、ベンチマークは依然として挑戦的だと示された。出典：Hugging Face Papers",
+    "timestamp": 1796256000000,
+    "title": "PunctumOmni: An Evidence-Centric Audiovisual Question Answering Dataset for Temporally Grounded Omni-MLLMs",
+    "titleJa": "根拠を示す音声映像質問応答――時間的根拠づけのためのデータセットPunctumOmni",
+    "url": "https://arxiv.org/abs/2612.05855"
+  },
+  {
+    "authors": [
+      "Kehlani Fay",
+      "Michael Tolley",
+      "Sha Yi",
+      "Xiaolong Wang"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "ロボットの設計には力学と制御の専門知識が要り、推測と試作と試験の遅い循環を繰り返して設計と挙動の一致点を探す。本研究は、やりたいことを言葉で述べるだけでロボット設計ができないかと問い、学習不要の共同設計フレームワーク「L2D」を提案する。プロンプトと出発点のロボットから、最適化された設計と制御器、製造可能な部品までを生成する。<br><br>L2Dは3つの要素からなる。測定された物理に根ざしたプロンプトから設計への提案では、言語が何を変えるかを決め、シミュレーションがどれだけ変えるかを決める。腕・グリッパ・ハンド・四足・ヒューマノイドを横断する汎用的な共同設計空間は、運動学やモータ、追加する関節、連続的な接触形状までをカバーする。プロンプトから製作までの経路は学習を要しない。<br><br>5つのロボット系統にわたる15タスクで実証し、うち2タスクは実機で検証した。追加部品はシミュレーション上の荷重下で最適化され、3Dプリントされて実機に展開された。実機とシミュレーションの結果はプロジェクトのウェブサイトで公開されている。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "titleJa": "言葉でロボットを共同設計する――自己進化するロボットへの道L2D",
+    "url": "https://arxiv.org/abs/2612.06259"
+  },
+  {
+    "authors": [
+      "Xinyue Zhu",
+      "Shuangyu Xie",
+      "Kaiyuan Chen",
+      "Uksang Yoo",
+      "Yuke Zhu",
+      "Linxi Fan",
+      "Spencer Huang",
+      "Ken Goldberg"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "模倣学習のロボット方策は、物体の真の状態や接触を直接読める特権コードが生成した実演で訓練されることが多い。理想的な実演のはずなのに、方策はその教師を大幅に下回ることがあり、この差を本研究は教師・生徒性能ギャップと呼ぶ。原因は実演データに潜む微妙な欠陥にあるという。<br><br>提案する「Agentic Data Curation」は、コーディングエージェントが実演生成コードを自律的に書き、方策を訓練し、失敗を評価・分析してコードを改良し、方策の成功率を最大化する完全自律の枠組みだ。長い停止や曖昧な方略、誤りやすい動作といった欠陥をエージェントが自ら発見して修正する。評価と分析を繰り返すことで、データ生成のコード自体が方策の弱点に合わせて進化する。<br><br>9ベンチマーク25タスクでの評価で、状態ベースのBC-RNNから視覚言語行動モデルのSmolVLAやπ0.5まで幅広い方策を検証した。11の単一タスクの平均成功率は公開データと訓練レシピの34.5%から98.0%へ上昇し、シミュレーションで訓練した方策の一部は実機ロボットへゼロショットで転移した。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+    "titleJa": "コーディングエージェントが教師データを磨く――特権コード並みの成功率へ",
+    "url": "https://arxiv.org/abs/2612.06252"
+  },
+  {
+    "authors": [
       "Sandra Monika Frycz",
       "Marek Binder"
     ],
@@ -1588,81 +1650,5 @@
     "title": "DoC-Informer: Automated Discrimination of Disorders of Consciousness Under Adaptive EEG Settings.",
     "titleJa": "DoC-Informer：適応的EEG設定下での意識障害の自動判別",
     "url": "https://doi.org/10.1109/tbme.2026.3668768"
-  },
-  {
-    "authors": [
-      "Steven M. Silverstein",
-      "Timothy Zolnik",
-      "Matthew Larkum",
-      "Judy L. Thompson"
-    ],
-    "categories": [],
-    "field": "Current Research in Neurobiology",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "Europe PMC",
-    "summaryHtml": "2つの入力統合ゾーン（頂端と基底）をもつ錐体ニューロンをめぐる近年の発見と、それらが埋め込まれた神経回路・神経修飾システムは、統合失調症の解体症状を理解する手がかりになる。本論文は、頂端統合理論の概念と知見が、統合失調症に関する独創的な理解のいくつかを裏づけることを示す。症状の発現が前駆期から慢性期へと変化する過程も含めて検討される。<br><br>2点ニューロンの機能を考えることで、異なる情報源の統合における役割と、統合失調症の定義的特徴と長く仮定されてきた統合機能の障害について、新しい神経生物学的理解が得られる。知覚・認知・言語・行動・現象学など複数の領域における統合機能の弱まりは、頂端樹状突起の活動がニューロン出力への修飾効果を及ぼせなくなることと、この文脈的修飾を支える皮質-視床ネットワークの活動低下から生じると理解できるとされる。<br><br>後半では、統合失調症における意識の理解への含意、限界、今後の方向性が扱われる。頂端統合の枠組みから、意識が統合失調症においてどのように位置づけられるかについての示唆も論じられる。出典：Europe PMC",
-    "timestamp": 1796083200000,
-    "title": "Apical integration theory provides a neural basis for understanding disorganization and consciousness in the schizophrenias.",
-    "titleJa": "頂端統合理論が統合失調症の解体と意識の神経基盤を示す",
-    "url": "https://doi.org/10.1016/j.crneur.2026.100165"
-  },
-  {
-    "authors": [
-      "Philip Gerrans",
-      "Hugh Mcgovern",
-      "Jakob Hohwy",
-      "Lena K L Oestreich"
-    ],
-    "categories": [],
-    "field": "European journal of psychotraumatology",
-    "genre": "Psychedelics / Trauma",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "PubMed",
-    "summaryHtml": "複雑性PTSD（C-PTSD）は、長期にわたる深刻なトラウマに起因し、感情調節や自己概念、対人機能の広範な障害を特徴とする。神経生物学的研究は辺縁系やサリエンス系、前頭前野の関与を示してきたが、それらを自己組織化の障害や治療に結びつける機序的な説明は十分に整っていなかった。本ナラティブレビューは、予測処理と自己モデリングの枠組みに基づき、C-PTSDの神経認知モデルを仮説生成的に構築した。<br><br>臨床・神経生物学・理論の証拠を統合し、PTSDとC-PTSDを調節安定性の連続体上に位置づけ、島を介した自己モデリング過程の役割を中心に据えた概念モデルを提示した。島の機能は内受容感覚や感情体験、サリエンス処理、自己言及的認知と結びついており、長期の対人逆境下での不適応的な予測調節から自己組織化の障害が生じるとする。MDMA支援心理療法は、感情的サリエンスや対人信頼、自己言及的認知を一時的に調整しうる介入例として検討された。<br><br>この枠組みはPTSDとC-PTSDに共通する神経生物学的所見を整合させつつ、症状の般化や関係的脅威の処理、感情の安定性の違いを説明する。検証可能な仮説群を提示し、複雑性トラウマにおける感情調節と自己言及的処理の再較正をめざす薬理学的・心理療法的介入の設計と評価に資する。出典：PubMed",
-    "timestamp": 1796083200000,
-    "title": "A neurocognitive account of complex PTSD: self-modelling, affective dysregulation, and implications for MDMA-assisted and targeted psychotherapies.",
-    "titleJa": "複雑性PTSDの神経認知モデル：自己モデリングと感情調節障害、MDMA支援心理療法への示唆",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/41853928/"
-  },
-  {
-    "authors": [
-      "Gregory H Jones",
-      "Jessica R Gilbert",
-      "Jenessa N Johnston",
-      "Nirmala Akula",
-      "Anton Schulmann",
-      "Miranda Arakelian",
-      "Shiyong Peng",
-      "Peixiong Yuan",
-      "Ewurakua A Winful",
-      "Mani Yavi",
-      "Brandi Quintanilla",
-      "Abdel Elkahloun",
-      "Ruin Moaddel",
-      "Ioline D Henter",
-      "Dede Greenstein",
-      "Rodrigo Machado-Vieira",
-      "Christopher M Bartley",
-      "Bashkim Kadriu",
-      "Moran Amit",
-      "Katy Rezvani",
-      "Mark D Kvarta",
-      "Francis J McMahon",
-      "Carlos A Zarate"
-    ],
-    "categories": [],
-    "field": "Molecular psychiatry",
-    "genre": "Psychedelics / Trauma",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "PubMed",
-    "summaryHtml": "ケタミンとセロトニン作動性サイケデリクスは受容体標的が異なるにもかかわらず、いずれも速やかな臨床効果を示し、共通の下流分子メディエーターへの収束を示唆する生物学的特徴を共有する。本研究は速効性抗うつ作用に共通するバイオマーカーを探るため、ケタミン静注を受けた健常ボランティアの脳脊髄液プロテオミクスと、治療抵抗性うつ病（TRD）患者および健常者由来のiPS細胞のトランスクリプトーム解析を統合した。iPS細胞にはケタミン、その代謝物、LSD、シロシビンが投与された。<br><br>脳脊髄液とiPS細胞由来ニューロンの双方で保存された免疫経路が同定され、インターロイキン15（IL-15）と単球走化性タンパク質1（MCP-1）が主要な調節ハブとして浮上した。全血トランスクリプトームでは、ケタミン奏効者は治療前にIL-15の低下とB細胞シグナルの亢進を示し、治療後に逆転した。血漿IL-7値はベースラインの脳磁図ガンマパワーと相関し、ケタミン投与後にはTRD患者でIL-7とガンマの関係が反転し、デフォルトモードネットワーク領域のガンマパワー低下と並行した。<br><br>混合効果モデルではIL-7/IL-15シグナル関連のサイトカイン比が抗うつ奏効（IL-4/インターフェロンγ比）および非奏効（MCP-1/IL-7比）を予測した。IL-7/IL-15軸内の再均衡が治療効果に寄与する可能性が示され、速効性抗うつ作用の免疫バイオマーカー候補が提示された。出典：PubMed",
-    "timestamp": 1796083200000,
-    "title": "Convergent neuroimmune signaling underlying rapid antidepressant response to ketamine and psychedelics.",
-    "titleJa": "ケタミンとサイケデリクスに共通する速効性抗うつ作用の神経免疫シグナル",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42521762/"
   }
 ]
