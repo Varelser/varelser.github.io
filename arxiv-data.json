@@ -481,6 +481,100 @@
   },
   {
     "authors": [
+      "Haoxiang Ma",
+      "Jiahao Jiang",
+      "Liqun He",
+      "Xiaoxu Xu",
+      "Yuxiang Zhou",
+      "Ziyan He",
+      "Jiafei Cao",
+      "Jiaqi Peng"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "訓練データの編成がモデルの学ぶ内容を決める。SageVLA-A2は、任意モダリティ間の統一的な自己回帰推論を中心とした身体化基盤モデルだ。1つの自己回帰型視覚言語バックボーンで、長い視覚履歴、マルチモーダルな身体化推論、離散行動を共通のトークン空間でモデル化し、低遅延の連続制御には軽量なフローマッチングデコーダを組み合わせる。<br><br>過去フレームを条件に、完了した手順や場面の状態、直近のサブタスクについて構造化されたテキスト推論を生成し、将来の画像と行動を順方向・逆方向の両方でモデル化して物理ダイナミクスと目標志向の計画を内面化する。約1万8000時間のロボット実演と300万件のマルチモーダルQAペアで訓練した。<br><br>単一チェックポイントで、訓練済みロボットARX-ACONEとARX-LIFT2上で、未見の物体やランダム配置のまったく新しい操作タスクをタスク別追加訓練なしにゼロショットで実行し、視覚履歴を使って把持の失敗から回復した。微調整で器用な身体や動画実演にも適応し、X2Real、RoboDojo、WET-OP Benchでも好成績で、モデルとコードを公開した。出典：Hugging Face Papers",
+    "timestamp": 1796256000000,
+    "title": "SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning",
+    "titleJa": "統一推論でゼロショット指示追従――身体化基盤モデルSageVLA-A2",
+    "url": "https://arxiv.org/abs/2612.06090"
+  },
+  {
+    "authors": [
+      "Amir Jalalirad",
+      "Tribhuvanesh Orekondy",
+      "Aleix Torres-Camps",
+      "Alex Batlle Casellas",
+      "Aleksandr Ermolov",
+      "Arnau Padres Masdemont",
+      "Motasem Alfarra",
+      "Dharmesh Tailor",
+      "Corrado Rainone",
+      "Davide Belli",
+      "Suparna S Nair",
+      "Christos Louizos",
+      "Jordi Ros-Giralt",
+      "Ork de Rooij",
+      "Arash Behboodi",
+      "Bence Major"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "自律的なスマホ操作の研究は、効率をエージェント設計だけの問題として扱ってきた。方策を小さく・速くする一方で、環境――ほぼ常にスクリーンショットと視覚言語モデルで駆動される実在のGUIアプリ――は手つかずだった。公開ベンチマークがGUI以外の接続手段を与えないため、最強のエージェントは大規模視覚言語モデルにならざるを得ない。<br><br>本研究は、効率は環境とエージェントを合わせたシステム全体の性質であり、最初から共同設計すべきだと主張する。API優先の枠組み「FireAnt」では、対象アプリを軽量なFastAPIサーバとして模擬し、データ生成と訓練の安価で拡張可能な基盤とする。エージェントは構造化API上でのみ計画・行動し、画素は見ない。<br><br>模擬環境と、訓練時と実機の界面差を吸収する「Portable Action Layer」により、同じ方策が再訓練なしにどちらにも展開できる。訓練した方策はMobileWorldとMobileGym++で、GUI基盤や汎用の最先端ベースラインを成功率対効率でパレート優位に上回り、実機アプリをデバイス上のメモリ・遅延制約内で効率よく操作できることを示した。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "FireAnt: Efficient on-device agentic phone control",
+    "titleJa": "FireAnt――デバイス上で動く効率的なエージェント型スマホ操作",
+    "url": "https://arxiv.org/abs/2612.06285"
+  },
+  {
+    "authors": [
+      "Tong Zheng",
+      "Yanshuo Chen",
+      "Xidong Wu",
+      "Zheng Zhang",
+      "Ruoqiao Wei",
+      "Meiqi Guo",
+      "Huiwen Bao",
+      "Rui Liu"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "最先端AIラボや独立研究者から、汎用AIエージェントがタンパク質の知識を使って配列理解から設計までこなす報告が相次いでいる。だが、アミノ酸配列から三次元構造を標準化された目標群でどれほど確実に予測できるかは未検証だった。本研究は、コーディングエージェントに補助ニューラルネットを使わず、固定時間で全原子構造を予測させるベンチマーク「Dream-Folding-Bench」を導入する。<br><br>Google、OpenAI、Anthropicの最先端コーディングエージェント12種をCASP16目標で評価した。配列・構造データベースを使えるオープン・ブック条件と、使えないクローズド・ブック条件がある。最良のFable 5.2は平均GDT_TSがオープン・ブックで56.9、クローズド・ブックで24.1だった。<br><br>データベースが使えれば、構造テンプレートが近い目標ではAlphaFold 3に迫る一方、テンプレートが見つからない目標ではAlphaFold 3の半分以下に落ちた。Rosettaや従来の力場によるフィードバックは、同一エージェントの2回の試行の優劣判定ではランダム推測をわずかに上回る程度だった。コーディングエージェントのタンパク質折り畳み能力は過小評価されていたと示された。出典：Hugging Face Papers",
+    "timestamp": 1796256000000,
+    "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+    "titleJa": "コーディングエージェントは自力でタンパク質を折り畳めるか――Dream-Folding-Bench",
+    "url": "https://arxiv.org/abs/2612.05675"
+  },
+  {
+    "authors": [
+      "Florent Chiaroni",
+      "Ola Ahmad"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "現代の視覚基盤モデルは優れた意味表現を持つが、その密な特徴は個体レベルの識別に欠けることが多く、同じカテゴリに属する個々の物体を分離できない。そのため、凍結バックボーンから個体レベルの予測を引き出すには、タスク専用の洗練されたデコーダが必要だった。本研究はこの前提に挑む。<br><br>「MINDI」は、カテゴリに依存しない個体識別を視覚基盤モデルに明示的に組み込みつつ、意味能力を保つ表現学習の枠組みだ。個体識別と意味知識の蒸留を共同最適化し、1つのバックボーン内に補完的な表現を学習する。COCO、PASCAL VOC、Cityscapes、ADE20K、LVIS、iSAIDの6ベンチマークで検証した。<br><br>個体の分離性が向上し、未見のカテゴリや視覚ドメインへ転移しながら、意味品質も競争力を保った。MINDI-L/16はLVIS novelで元のDINOv3-L/16よりインスタンスARIを20.7ポイント改善した。さらに凍結特徴だけで、学習済みデコーダや勾配適応なしに、非パラメトリックな手順でインスタンスセグメンテーションが可能になったという。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "MINDI: The Missing Instance Dimension in Visual Foundation Models",
+    "titleJa": "MINDI――視覚基盤モデルに欠けていた個体次元",
+    "url": "https://arxiv.org/abs/2612.06304"
+  },
+  {
+    "authors": [
       "Sandra Monika Frycz",
       "Marek Binder"
     ],
@@ -1570,97 +1664,5 @@
     "title": "Convergent neuroimmune signaling underlying rapid antidepressant response to ketamine and psychedelics.",
     "titleJa": "ケタミンとサイケデリクスに共通する速効性抗うつ作用の神経免疫シグナル",
     "url": "https://pubmed.ncbi.nlm.nih.gov/42521762/"
-  },
-  {
-    "authors": [
-      "Eleni Kroupi",
-      "Helena Araujo",
-      "Cas Oosterveld",
-      "Christopher Timmermann",
-      "Fernando Rosas",
-      "Robin Carhart-Harris",
-      "Giulio Ruffini",
-      "Aureli Soria-Frisch"
-    ],
-    "categories": [],
-    "field": "Brain research",
-    "genre": "Psychedelics / Trauma",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "PubMed",
-    "summaryHtml": "N,N-ジメチルトリプタミン（DMT）は強力なセロトニン2A受容体作動薬で、強いサイケデリック体験を引き起こし、神経科学と精神保健の関心を集めている。サイケデリクス下の脳波研究では通常、アルファ波の減少やデルタ波の増加、レンペル＝ジフ複雑性による信号複雑性の上昇が報告されるが、DMTの他の複雑性指標や結合性、感情との関連は十分に調べられていなかった。本研究は健常参加者13名にDMTと生理食塩水プラセボを静脈投与し、脳波で比較した。<br><br>4種の複雑性指標（LZW複雑性、ヒグチフラクタル次元、順列エントロピー、波形複雑性）と、重み付き記号相互情報量による機能的結合を解析し、感情反応や主観的強度との関連を調べた。DMTは広帯域の結合性や分離性、効率性を有意に低下させ、特に後部および前頭頭頂領域のアルファ・ベータ帯で顕著だった。複雑性指標は主観的強度と正に相関し、ヒグチフラクタル次元と順列エントロピーが最も感度が高く、ベータ／ガンマ帯で複雑性が上昇し、デルタ／シータ／アルファ帯で低下した。<br><br>覚醒の指標であるベータ／アルファ比と、ウェルビーイングの指標である前頭アルファ非対称性はいずれもDMT下で上昇し、知覚された強度と相関した。DMTが神経の予測不可能性と感情的覚醒を高めることが示され、エントロピック・ブレイン理論と整合する。精神科治療に関連する脳ネットワークの再編成を支えうる動的な脳状態が示唆された。出典：PubMed",
-    "timestamp": 1796083200000,
-    "title": "Higher signal diversity, network dysregulation, and increased well-being under DMT administration: An EEG study.",
-    "titleJa": "DMT投与下における信号多様性の上昇、ネットワーク脱調節、ウェルビーイングの向上：EEG研究",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42705377/"
-  },
-  {
-    "authors": [
-      "Yu Chang",
-      "Jian Wang",
-      "Yong Wang",
-      "Yang Bai",
-      "Jianghong He",
-      "Zhenhu Liang"
-    ],
-    "categories": [],
-    "field": "Cognitive neurodynamics",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "PubMed",
-    "summaryHtml": "全身麻酔下の脳ネットワーク変化は、意識が保たれた人では広く調べられてきたが、意識障害（DoC）患者における麻酔摂動下のネットワーク動態は十分に理解されていなかった。本研究はDoC患者33名（植物状態／無反応性覚醒症候群16名、最小意識状態17名）の全身麻酔中の脳波を、安静時・麻酔維持期・回復期の3状態で記録し、マルチスケール脳ネットワークの枠組みで解析した。<br><br>低次ネットワーク特性はバイアスのない最小全域木と方向性位相遅れ指数で、高次組織は位相的データ解析と高次相互情報量で評価した。UWS患者はMCS患者より断片化した線状の位相的バックボーンを示し、リーフ率と木階層が低かった。前頭前野からのトップダウン方向性コミュニケーションはUWSで障害され、MCSでは麻酔中に前頭頭頂方向性組織が一過性に乱れて回復した。麻酔下ではUWSでH1最大ベッチ数が減少し、位相的回復力が損なわれていた。<br><br>高次相互情報量では、麻酔下のUWSで総相関の増加と冗長な情報処理がみられたのに対し、MCSでは回復期に中心頭頂ネットワーク内の相乗的な情報統合が回復した。全身麻酔はMCSとUWSで異なるスケール依存的なネットワーク変化を明らかにし、方向性コミュニケーションと高次相乗的統合の持続的障害がUWSのネットワーク組織の破綻を特徴づける。周術期の意識モニタリングとDoC評価のネットワークバイオマーカー候補が提示された。出典：PubMed",
-    "timestamp": 1796083200000,
-    "title": "The EEG multi-scale brain network and high-order synergy changes in disorders of consciousness during general anesthesia.",
-    "titleJa": "全身麻酔下の意識障害におけるEEGマルチスケール脳ネットワークと高次相乗性の変化",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42857207/"
-  },
-  {
-    "authors": [
-      "Siwei Dong",
-      "Bingran Chen",
-      "Yinqi Wang"
-    ],
-    "categories": [],
-    "field": "Frontiers in Psychology",
-    "genre": "Ethics / Safety",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "Frontiers in Psychology",
-    "summaryHtml": "同一の性別バイアスを含む採用推薦でも、それを人間と人工エージェントのどちらに帰属させるか、また自由意志をどう枠づけるかによって、道徳判断は変わるのだろうか。本研究は、エージェントの同一性と自由意志の枠づけが道徳判断に及ぼす影響を調べた。研究1ではLLM利用者88名を調査し、LLMに自由意志を帰属するかを尋ねた。研究2（195名）と研究3（374名）では、エージェントの同一性（人間／LLM）×自由意志の枠づけ（信念／不信）の2要因実験を行った。<br><br>研究1では回答者の52.273%がLLMに自由意志があると信じていた。研究2と研究3では、自由意志を信じる枠づけの下で道徳判断がより厳しくなり、その枠づけ効果は人間エージェントでより大きかった。研究3では、道徳判断における人間とLLMの差は両枠づけ条件で有意で、信念枠づけの下でより大きかった。相対的な内的帰属の低さと知覚されたバイアスの低さは、LLMへのより寛容な道徳判断と関連した。<br><br>同一の差別的行為に対する道徳評価は、責任エージェントの知覚された同一性と、自律的選択能力の枠づけ方の両方に依存することが示された。内的―外的帰属と知覚されたバイアスは、LLMに与えられる相対的な道徳的寛容さを理解するうえで相補的な視点を提供する。枠づけエッセイにおける他のエージェント能力の記述や採用場面の文章に照らして解釈すべき点に注意が必要である。出典：Frontiers in Psychology",
-    "timestamp": 1796083200000,
-    "title": "When large language models are perceived as having free will: How human–AI bias shapes moral judgment",
-    "titleJa": "大規模言語モデルに自由意志があると知覚されるとき：人間とAIへのバイアスが道徳判断をどう形作るか",
-    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2029086"
-  },
-  {
-    "authors": [
-      "Jenessa N Johnston",
-      "Gregory H Jones",
-      "Shiyong Peng",
-      "Peixiong Yuan",
-      "Mani Yavi",
-      "Bashkim Kadriu",
-      "Ioline D Henter",
-      "Brandi Quintanilla",
-      "Abdel Elkahloun",
-      "Ruin Moaddel",
-      "Anton Schulmann",
-      "Nirmala Akula",
-      "Mark D Kvarta",
-      "Francis J McMahon",
-      "Carlos A Zarate"
-    ],
-    "categories": [],
-    "field": "PubMed",
-    "genre": "Psychedelics / Trauma",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "PubMed",
-    "summaryHtml": "ケタミンやセロトニン作動性サイケデリクスなどの速効性抗うつ薬は治療抵抗性うつ病（TRD）に有望だが、治療効果を生む分子機序は不明なままだった。ヒトiPS細胞から分化させた大脳皮質様神経細胞は、ヒトに即した系で薬物作用を調べる足場になる。<br><br>研究チームはTRD患者と健常ボランティア由来のiPS細胞を成熟した皮質様神経細胞へ分化させ、(2R,6R)-ヒドロキシノルケタミン（HNK）、シロシビン、LSD、DOIを6時間と24時間投与し、バルクおよび単一細胞RNAシーケンシングで転写応答を、ウェスタンブロットと免疫細胞化学でシナプスタンパク質を調べた。結果の翻訳的妥当性は、ケタミン投与を受けた健常者の脳脊髄液プロテオミクスとの比較で検証した。<br><br>薬理標的が異なっても、同じ時点での遺伝子発現全体はビヒクル対照と比べ化合物間で高く相関し、炎症、mTORC1シグナル、細胞増殖に関わる経路へ収束した。単一細胞レベルでは(2R,6R)-HNKが興奮性神経細胞で特異的な変化を示し、その発現変動遺伝子はケタミン投与者の脳脊髄液プロテオミクスとも重なった。複数の速効性抗うつ薬をヒトiPSC神経細胞で並行評価した初の研究で、共通の変化と薬物特異的な変化の両方が示された。出典：PubMed",
-    "timestamp": 1796083200000,
-    "title": "Time-dependent effects of rapid-acting antidepressants in iPSC-derived neurons from treatment-resistant depression and healthy volunteers.",
-    "titleJa": "速効性抗うつ薬の時間依存的効果――治療抵抗性うつ病のiPS細胞由来神経細胞で",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/42498781/"
   }
 ]
