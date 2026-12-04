@@ -915,6 +915,71 @@
   },
   {
     "authors": [
+      "Lufang Chiang",
+      "Yu-Cheng Lin",
+      "Kang-Shuo Li",
+      "Chi-Pin Huang",
+      "Fu-En Yang",
+      "Yu-Chiang Frank Wang"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "長い手順を要するロボット操作では、視覚・言語・行動（VLA）モデルが過去の観察と実行済みの行動を覚えておく必要がある。既存手法は視覚履歴を保持するメモリを付けるが、フレームを増やすほど計算と保存のコストが膨らみ、性能が必ずしも上がらないうえ、視覚履歴だけではロボットが「何をしたか」は記録されない。本研究は、視覚と行動をまとめた軽量で情報量の多い記憶を実現するフレームワーク「SnapAct」を提案する。<br><br>SnapActは方策を呼び出すたびにスナップショットを視覚のアンカーとして撮り、アンカー間で実行された行動を自己教師ありの行動モジュールで1つのトークンに要約する（再構成で学習）。この視覚・行動トークンにより、VLAは「何を見て何をしたか」を踏まえた履歴認識の方策となり、記憶を活用した方策学習が可能になる。2つの長期記憶ベンチマークでの実験では、最先端のメモリ手法と比べて計算量を最大12.8分の1、保存量を最大49分の1に抑えながら強い性能を示した。<br><br>さらにこの記憶は、実演された動きを「行動そのもの」の形で模倣するのを助け、各行動トークンはロボットの行動に復号できるため、過去のあらゆる瞬間を取り出せる。著者らは、軽量な視覚・行動記憶が長期の操作課題におけるVLAの実用性を高めると結論づけた。出典：Hugging Face Papers",
+    "timestamp": 1796169600000,
+    "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+    "titleJa": "スナップアクト――長期視覚・行動記憶でロボット操作を効率化するVLAフレームワーク",
+    "url": "https://arxiv.org/abs/2612.03522"
+  },
+  {
+    "authors": [
+      "Zechao Chen",
+      "Sijie Wang",
+      "Zheng Bian",
+      "Xiang Li",
+      "Runping Chen",
+      "Dabiao Huang",
+      "Zeyong Cai",
+      "Jianshe Zhang"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "大規模言語モデルの学習・推論インフラを構築する作業は、コーディングエージェントの新たな腕の見せ所だが、その実力を測る評価方法は整っていない。本研究は、LLMインフラエンジニアリングの全ライフサイクルを対象にコーディングエージェントを評価する課題構築手法を導入し、Ascend NPU上で事前学習・強化学習（RL）学習・サービングを横断する24課題からなる「AscendInfraBench」を構築した。各課題はモデルの負荷や必要な計算、状態遷移、性能目標を固定しつつ実装方法は自由にしている。<br><br>9つのエージェントを各課題2時間の開発予算で計216回実行し、正しさと性能改善を分析した。得られた知見は3つ。第一に、エージェントは既存実装の最適化や新モデルの統合、インフラ全体の独立構築まで既にこなせるが、分野ごとに求められる能力は異なり、事前学習・RL学習・サービングで正しさと高速化の強みが分かれた。第二に、開発の軌跡から、エージェントがシステム構成を選び、ボトルネックや正しさの不具合を診断し、実行時のフィードバックで設計を検証・修正していることが分かった。<br><br>第三に、性能最適化では計算や状態遷移、実行依存の実装方法が変わり、エージェントは正しさを保ったまま真の高速化を達成するのに依然苦労しており、特にRL学習で顕著だった。モデル計算・学習更新・重み転送・その後の生成を正しく統合する必要があるためである。著者らは、インフラ構築の評価軸としてAscendInfraBenchが有用だと示した。出典：Hugging Face Papers",
+    "timestamp": 1796169600000,
+    "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+    "titleJa": "アセンドインフラベンチ――LLMインフラ構築を担うコーディングエージェントの実力を測る",
+    "url": "https://arxiv.org/abs/2612.03065"
+  },
+  {
+    "authors": [
+      "Xin Li",
+      "Yuchen Xie",
+      "Hao Jiang",
+      "Wei Chow",
+      "Jia-Wang Bian",
+      "Chau Yuen"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "動画生成モデルは跳ねるボールをそれらしく描けるが、その動きがプロンプトどおりの物理に従うことはまれだ。最近のエージェントは動きを先にシミュレーションしてから生成器に描かせるが、出来上がった動画がシミュレーションと一致しているかを確認するものはなく、生成器はシミュレーションから外れることがある。本研究は、生成した動画ごとに加速度・周期・反発係数を測り、自分のシミュレーションと照合するエージェント「PhysVideo」を提案する。<br><br>両者が食い違う場合、プログラムの誤りは生成器を使わずに再シミュレーションで修復し、描画のずれは生成器をもう一度呼んで直す。納品されるすべての動画には、要求値・シミュレーション値・測定値を並べた「物理の明細書」が付く。評価用に600の剛体タスクからなるPhysSpecを構築し、封印された300タスクではPhysVideoが86.3%（厳密な検証では55.7%）を通過したのに対し、テキストからの動画生成は、視覚・言語モデルが8候補から最良を選んでも1.6%にとどまった。<br><br>5つのプランナーすべてで、PhysVideoはシミュレーションのみを確認するエージェントより11.6〜17.9ポイント高く、生成器の呼び出しも8回ではなく1.3〜2.7回で済んだ。検証可能な成果は学習済みの判定器より良い描画を選び、判定器のフィルタよりも優れた公開プランナーの学習にもつながった。著者らは、物理を測って確かめる仕組みが動画生成エージェントの信頼性を高めると結論づけた。出典：Hugging Face Papers",
+    "timestamp": 1796169600000,
+    "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+    "titleJa": "シミュレートし、描き、測る――生成動画の物理を自ら検証するエージェント",
+    "url": "https://arxiv.org/abs/2612.03471"
+  },
+  {
+    "authors": [
       "Lihui Cai",
       "Zhelun Cheng",
       "Yujie Li",
@@ -1577,66 +1642,5 @@
     "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
     "titleJa": "OnQue――ストリーミング3D視覚グラウンディングのための問い適応型エージェントグラフ記憶",
     "url": "https://arxiv.org/abs/2612.01380"
-  },
-  {
-    "authors": [
-      "Like Liu",
-      "Shriram Damodaran",
-      "Soumyaratna Debnath",
-      "Jiayi Sun",
-      "Lin Wang"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "Vision / Multimodal",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "目に見えないものを匂いが教えてくれることは多い。袋に密封された果物のように、視覚だけでは分からない情報を嗅覚が補う。電子鼻が匂いを記録できるようになった今も、匂いについて推論するベンチマークは存在しなかった。既存の嗅覚データセットは匂いの分類や検索にとどまり、マルチモーダルベンチマークは嗅覚そのものを扱ってこなかった。<br><br>本研究は視覚・嗅覚・言語の質問応答ベンチマークSniffQAを提案する。4,596枚の画像に111種の食品の匂い混合物の実測電子鼻記録を割り当て、16課題・3万問を収録した。画像ごとに匂いを固定してから設問を作ることで、隠れた発生源を特定するには視覚と嗅覚の両方が必要になる設計とした。未見の混合物や暗さ・かすみ・遮蔽による劣化条件も用意し、人手で検証した。さらに嗅覚の知覚ボトルネックに対処する生体模倣手法SniffTraceを提案する。同じ食品バッチの他の嗅ぎ取りから曖昧な匂いの成分を推定する仕組みで、匂いの信念とその不確実性、画像から推論する。<br><br>実験ではSniffTraceがQwen3.5-4Bで86.3％の正答率を達成し、質問ごとの最良モデルを12.1ポイント上回った。未見の混合物でも76.0％と最強のベースラインを15.2ポイント上回る。匂いを推論の対象として組み込むことで、マルチモーダルモデルの感覚の幅が広がる可能性を示す。出典：Hugging Face Papers",
-    "timestamp": 1796083200000,
-    "title": "SniffQA: Smelling and Reasoning about Hidden Sources in Odor Mixtures",
-    "titleJa": "SniffQA――匂いを嗅ぎ分けて隠れた発生源を推論する視覚・嗅覚・言語ベンチマーク",
-    "url": "https://arxiv.org/abs/2612.02438"
-  },
-  {
-    "authors": [
-      "Guian Fang",
-      "Mengsha Liu",
-      "Mike Zheng Shou"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "論文の手法図を自動生成するには、内容の忠実さと幾何学的な正確さの両方が要る。既存手法は二系統に分かれる。ラスター画像を直接出すものは編集できず、ベクトルコードを出すものはモデルに絶対座標を予測させるため、レイアウト誤差が生じやすく修復も難しい。<br><br>本研究は手法図の生成をコンパイル過程として捉え直すAgent2Figureを提案する。言語モデルがまずFigureSpecという型付きの中間表現を作る。視覚要素や意味関係、グルーピング制約とその根拠となる論文中のテキストを記述するが、座標は含まない。決定的な幾何コンパイラが要素の位置や接続点、直交パスを解くため、整列や重なりの回避、ポート間の接続は構成上保証される。幾何チェッカーと視覚言語レビューアが残る問題を診断し、最終画像ではなくFigureSpecを修正して再コンパイルする。<br><br>PaperBananaBench（292件）では総合スコア63.9を記録し、同一判定者でのPaperBananaの57.4を上回った。著者自身の図を50とする尺度での結果である。整列誤差は3.4％、非直交率は7.2％、コネクタ交差率は1.7％まで下がった。意味の決定と幾何の解決を分離する設計が、編集可能な科学図の生成に有効であることを示す。出典：Hugging Face Papers",
-    "timestamp": 1796083200000,
-    "title": "Agent2Figure: Evidence-Grounded Scientific Figure Generation via Geometry Compilation to Editable Vectors",
-    "titleJa": "Agent2Figure――根拠に基づく科学図の生成を幾何コンパイルで解くエージェント",
-    "url": "https://arxiv.org/abs/2612.02439"
-  },
-  {
-    "authors": [
-      "Kaining Ying",
-      "Lihong Lin",
-      "Haonan Han",
-      "Zhiquan Wu",
-      "Junyan He",
-      "Chen Xin",
-      "Guanglu Wan",
-      "Jie Hu"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "ロボットを使うエージェントを長期タスクで評価するには、解法と結果が検証できる多様な物理環境が要る。既存の評価は短いタスクに偏り、長時間にわたる探索や物理的な操作の成否を測れていなかった。<br><br>本研究は検証可能な脱出部屋を生成する枠組みRoboEscapeを提案する。脱出には部屋の探索、手がかりの発見と組み合わせ、物理的な仕掛けの操作が要り、取り返しのつかない失敗を避けなければならない。再利用可能な仕掛けを組み合わせてレベルを生成し、記号的プランニングとIsaac Simでの物理実行で検証する。記号表現により進捗の自動計測と失敗分析も可能になる。11モデルを560回の試行で評価し、全モデルに20の単独部屋レベル、4モデルに100レベル・5段階の難易度を与えた。<br><br>最良の脱出率は単独部屋で60％、複数部屋では18.8％にとどまり、長期の推論と物理的相互作用の難しさが浮き彫りになった。検証可能な環境を自動生成する枠組みが、ロボットエージェントの弱点を具体的に測る手段になることを示す。出典：Hugging Face Papers",
-    "timestamp": 1796083200000,
-    "title": "RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
-    "titleJa": "RoboEscape――長期タスクのロボットエージェントを試す検証可能な脱出部屋",
-    "url": "https://arxiv.org/abs/2612.02012"
   }
 ]
