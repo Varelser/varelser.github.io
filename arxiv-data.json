@@ -980,6 +980,47 @@
   },
   {
     "authors": [
+      "Xavier Thomas",
+      "Shraman Pramanick",
+      "Hoang Nguyen",
+      "Subhashini Venugopalan",
+      "Makarand Tapaswi",
+      "Deepti Ghadiyaram"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "同じ内容でも時間構造の異なる2本の動画を見せると、マルチモーダル大規模言語モデル（MLLM）は区別に苦労する。本研究は、プラトン的表象仮説に着想を得て、視覚エンコーダが捉えた時間情報が言語デコーダの全層に保たれているかを問うた。視覚表象とデコーダの表象のアライメントを測ると、特にデコーダ中間層で弱いことが分かった。<br><br>そこで研究チームは、このアライメントを高めることで時間推論が改善するかを検証し、構造変更なしの自己教師ありファインチューニング法「ReGAIN」を提案した。6つのMLLMで評価した結果、TimeBlindベンチマークで最大+7.2%、Molmo2-4Bでは5ベンチマーク平均+4.4%の改善が得られた。ラベルを使わないにもかかわらず、同じ動画での教師ありファインチューニングの改善幅のほぼ2倍に達し、時間理解向けに事後学習したモデルの性能もさらに高めた。<br><br>著者らは、プラトン的表象仮説がMLLMの推論改善の実用的な手がかりになり得ると結論づけた。出典：Hugging Face Papers",
+    "timestamp": 1796169600000,
+    "title": "Seen, Forgotten, Regained: Label-Free Temporal Structure Recovery in MLLMs",
+    "titleJa": "見て、忘れて、取り戻す――ラベルなしでマルチモーダルLLMの時間構造を取り戻す",
+    "url": "https://arxiv.org/abs/2612.03034"
+  },
+  {
+    "authors": [
+      "Yangchengyu Zhou",
+      "Yuhang Zhou",
+      "Lisha Ji",
+      "Zhiping Wu",
+      "Wenbin Li"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "視覚言語モデル（VLM）をメモリ制約のあるGPUに載せるには、KVキャッシュの極低ビット量子化が求められる。ブロック単位の量子化では、ブロック内のトークンが尺度を共有するため、1つのトークンがブロック全体の量子化ステップを広げ、同じキーでも共有相手によって再構成精度が変わる。本研究は「誰が尺度を共有すべきか」という中心的な問いを立てる。位置やキーの類似性でのグルーピングは、量子化後に適用される注意バイアス修正を考慮していない。<br><br>再編成は共有尺度を変えるため、キーの再構成と修正の両方に影響し、再構成誤差が小さいことが注意出力の誤差が小さいことを意味しない。そこで本研究は、Jensen修正後の注意層出力誤差への影響推定に導かれたブロック間トークン交換で尺度共有を最適化する「CATR（Correction-Aware Token Regrouping）」を提案する。学習や較正データは不要で、量子化ビット幅とKVキャッシュ容量は変わらない。<br><br>Qwen3-VL-2B／4B、InternVL3.5-4Bによる5つのマルチモーダルベンチマークで、CATRは比較手法の中で最も低い実効KVビット幅を達成し、14.0〜24.9%少ないビット数で同等以上の平均精度を示した。2ビット構成でも3モデルすべてで最高の平均精度を記録した。出典：arXiv",
+    "timestamp": 1796169600000,
+    "title": "Who Should Share a Scale? Correction-Aware Token Regrouping for Multimodal KV Cache Quantization",
+    "titleJa": "誰が尺度を共有すべきか――修正を意識したトークン再編成でマルチモーダルKVキャッシュを量子化する",
+    "url": "https://arxiv.org/abs/2612.04275"
+  },
+  {
+    "authors": [
       "Lihui Cai",
       "Zhelun Cheng",
       "Yujie Li",
@@ -1602,45 +1643,5 @@
     "title": "Can VLMs Reason When to Stop for Human Safety?",
     "titleJa": "視覚言語モデルは人の安全のために止まる判断ができるか",
     "url": "https://arxiv.org/abs/2612.00917"
-  },
-  {
-    "authors": [
-      "Dolly Sah",
-      "Tanmay Sah",
-      "Harshul Jain",
-      "Tanya Sah",
-      "Saroj Pradhan"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "既存のエージェントベンチマークは、単独の作業をこなせるかだけを測る。だが企業の本番環境では、依頼を満たしながらデータベースを壊すことがある。ネットワークのタイムアウト後の返金二重処理、同時進行中のセキュリティパッチの上書き、凍結口座への操作など、現実の事故は並行する危険の中で起きる。<br><br>本研究はPostgreSQLを基盤とするオープンソースのジムEnterpriseSimを提案する。6部門にまたがる83課題（単独の事故30件、複合の危険を伴うもの53件）で構成され、曖昧なタイムアウトの注入、共有レコードを操作する4つのバックグラウンドボット、LLM判定を使わないSQL状態の直接評価、決定的な再現を備える。7モデルで計3,619エピソードを評価した。<br><br>複合危険の課題ではモデルの合格率は47.2〜98.1％に広がり、どのモデルも並行するセキュリティパッチの競合を無防備に通過できなかった。曖昧な通知や55のツール、気を散らすチケット、ライブの競合を加えると全モデルが10〜30ポイント低下し、最上位モデルも95％から65％に落ちた。一方、PostgreSQLへの書き込み前のコミットゲートは、観測された単独エージェントの危険な書き込みをすべて防ぎ、誤ブロック0％、遅延も10ミリ秒未満に抑えた。出典：Hugging Face Papers",
-    "timestamp": 1796083200000,
-    "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
-    "titleJa": "EnterpriseSim――本番さながらの罠を仕掛けた企業向けエージェントの信頼性ベンチマーク",
-    "url": "https://arxiv.org/abs/2612.01881"
-  },
-  {
-    "authors": [
-      "Jaeyoon Lee",
-      "Hojoon Jung",
-      "Woohyeon Kim",
-      "Jihyong Oh",
-      "Jongwon Choi"
-    ],
-    "categories": [],
-    "field": "Hugging Face Papers",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-01T00:00:00Z",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "身体を持つエージェントが流れてくる観測から3Dの物体を指し示すには、過去に見た物体の視覚的・幾何学的な証拠を保っておく必要がある。3Dガウススプラッティングに基づく既存手法は、詳細な意味表現をあらかじめ計算して蓄積するため、観測が増えるほど処理と保存のコストが膨らみ、後の問いが必要とする物体の粒度や空間関係と合わなくなる恐れがある。<br><br>本研究はエージェント型の記憶枠組みOnQueを提案する。場面の形状と外観を保持する持続的空間記憶（PSM）と、一時的な意味構造（TSS）を分離し、問いごとに必要な視点を描画して、求める物体・部位・空間関係だけを含む問い適応型エージェントグラフ（Q-Graph）を構築する。Node Agentが候補とガウス領域を対応づけ、Edge Agentが空間関係を評価し、Review Agentが結果を検証して修正を導く。問いが終わればQ-Graphは破棄され、PSMだけが残る。<br><br>同じガウス写像を用いた比較で、OnQueはストリーミング型とオフライン型の3DGSベースラインより高いグラウンディング精度を達成し、処理時間・保存容量・GPUメモリのピークも抑えた。意味表現を蓄え続けるのではなく問いごとに作り直す設計が、長期の観測下での効率につながることを示す。出典：Hugging Face Papers",
-    "timestamp": 1796083200000,
-    "title": "OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding",
-    "titleJa": "OnQue――ストリーミング3D視覚グラウンディングのための問い適応型エージェントグラフ記憶",
-    "url": "https://arxiv.org/abs/2612.01380"
   }
 ]
