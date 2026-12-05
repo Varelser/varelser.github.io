@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Music News アーカイブ 2026年12月 | VARELSER</title>
+  <meta name="description" content="国内外の最新音楽ニュースを日本語要約し、日付・ジャンル・地域・種別で整理した一覧です。" />
+<link rel="canonical" href="https://varelser.github.io/music-news.html" />
+    <meta property="og:title" content="Music News（音楽ニュース）| VARELSER" />
+    <meta property="og:description" content="国内外の最新音楽ニュースを日本語要約し、日付・ジャンル・地域・種別で整理した一覧です。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://varelser.github.io/music-news.html" />
+<meta property="og:image" content="https://varelser.github.io/img/emblem.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="alternate" type="application/rss+xml" title="Music News RSS" href="music-feed.xml" />
+  <style>
+    :root{
+      --bg:#fff;
+      --fg:#111;
+      --muted:rgba(0,0,0,.55);
+      --border:#e8e8e8;
+      --accent:#0056b3;
+      --card-bg:#fafafa;
+      --chip:#f3f3f3;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI",sans-serif;line-height:1.8;font-size:16px;}
+    .container{max-width:980px;margin:0 auto;padding:48px 24px 72px;}
+    .back-link{display:inline-block;margin-bottom:32px;color:var(--muted);text-decoration:none;font-size:14px;}
+    .back-link:hover{color:var(--fg);}
+    .page-title{font-size:24px;font-weight:700;margin:0 0 8px;letter-spacing:.02em;}
+    .page-desc{color:var(--muted);font-size:13px;margin:0 0 24px;}
+    .page-desc a{color:var(--accent);}
+    .filter-panel{background:var(--bg);padding:16px 0 18px;margin:0 0 28px;border-bottom:1px solid var(--border);}
+    .filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+    .filter-item{display:flex;flex-direction:column;gap:6px;}
+    .filter-item label{font-size:12px;color:var(--muted);}
+    .filter-item input,.filter-item select{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--fg);font-size:14px;}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap;}
+    .count{font-size:13px;color:var(--muted);}
+    .reset-btn{appearance:none;border:1px solid var(--border);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;color:var(--fg);}
+    .articles{margin-top:28px;}
+    article{margin-bottom:32px;padding:24px;border:1px solid var(--border);border-radius:16px;background:var(--bg);}
+    .meta{font-size:12px;color:var(--muted);margin:0 0 10px;letter-spacing:.02em;}
+    .article-title{font-size:20px;font-weight:700;margin:0 0 14px;line-height:1.5;letter-spacing:.01em;}
+    .taxonomy{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;}
+    .chip{display:inline-flex;align-items:center;border:1px solid var(--border);background:var(--chip);border-radius:999px;padding:4px 10px;font-size:12px;line-height:1.4;color:#333;}
+    .summary{font-size:15px;color:#222;line-height:1.9;margin-bottom:18px;white-space:normal;}
+    .summary-rest[hidden]{display:none;}
+    .summary-toggle{appearance:none;border:1px solid var(--border);background:var(--bg);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;color:var(--accent);margin:0 0 18px;}
+    .summary-toggle:hover{text-decoration:underline;}
+    .source-box{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:14px 16px;font-size:13px;color:#555;line-height:1.7;}
+    .source-box strong{color:var(--fg);display:block;margin-bottom:4px;}
+    .source-box a{color:var(--accent);word-break:break-all;}
+    .empty{display:none;border:1px dashed var(--border);border-radius:16px;padding:28px 20px;color:var(--muted);text-align:center;}
+    .pager{display:flex;gap:12px;align-items:center;justify-content:center;margin:26px 0 4px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+    .pager button{appearance:none;border:1px solid var(--border);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;color:var(--fg);}
+    .pager button:disabled{opacity:.4;cursor:default;}
+    .pager select{width:auto;padding:6px 10px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--fg);font-size:13px;}
+    .archive-links{margin-top:28px;border-top:1px solid var(--border);padding-top:18px;}
+    .archive-links h2{font-size:16px;margin:0 0 10px;color:var(--fg);}
+    .archive-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);}
+    .archive-list a{color:var(--accent);text-decoration:none;}
+    .archive-list a:hover{text-decoration:underline;}
+    @media (max-width: 860px){.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+    @media (max-width: 640px){.container{padding:32px 16px 56px;}.filter-grid{grid-template-columns:1fr;}.article-title{font-size:18px;}article{padding:18px;}}
+      </style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1155410682712798" crossorigin="anonymous"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c0413bd193ab4c8c80adac07e8027864"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zce7ueghhb");
+</script>
+</head>
+<body>
+  <div class="container">
+    <a href="/" class="back-link">← ホームに戻る</a>
+    <p class="page-title">最新の音楽ニュース</p>
+    <p class="page-desc">海外の音楽批評サイトやBandcamp系メディアから、experimental／ambient／noise／drone／psychedelic／alternative を中心に音楽ニュースをAIで日本語要約し、日付・ジャンル・種別・配信元で整理しています。情報源は Pitchfork、Bandcamp Daily、The Wire、The Quietus、FACT、A Closer Listen、Fluid Radio、Foxy Digitalis、Raven Sings the Blues、The Obelisk、Everything Is Noise、A Strangely Isolated Place など海外の媒体です。日本のポップスやメジャーな話題は扱いません。</p>
+    <p class="page-desc"><a href="music-search.html">全件検索（全ストックから探す）</a> ・ <a href="music-feed.xml">RSSフィード</a></p>
+    <section class="filter-panel">
+      <div class="filter-grid">
+        <div class="filter-item"><label for="searchInput">検索</label><input id="searchInput" type="search" placeholder="タイトル・要約・タグで検索" /></div>
+        <div class="filter-item"><label for="monthFilter">月</label><select id="monthFilter"><option value="">すべて</option><option value="2026-12">2026-12</option><option value="2026-11">2026-11</option><option value="2026-10">2026-10</option></select></div>
+        <div class="filter-item"><label for="genreFilter">ジャンル</label><select id="genreFilter"><option value="">すべて</option><option value="alternative">alternative</option><option value="ambient">ambient</option><option value="drone">drone</option><option value="experimental">experimental</option><option value="noise">noise</option><option value="psychedelic">psychedelic</option></select></div>
+        <div class="filter-item"><label for="sourceFilter">配信元</label><select id="sourceFilter"><option value="">すべて</option><option value="A Closer Listen">A Closer Listen</option><option value="A Strangely Isolated Place">A Strangely Isolated Place</option><option value="Aquarium Drunkard">Aquarium Drunkard</option><option value="Bandcamp Daily">Bandcamp Daily</option><option value="Beats Per Minute">Beats Per Minute</option><option value="Brainwashed">Brainwashed</option><option value="CVLT Nation">CVLT Nation</option><option value="Crack Magazine">Crack Magazine</option><option value="Doom Charts">Doom Charts</option><option value="Echoes and Dust">Echoes and Dust</option><option value="Everything Is Noise">Everything Is Noise</option><option value="Foxy Digitalis">Foxy Digitalis</option><option value="Gorilla vs Bear">Gorilla vs Bear</option><option value="Headphone Commute">Headphone Commute</option><option value="Louder Than War">Louder Than War</option><option value="NPR Music">NPR Music</option><option value="Pitchfork">Pitchfork</option><option value="Post-Punk.com">Post-Punk.com</option><option value="Raven Sings the Blues">Raven Sings the Blues</option><option value="Side-Line">Side-Line</option><option value="Stationary Travels">Stationary Travels</option><option value="Stereogum">Stereogum</option><option value="The FADER">The FADER</option><option value="The Line of Best Fit">The Line of Best Fit</option><option value="The Needle Drop">The Needle Drop</option><option value="The Obelisk">The Obelisk</option><option value="The Quietus">The Quietus</option><option value="The Wire">The Wire</option><option value="Treble">Treble</option></select></div>
+        <div class="filter-item"><label for="kindFilter">種別</label><select id="kindFilter"><option value="">すべて</option><option value="インタビュー">インタビュー</option><option value="タイアップ">タイアップ</option><option value="チャート">チャート</option><option value="ニュース">ニュース</option><option value="フェス・イベント">フェス・イベント</option><option value="ライブレポート">ライブレポート</option><option value="リリース">リリース</option><option value="レビュー">レビュー</option><option value="訃報">訃報</option></select></div>
+        <div class="filter-item"><label for="regionFilter">地域</label><select id="regionFilter"><option value="">すべて</option><option value="国内">国内</option><option value="海外">海外</option></select></div>
+      </div>
+      <div class="toolbar">
+        <div class="count"><span id="visibleCount">0</span>件表示 / 全3件</div>
+        <button type="button" class="reset-btn" id="resetFilters">絞り込みを解除</button>
+      </div>
+    </section>
+    <div id="emptyState" class="empty">該当する記事がありません。</div>
+    <section class="articles" id="articlesList">
+<!-- ARTICLES_START -->
+<article
+  data-id="7711ec7e727802b6d8469f65092a9647"
+  data-date="2026-12-01"
+  data-month="2026-12"
+  data-genres="experimental"
+  data-region="海外"
+  data-source="The Quietus"
+  data-kind="レビュー"
+  data-search="ゴーダン、ミーム化したターボフォークとセルビアのバラードを金属的なパーカッションで鳴らす新作『Gastarbeiter』 Gordan – Gastarbeiter セルビアのバラードとミーム化したターボフォークに、金属的なパーカッションを組み合わせたゴーダンの新作『Gastarbeiter』。ギド・メビウス、アンディ・ステッヒャー、スヴェトラーナ・スパイッチの3人によるトリオが、バルカンの民謡的な響きを実験的なリズムと音色で再構築している。 The Quietusのレビューは、このトリオを「バルカンのカン（Can）」とでも呼ぶべき存在ではないかと問いかけ、その独自のサウンドを論じている。 The Quietus experimental 海外 レビュー">
+  <p class="meta">The Quietus　2026-12-01 15:00</p>
+  <h2 class="article-title">ゴーダン、ミーム化したターボフォークとセルビアのバラードを金属的なパーカッションで鳴らす新作『Gastarbeiter』</h2>
+  <div class="taxonomy"><span class="chip">ジャンル: experimental</span><span class="chip">地域: 海外</span><span class="chip">種別: レビュー</span></div>
+  <div class="summary">セルビアのバラードとミーム化したターボフォークに、金属的なパーカッションを組み合わせたゴーダンの新作『Gastarbeiter』。ギド・メビウス、アンディ・ステッヒャー、スヴェトラーナ・スパイッチの3人によるトリオが、バルカンの民謡的な響きを実験的なリズムと音色で再構築している。<span class="summary-rest" hidden><br><br>The Quietusのレビューは、このトリオを「バルカンのカン（Can）」とでも呼ぶべき存在ではないかと問いかけ、その独自のサウンドを論じている。</span></div>
+  <button type="button" class="summary-toggle" aria-expanded="false">続きを読む</button>
+  <div class="source-box">
+    <strong>ソース・引用元</strong>
+    配信元：The Quietus<br>
+    原題：Gordan – Gastarbeiter<br>
+    原文URL：<a href="https://thequietus.com/quietus-reviews/gordan-gastarbeiter-review/" target="_blank" rel="noopener">https://thequietus.com/quietus-reviews/gordan-gastarbeiter-review/</a>
+  </div>
+</article>
+<article
+  data-id="3942668d957ec659dea179a554a7fd2b"
+  data-date="2026-12-01"
+  data-month="2026-12"
+  data-genres="experimental||alternative"
+  data-region="海外"
+  data-source="Post-Punk.com"
+  data-kind="フェス・イベント"
+  data-search="デルポイの神託をテーマにした一夜限りのイベント、ゾラ・ジーザスら出演でロサンゼルスに Rite of the Oracle Brings the Myth of Delphi to Los Angeles with Zola Jesus, Fierra Ex Machina, and Nailah Hunter KCRWとEternal Researchが、デルポイの神話をテーマにしたイベント「Rite of the Oracle」を、2026年12月5日（土）にロサンゼルス中心部のブロードウェイにあるユナイテッド・シアターで開催する。ゾラ・ジーザスがヘッドライナーとしてレアな出演を果たす。 出演者にはフィエラ・エクス・マキナとナイラ・ハンターも名を連ね、神託の物語を音楽とともに立ち上げる一夜となる。 Post-Punk.com experimental alternative 海外 フェス・イベント">
+  <p class="meta">Post-Punk.com　2026-12-01 10:50</p>
+  <h2 class="article-title">デルポイの神託をテーマにした一夜限りのイベント、ゾラ・ジーザスら出演でロサンゼルスに</h2>
+  <div class="taxonomy"><span class="chip">ジャンル: experimental</span><span class="chip">ジャンル: alternative</span><span class="chip">地域: 海外</span><span class="chip">種別: フェス・イベント</span></div>
+  <div class="summary">KCRWとEternal Researchが、デルポイの神話をテーマにしたイベント「Rite of the Oracle」を、2026年12月5日（土）にロサンゼルス中心部のブロードウェイにあるユナイテッド・シアターで開催する。ゾラ・ジーザスがヘッドライナーとしてレアな出演を果たす。<span class="summary-rest" hidden><br><br>出演者にはフィエラ・エクス・マキナとナイラ・ハンターも名を連ね、神託の物語を音楽とともに立ち上げる一夜となる。</span></div>
+  <button type="button" class="summary-toggle" aria-expanded="false">続きを読む</button>
+  <div class="source-box">
+    <strong>ソース・引用元</strong>
+    配信元：Post-Punk.com<br>
+    原題：Rite of the Oracle Brings the Myth of Delphi to Los Angeles with Zola Jesus, Fierra Ex Machina, and Nailah Hunter<br>
+    原文URL：<a href="https://post-punk.com/rite-of-the-oracle-brings-the-myth-of-delphi-to-los-angeles-with-zola-jesus-fierra-ex-machina-and-nailah-hunter/" target="_blank" rel="noopener">https://post-punk.com/rite-of-the-oracle-brings-the-myth-of-delphi-to-los-angeles-with-zola-jesus-fierra-ex-machina-and-nailah-hunter/</a>
+  </div>
+</article>
+<article
+  data-id="4a2679f4f21ea9db1de8882308fa3d5a"
+  data-date="2026-12-01"
+  data-month="2026-12"
+  data-genres="experimental||ambient"
+  data-region="海外"
+  data-source="A Closer Listen"
+  data-kind="ニュース"
+  data-search="A Closer Listen、2026年の振り返り特集を公開 ACL 2026 ~ The Year in Review A Closer Listenが2026年の総括特集「ACL 2026 ~ The Year in Review」を公開した。2026年も音楽業界にとって厳しい一年となり、流通をめぐる問題が続き、AIの進出が加速したという。 ここ数年の流れが定着するなかで、リスナーたちも変化した環境に慣れつつあると、同特集は2026年の音楽シーンを振り返っている。 A Closer Listen experimental ambient 海外 ニュース">
+  <p class="meta">A Closer Listen　2026-12-01 09:01</p>
+  <h2 class="article-title">A Closer Listen、2026年の振り返り特集を公開</h2>
+  <div class="taxonomy"><span class="chip">ジャンル: experimental</span><span class="chip">ジャンル: ambient</span><span class="chip">地域: 海外</span><span class="chip">種別: ニュース</span></div>
+  <div class="summary">A Closer Listenが2026年の総括特集「ACL 2026 ~ The Year in Review」を公開した。2026年も音楽業界にとって厳しい一年となり、流通をめぐる問題が続き、AIの進出が加速したという。<span class="summary-rest" hidden><br><br>ここ数年の流れが定着するなかで、リスナーたちも変化した環境に慣れつつあると、同特集は2026年の音楽シーンを振り返っている。</span></div>
+  <button type="button" class="summary-toggle" aria-expanded="false">続きを読む</button>
+  <div class="source-box">
+    <strong>ソース・引用元</strong>
+    配信元：A Closer Listen<br>
+    原題：ACL 2026 ~ The Year in Review<br>
+    原文URL：<a href="https://acloserlisten.com/2026/12/01/acl-2026-the-year-in-review/" target="_blank" rel="noopener">https://acloserlisten.com/2026/12/01/acl-2026-the-year-in-review/</a>
+  </div>
+</article>
+<!-- ARTICLES_END -->
+    </section>
+    <nav class="pager" aria-label="ページ送り">
+      <label>1ページ <select id="pageSize"><option value="10">10件</option><option value="20" selected>20件</option><option value="50">50件</option><option value="0">すべて</option></select></label>
+      <button type="button" id="prevPage">前へ</button>
+      <span id="pageInfo"></span>
+      <button type="button" id="nextPage">次へ</button>
+    </nav>
+    <!-- MUSIC_ARCHIVE_LINKS_START -->
+    <section class="archive-links">
+      <h2>過去のアーカイブ（月別）</h2>
+      <p>アーカイブ一覧は<a href="music-news.html">本体ページ</a>にあります。</p>
+    </section>
+    <!-- MUSIC_ARCHIVE_LINKS_END -->
+  </div>
+  <script>
+    (function(){
+      const els = {
+        search: document.getElementById("searchInput"),
+        month: document.getElementById("monthFilter"),
+        genre: document.getElementById("genreFilter"),
+        source: document.getElementById("sourceFilter"),
+        kind: document.getElementById("kindFilter"),
+        region: document.getElementById("regionFilter"),
+        reset: document.getElementById("resetFilters"),
+        count: document.getElementById("visibleCount"),
+        empty: document.getElementById("emptyState"),
+        pageSize: document.getElementById("pageSize"),
+        prev: document.getElementById("prevPage"),
+        next: document.getElementById("nextPage"),
+        info: document.getElementById("pageInfo")
+      };
+      const articles = Array.prototype.slice.call(document.querySelectorAll("article[data-id]"));
+      let page = 1;
+      function hasToken(csv, value){
+        if(!value) return true;
+        const arr = String(csv || "").split("||").filter(Boolean);
+        return arr.indexOf(value) !== -1;
+      }
+      function matches(article){
+        const q = String(els.search.value || "").trim().toLowerCase();
+        const haystack = String(article.getAttribute("data-search") || "").toLowerCase();
+        return (!q || haystack.indexOf(q) !== -1)
+          && (!els.month.value || article.getAttribute("data-month") === els.month.value)
+          && hasToken(article.getAttribute("data-genres"), els.genre.value)
+          && (!els.source.value || article.getAttribute("data-source") === els.source.value)
+          && (!els.kind.value || article.getAttribute("data-kind") === els.kind.value)
+          && (!els.region.value || article.getAttribute("data-region") === els.region.value);
+      }
+      function apply(resetPage){
+        if (resetPage) page = 1;
+        const matched = articles.filter(matches);
+        const per = parseInt(els.pageSize.value, 10) || 0;
+        const totalPages = per ? Math.max(1, Math.ceil(matched.length / per)) : 1;
+        if (page > totalPages) page = totalPages;
+        if (page < 1) page = 1;
+        const start = per ? (page - 1) * per : 0;
+        const end = per ? start + per : matched.length;
+        articles.forEach(function(article){
+          const idx = matched.indexOf(article);
+          article.style.display = (idx >= start && idx < end) ? "block" : "none";
+        });
+        els.count.textContent = String(matched.length);
+        els.empty.style.display = matched.length ? "none" : "block";
+        els.info.textContent = matched.length ? (page + " / " + totalPages + " ページ") : "";
+        els.prev.disabled = page <= 1;
+        els.next.disabled = page >= totalPages;
+      }
+      [els.search, els.month, els.genre, els.source, els.kind, els.region].forEach(function(el){
+        el.addEventListener("input", function(){ apply(true); });
+        el.addEventListener("change", function(){ apply(true); });
+      });
+      els.pageSize.addEventListener("change", function(){ apply(true); });
+      els.prev.addEventListener("click", function(){ page -= 1; apply(false); });
+      els.next.addEventListener("click", function(){ page += 1; apply(false); });
+      els.reset.addEventListener("click", function(){
+        els.search.value = ""; els.month.value = ""; els.genre.value = "";
+        els.source.value = ""; els.kind.value = ""; els.region.value = "";
+        apply(true);
+      });
+      apply(true);
+    })();
+  </script>
+  <script>
+    function summaryToggle(btn) {
+      var card = btn.closest ? btn.closest("article") : null;
+      var rest = card ? card.querySelector(".summary-rest") : null;
+      if (!rest) return;
+      if (rest.hasAttribute("hidden")) {
+        rest.removeAttribute("hidden");
+        btn.textContent = "閉じる";
+        btn.setAttribute("aria-expanded", "true");
+      } else {
+        rest.setAttribute("hidden", "");
+        btn.textContent = "続きを読む";
+        btn.setAttribute("aria-expanded", "false");
+      }
+    }
+    document.addEventListener("click", function (e) {
+      var t = e.target;
+      var btn = t && t.closest ? t.closest(".summary-toggle") : null;
+      if (btn) summaryToggle(btn);
+    });
+  </script>
+</body>
+</html>
