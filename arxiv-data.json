@@ -896,6 +896,94 @@
   },
   {
     "authors": [
+      "Xiaohe Bo",
+      "Ruifeng Hu",
+      "Jianxun Lian",
+      "Haotian Li",
+      "Ji Zhu",
+      "Hao Liao",
+      "Xu Chen"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "自律的に研究を進めるAIエージェントへの関心が高まるなか、現行システムには局所的な探索に停滞したり、幻覚や検証不足の成果を出したりする問題がある。研究の軌跡が長大化すると、研究者が進捗を評価し、証拠を精査し、介入することも難しくなる。本論文はこの課題に応えるため、自己改善、監査可能性、人間の主体性という三つの原則を掲げる。<br><br>著者らはこれらの原則に基づき、Copanionを提案する。自律的な探索と間欠的な人間の参加を組み合わせ、経験にもとづく手法の進化、構造化された証拠契約、対話的な生成UIレポートを統合する。能動的・受動的な人間の方向づけと予算を意識した実行も備える。オープンエンドな科学研究、機械学習エンジニアリング、LLMの事後学習の課題で評価した結果、最強のベースラインより論文査読スコアが7.0%向上し、推論精度ではCodexを25%上回った。<br><br>証拠監査では、主張あたりのファイル読み取り回数が最良のベースラインより51.7%少なく、成果物の完全性も高かった。事例研究では、人間の方向づけが目標の漂流を修正し、停滞した探索を再開させる様子が示された。持続的な科学の進歩と監査可能な証拠、人間の主体性を両立させる実践的な基盤だと著者らは位置づける。出典：Hugging Face Papers",
+    "timestamp": 1796256000000,
+    "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+    "titleJa": "Copanion――信頼できる自律研究エージェントに向けて",
+    "url": "https://arxiv.org/abs/2612.04936"
+  },
+  {
+    "authors": [
+      "Adnen Abdessaied",
+      "Ravichandra Addanki",
+      "Axel Sauer",
+      "Dustin Podell",
+      "Robin Rombach"
+    ],
+    "categories": [],
+    "field": "Hugging Face Papers",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "言語フローモデルは、離散的な言語を連続的な埋め込み上で扱う新しいタイプの言語モデルだが、これまで概念実証の域を出なかった。本論文は、トークンがノイズ付き埋め込みから復号可能になるノイズ水準の分析にもとづき、ゼロから学習するための拡張可能なレシピを示す。<br><br>著者らはこのレシピで、変分フローマッチングにより約1兆トークンのオープンソースデータのみで80億パラメータのモデルFLUNG 8Bを学習した。10億規模での統制比較では、同一のデータ・トークナイザ・学習予算のもと、フローモデルは並列復号でも品質を保ち、離散拡散モデルより優れた。80億モデルは数学的推論、コード生成、指示追従でオープンソースの離散拡散ベースラインと競争力があり、蒸留により最大13倍の高速化も可能だった。<br><br>言語フローを概念実証の段階を越え、汎用言語モデリングの現実的な選択肢として示すことが本研究の狙いだと著者らは述べる。オープンソースのデータのみで学習した点も再現性の面で意義があり、並列復号での品質保持が実用上の強みになる。出典：Hugging Face Papers",
+    "timestamp": 1796256000000,
+    "title": "Towards Training Your Language Flow Model from Scratch",
+    "titleJa": "言語フローモデルをゼロから学習する",
+    "url": "https://arxiv.org/abs/2612.06003"
+  },
+  {
+    "authors": [
+      "Sara Rosenthal",
+      "Siva Sankalp Patel",
+      "Kshitij Fadnis",
+      "Sadhana Kumaravel",
+      "Danish Contractor"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "指示追従は大規模言語モデルの評価で広く使われるが、ベンチマークごとに制約の語彙や採点方法が異なり、スコアの比較が難しい。本研究は11の指示追従ベンチマークを分析し、共通の尺度で比較するため、指示文から78種類の制約を抽出した共通スイートを構築した。推論の指示や文脈内例はまれで、解けない指示はほぼ存在しないという欠落も明らかになった。<br><br>著者らはこれらの欠落を補うため、1,450項目のベンチマークPLAIDEvalを提案する。Base、Reason、ICL、Agentic、Unsolvableの5分割からなり、合成パイプラインが各指示と検証器を生成し、硬化フィルタで最終項目を選んだ。Unsolvableを除く1,300項目では、最良のフロンティアモデルでも全検証器通過率STRICTは0.37、最良のローカルモデルは0.25にとどまり、既存ベンチマークの0.70〜0.95を大きく下回った。モデルは欠落を補う分割で最もつまずく。<br><br>ベンチマークと検証器はApache 2.0ライセンスで公開される。指示追従の評価における見落とされがちな弱点を可視化し、今後の改善の指針とする狙いがある。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+    "titleJa": "PLAIDEval――指示追従を軸ごとに測る統一ベンチマーク",
+    "url": "https://arxiv.org/abs/2612.06258"
+  },
+  {
+    "authors": [
+      "Mingfei Chen",
+      "Amrita Mazumdar",
+      "Elie Aljalbout",
+      "Alperen Degirmenci",
+      "Shengze Wang",
+      "Claudia D'Arpino",
+      "Christian Jacobsen",
+      "Yashraj Narang",
+      "Eli Shlizerman",
+      "Shalini De Mello",
+      "Koki Nagano"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "汎用・人型ロボットが家庭や診療所、オフィスで役立つには、動的で多人数の環境を安全に移動しながら、進行中の作業中に人とやり取りできなければならない。従来は社会的ナビゲーションと会話的インタラクションが別々に研究されてきた。本論文は両者を統合し、目的地へ向かいながら発話中の人に自然な反応時間で向きを変える「対話的ナビゲーション」という能力を定式化する。<br><br>著者らはこの能力を学ぶ初のマルチモーダル枠組みRoboLINEを提案する。多人数の視聴覚ダイナミクスを模擬する難しさから、主観視点の多人数映像から学習し、3次元的な実体認識の視覚知覚と空間音声を結びつけて発話者への注視を予測する。移動による向きの変化と自発的な頭の動きを切り離し、学習した人間の動きを実世界からシミュレーションへの強化学習とリターゲティングで安全な人型ロボットの動作に変換する。<br><br>未見の場面やゼロショット場面で、衝突なしの到達、経路効率、発話者への適時の方向づけで最先端を達成した。単一GPUで毎秒10フレームの知覚、100ミリ秒未満の注視予測を実現している。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "titleJa": "RoboLINE――人間の主観映像から学ぶ対話的ナビゲーション",
+    "url": "https://arxiv.org/abs/2612.06297"
+  },
+  {
+    "authors": [
       "Sandra Monika Frycz",
       "Marek Binder"
     ],
@@ -1507,106 +1595,5 @@
     "title": "Toward a Science of RL Dynamics: Introducing Trait Selection Decomposition",
     "titleJa": "RLの動態を科学する――特性選択分解で見る強化学習中の特性変化",
     "url": "https://arxiv.org/abs/2612.04323v1"
-  },
-  {
-    "authors": [
-      "Yihao Qiao",
-      "Sihao Hu"
-    ],
-    "categories": [],
-    "field": "arXiv",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "arXiv",
-    "summaryHtml": "言語モデルアシスタントでは、ユーザーが誤った情報や機密情報を入力した際、推論時に読み込んだ記録を削除することが重要になる。ソフトマックス注意では記録のキーと値を落とせるが、線形注意はすべてのトークンを固定サイズの回帰状態に混ぜ込むため、トークンごとの項目が存在しない。既存の対処法には2つの限界がある。リプレイは記録以降に読んだすべてを再処理し、より安価な方法は記録読込時に保存した差分を引くだけで、記録が後続トークンに与えた影響を取り逃がす。<br><br>本研究が提案するUnwriteは、モデルがテキストを読むあいだ、記録を含まない状態を並行して維持することで両方の限界に対処する。具体的には、記録をスキップした状態のコピーでモデルを走らせ、2つの状態の差分を低ランクで保持する。このコピーは同じ順伝播で後続のすべてのトークンを読むため、記録がそれらに与えた影響も捉える。テキストもチェックポイントも不要で、純粋な回帰モデルでは1回の削除は1回の加算で、フルランクでのリプレイと等価になる。<br><br>実験では、3つの線形注意モデルでUnwriteは回答においてリプレイと同等となり、ハイブリッドモデルでは注意マスキングよりも記録の影響を多く除去した。追加の処理は読込中に行われるため、削除は約1.4ミリ秒で済み、Gated DeltaNet 1.3Bではチェックポイントからのリプレイと比べて最大739倍高速だ。出典：arXiv",
-    "timestamp": 1796169600000,
-    "title": "Unwrite: Deleting Records from Linear Attention Memory without Replay",
-    "titleJa": "Unwrite――リプレイなしで線形注意メモリから記録を削除する",
-    "url": "https://arxiv.org/abs/2612.04321v1"
-  },
-  {
-    "authors": [
-      "Mauricio Manhaes",
-      "Christine Miller",
-      "Nicholas Schroeder"
-    ],
-    "categories": [],
-    "field": "arXiv",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "arXiv",
-    "summaryHtml": "生成AIは超人的な流暢さと、常識や文脈の不可解な失敗を併せ持つ。本研究は「準生物」や「エージェンシーの不気味の谷」に依拠し、Robinsonらの「偽りのサービスエンカウンター」を創作活動へ拡張して「偽りのエージェンシー」を提唱する。生成AIシステムが概念制作をひそかに導く一方で、作り手の成果物への自信は独立した専門家の評価を上回る、という現象だ。例証実験「Move 78」（参加者23名、完遂14名）では30名のデザイン専門家が118件の評価を行った。<br><br>参加者は、AI支援で作った概念に対する所有感を、過去の個人プロジェクトより低く報告した（5.35→4.13、p=.021）にもかかわらず、それらの概念を審査員団より高く評価した（AGS=+0.72、p=.004）。特に独創性で顕著だった（+1.62、p<.001）。共同制作の概念では差がさらに大きかった（+1.48対+0.41、p=.019）。ソロ概念の語彙の59%はAIの応答にのみ現れ、参加者自身のプロンプトにはなかった。概念間の類似性は共有されたAI語彙によって運ばれ（ρ=.81、「生成的収束」）、ワークショップの文脈は人間とAIのやり取りにほとんど入らなかった（「文脈盲目」）。<br><br>評価側でも、審査員はAI生成の概念テキストを人間が書いたものと判断するか判断を保留した割合が53.4%にのぼり、同じ概念でも人間が書いたと信じた場合に約1点高く採点した（d=0.66、p=.001、「偽りの評価」）。欺瞞は人工物の両面で働き、作り手は言葉が完全には自分のものではないと感じつつ判断の誤較正には気づかず、評価者は出所を見分けられず作品を誤って値踏みする。著者らは、制作における「生産的な苦闘」と評価における出所の透明性を主張している。出典：arXiv",
-    "timestamp": 1796169600000,
-    "title": "Counterfeit Agency and Counterfeit Assessment of Authorship on Both Sides of the Artifact in Frontline Encounters of the AI Kind",
-    "titleJa": "偽りのエージェンシーと偽りの著者性評価――AIとの創作現場における人工物の両面",
-    "url": "https://arxiv.org/abs/2612.04312v1"
-  },
-  {
-    "authors": [
-      "Animesh Jha",
-      "Karthik Mohan",
-      "Haakon Mongstad",
-      "Maximilian Böther",
-      "Ties Robroek",
-      "Ari S. Morcos",
-      "David J. Schwab",
-      "Matthew L Leavitt",
-      "Pratyush Maini"
-    ],
-    "categories": [],
-    "field": "arXiv",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "arXiv",
-    "summaryHtml": "カリキュラム学習――データをランダムではなく定められた順序で学習させる方法――は、直観的な魅力や強化学習での成功、人間や動物の学習環境での普遍性にもかかわらず、LLMの事前学習では一貫性のない結果しか出してこなかった。本研究はまず代表的なカリキュラム手法を実装してこの不一致を確認する。ある手法はあるコーパスでは6ポイント改善する一方、別のコーパスでは同じだけ悪化し、コーパス選択に対して頑健だったのは均一サンプリングだけだった。<br><br>著者らは既存手法の欠陥を指摘する。既存手法はコーパスを与えられたものとして受け取り、その上に順序を課す。しかし段階的に設計されていない任意のコーパスには、各段階でモデルが必要とする教材や、カリキュラムを作るための信号が含まれていないかもしれない。そこで本研究は合成データに目を向け、カリキュラムを直接データに書き込む「生成的カリキュラム学習」を定義する。段階の進行を先に指定し、その段階ごとのデータを生成する。<br><br>まず数学で有効性を示す。小学1〜7年生の学年別難易度カリキュラムで算数問題を書き換え、学年順に学習させると、同じデータの均一サンプリングと比べてGSM8KとMATH-500のpass@8で3〜6ポイント上回った（0.6Bと1.7Bの両パラメータ）。数学からコードまで領域をまたいで成立し、明示的に設計された進行を持つデータを生成することが、LLM事前学習のカリキュラム研究における有望で未開拓の軸だと結論づけている。出典：arXiv",
-    "timestamp": 1796169600000,
-    "title": "Generative Curriculum Learning",
-    "titleJa": "生成的カリキュラム学習――段階を先に設計しデータを生成する",
-    "url": "https://arxiv.org/abs/2612.04319v1"
-  },
-  {
-    "authors": [
-      "Aarush Gupta",
-      "Anastasis Germanidis",
-      "Andy Chen",
-      "Anton Pankratov",
-      "Áron Filkey",
-      "Baptiste Bellot-Gurlet",
-      "Cindy Wang",
-      "Cole Garry",
-      "Daniel Mendelevitch",
-      "Ethan Rosenthal",
-      "Georgy Savva",
-      "Hui Zhang",
-      "Jill Couser",
-      "Jimei Yang",
-      "Kyra Mozley",
-      "Lucas Kabela",
-      "Omar El Khalifi",
-      "Oscar Fossey",
-      "Pablo Pernías",
-      "Pedro Gengo",
-      "Piero Esposito",
-      "Rik Heijdens",
-      "Tarek Ayed",
-      "Thomas Rossi",
-      "Wei Zhang",
-      "Yassine Tahi",
-      "Ziyi Tang"
-    ],
-    "categories": [],
-    "field": "arXiv",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "arXiv",
-    "summaryHtml": "動画の基盤モデルからロボット制御の方策を直接つくる試みとして、270億パラメータの混合専門家（MoE）動画基盤モデルを土台にした視覚運動方策Praxis-1が提案された。小さな行動エキスパートが動画の骨格を読み取り、動画と行動の次の断片をともにノイズ除去するため、行動はモデルが想像する未来を条件として決まる。誤差の所在を調べると、真の未来から読み取った行動と想像上の未来から読み取った行動の差は約5倍で、誤りの大半は未来の予測にあり、行動への変換にはないことが分かった。<br><br>学習途中のチェックポイントから微調整したモデルは、閉ループのシミュレーションや、学習で見たロボットでも見ていないロボットでも高い評価を得た。DROIDとYAMのチェックポイントでは、2回の合同ノイズ除去ステップで単一GPUでのリアルタイム制御が可能だった。DROIDで微調整したPraxis-1は、NVIDIAのRoboLab-120で世界行動モデルとして首位、オープンソースのロボット基盤モデルとしても首位となり、新しいロボットにも短い微調整で適応した。<br><br>4つのチェックポイントと、実行・提供・シミュレーション・微調整のためのコードがApache 2.0ライセンスで公開された。動画予測の改善が次の性能向上の鍵になるという指摘とともに、動画基盤モデルをロボット制御へ直結させる道筋を示す。出典：arXiv",
-    "timestamp": 1796169600000,
-    "title": "Praxis-1: From Video Pretraining to Robot Control",
-    "titleJa": "Praxis-1――動画の事前学習からロボット制御へ",
-    "url": "https://arxiv.org/abs/2612.04352"
   }
 ]
