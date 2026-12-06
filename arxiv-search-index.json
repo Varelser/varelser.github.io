@@ -2742,6 +2742,27 @@
   },
   {
     "authors": [
+      "Zirui Wang",
+      "Weikai Huang",
+      "Jieyu Zhang",
+      "Xiang Li",
+      "James M. Rehg",
+      "Zhongzheng Ren"
+    ],
+    "categories": [],
+    "excerpt": "ロボットシミュレーションや身体化AIには、完全で忠実な3D環境が欠かせない。しかし現実の撮影では遮蔽や視点の不足でデータが欠け、再構成手法は観測された表面しか復元できず、補完手法は観測済みの形状を変えてしまう恐れがある。本研究は、撮影または画像から予測した点群から再構成と補完を統一的に行う「Complete3D」を提案する。 3つの工夫を組み合わせる。第一に、空間的に整合したマルチモーダルな証拠を統合し、観測された表面・観測された自由空間・未知の領域を区別する。第二に、デコード空間での保持目的関数により、観測に裏づけられた領域では構造・形状・外観の生成を制約しつつ、未知の空間は学習した事前知識",
+    "field": "Hugging Face Papers",
+    "genre": "Vision / Multimodal",
+    "page": "arxiv-archive-2026-12.html",
+    "publishedAt": "2026-12-02T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "text": "ロボットシミュレーションや身体化AIには、完全で忠実な3D環境が欠かせない。しかし現実の撮影では遮蔽や視点の不足でデータが欠け、再構成手法は観測された表面しか復元できず、補完手法は観測済みの形状を変えてしまう恐れがある。本研究は、撮影または画像から予測した点群から再構成と補完を統一的に行う「Complete3D」を提案する。 3つの工夫を組み合わせる。第一に、空間的に整合したマルチモーダルな証拠を統合し、観測された表面・観測された自由空間・未知の領域を区別する。第二に、デコード空間での保持目的関数により、観測に裏づけられた領域では構造・形状・外観の生成を制約しつつ、未知の空間は学習した事前知識で補完する。第三に、特権的な教師・生徒適応により、より豊富な観測からの予測を教師として、欠けたスキャンを完全な正解とみなさずに疎な実撮影データで学習する。 画像から予測した点群を用いた評価では、ScanNet++で観測領域のChamfer距離をGenRecon比22.6％、Replicaで44.4％削減し、未観測領域の再現率はそれぞれ7.1ポイントと7.2ポイント向上した。補完したシーンで目標地点への移動が可能になり、不完全な撮影を機能するシミュレーション環境へ変える成果だ。出典：Hugging Face Papers",
+    "title": "Complete3D: Unified 3D Scene Reconstruction and Completion",
+    "titleJa": "Complete3D：3Dシーンの再構成と補完を統一するフレームワーク",
+    "url": "https://arxiv.org/abs/2612.03578"
+  },
+  {
+    "authors": [
       "Maciej Besta",
       "Robert Gerstenberger",
       "Iris Zoder",
@@ -14927,6 +14948,22 @@
     "title": "Childhood Consciousness and Numinous Experience",
     "titleJa": "子どもの意識とヌミノース体験：ランタンとしての意識",
     "url": "https://doi.org/10.1093/oxfordhb/9780192844064.013.7"
+  },
+  {
+    "authors": [
+      "LoongForge Team"
+    ],
+    "categories": [],
+    "excerpt": "視覚・言語・行動モデル（VLA）や世界・行動モデル（WAM）など身体化AIの学習は計算コストが高く、アーキテクチャが異なれば学習スタックも断片化し、最適化の工夫をモデル間で再利用しにくい。本研究は、異種の身体化モデルを統一的に学習・加速するネイティブPyTorchフレームワーク「LoongForge-Embodied」を提案する。 中核は、モデル固有の実装と共有の学習基盤を切り離す共通抽象化層で、各アーキテクチャや実行要件を縛らずにモデル横断の再利用を可能にする。その上で、計算・実行・メモリ・データI/O・分散通信にわたる再利用可能な加速機構と、モデル固有・ハードウェア対応の最適化を組み合わせ",
+    "field": "Hugging Face Papers",
+    "genre": "Agents / Robotics",
+    "page": "arxiv-archive-2026-11.html",
+    "publishedAt": "2026-11-19T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "text": "視覚・言語・行動モデル（VLA）や世界・行動モデル（WAM）など身体化AIの学習は計算コストが高く、アーキテクチャが異なれば学習スタックも断片化し、最適化の工夫をモデル間で再利用しにくい。本研究は、異種の身体化モデルを統一的に学習・加速するネイティブPyTorchフレームワーク「LoongForge-Embodied」を提案する。 中核は、モデル固有の実装と共有の学習基盤を切り離す共通抽象化層で、各アーキテクチャや実行要件を縛らずにモデル横断の再利用を可能にする。その上で、計算・実行・メモリ・データI/O・分散通信にわたる再利用可能な加速機構と、モデル固有・ハードウェア対応の最適化を組み合わせ、DDPやFSDP向けのFP8通信最適化も含む。自己中心視点データからロボットデータを合成する統一データ基盤と、シミュレータ内で並行実行できる効率的な評価フレームワークも統合した。 代表的なVLA・WAMモデルでの実験では、対応するオープンソースのベースラインと比べ、エンドツーエンドの学習スループットが1.47〜4.38倍、同一プロトコルでの評価は4.1〜23.2倍高速になった。身体化モデルの学習基盤を共通化することで、研究の再利用性と実験速度の両立を図る成果だ。出典：Hugging Face Papers",
+    "title": "LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models",
+    "titleJa": "LoongForge-Embodied：異種の身体化モデルを統一して高速に学習するフレームワーク",
+    "url": "https://arxiv.org/abs/2611.25460"
   },
   {
     "authors": [
@@ -35167,6 +35204,29 @@
   },
   {
     "authors": [
+      "Kaczmarek ES",
+      "Wong S",
+      "Chisamore N",
+      "Stern M",
+      "Doyle Z",
+      "Johnson DE",
+      "McIntyre RS",
+      "Rosenblat JD"
+    ],
+    "categories": [],
+    "excerpt": "快感消失（アンヘドニア）は気分障害の中核症状で、機能障害や生活の質の低下と強く結びついている。シロシビンは大うつ病性障害の新規抗うつ治療として注目されてきたが、快感消失そのものへの効果は系統的に整理されていなかった。本レビューは、臨床研究と前臨床研究の両方から、シロシビンが快感消失に及ぼす影響を評価した。 2026年2月にPubMedとOvidを検索し、2名のレビュアーが独立してスクリーニングとデータ抽出を行った。採用された12件の研究は臨床研究6件と動物実験6件だった。臨床研究では、シロシビン支援心理療法の後に快感消失の軽減が一貫して観察され、2件のランダム化臨床試験（計274名）では対照群",
+    "field": "Journal of psychiatric research",
+    "genre": "Psychedelics / Trauma",
+    "page": "arxiv-archive-2026-10.html",
+    "publishedAt": "2026-10-19T00:00:00Z",
+    "source": "Europe PMC",
+    "text": "快感消失（アンヘドニア）は気分障害の中核症状で、機能障害や生活の質の低下と強く結びついている。シロシビンは大うつ病性障害の新規抗うつ治療として注目されてきたが、快感消失そのものへの効果は系統的に整理されていなかった。本レビューは、臨床研究と前臨床研究の両方から、シロシビンが快感消失に及ぼす影響を評価した。 2026年2月にPubMedとOvidを検索し、2名のレビュアーが独立してスクリーニングとデータ抽出を行った。採用された12件の研究は臨床研究6件と動物実験6件だった。臨床研究では、シロシビン支援心理療法の後に快感消失の軽減が一貫して観察され、2件のランダム化臨床試験（計274名）では対照群や比較群より大きな改善が報告された。動物実験でも、シロシビン曝露後に報酬感受性と動機づけの改善が見られた。 ただし研究数が少なく、サンプルサイズも小さいうえ、快感消失の測定方法もばらつき、多くの臨床研究は消費的な快楽のみを評価していた。著者らは、現時点のエビデンスはシロシビンが快感消失を有意に改善しうることを示唆する一方、包括的で標準化された尺度を用いたさらなる対照研究が必要だと結論づけている。出典：Europe PMC",
+    "title": "Psilocybin for anhedonia in unipolar and bipolar depression: A systematic review of clinical and preclinical evidence.",
+    "titleJa": "うつ病における快感消失に対するシロシビン――臨床・前臨床エビデンスの系統的レビュー",
+    "url": "https://europepmc.org/article/MED/42906286"
+  },
+  {
+    "authors": [
       "Sean P Goldy",
       "Kelcy A Klein",
       "David B Yaden",
@@ -35792,6 +35852,29 @@
   },
   {
     "authors": [
+      "Florineth GA",
+      "Boeker AL",
+      "Bracht T",
+      "Wopfner A",
+      "Denier N",
+      "Adorjan K",
+      "Müller F",
+      "Soravia LM"
+    ],
+    "categories": [],
+    "excerpt": "シロシビン支援療法（PAT）はアルコール使用障害（AUD）への有望な介入として浮上してきたが、臨床的有用性と安全性を検証する系統的な統合は行われていなかった。本研究は、PubMed・PsycINFO・ScopusからPATの臨床試験を2名のレビュアーが独立して系統的に特定し、ランダム効果モデルによるメタアナリシスで統合した。 採用基準を満たしたのは6件の試験（計202名、うちランダム化比較試験3件）だった。群内ではすべての飲酒指標が有意に減少し、中期から長期（4〜28週）の追跡でも持続した。対照群と比べると、1日あたりの飲酒量（SMD 0.48）、飲酒日割合（SMD 0.50）、大量飲酒日割合",
+    "field": "Journal of psychopharmacology",
+    "genre": "Psychedelics / Trauma",
+    "page": "arxiv-archive-2026-10.html",
+    "publishedAt": "2026-10-08T00:00:00Z",
+    "source": "Europe PMC",
+    "text": "シロシビン支援療法（PAT）はアルコール使用障害（AUD）への有望な介入として浮上してきたが、臨床的有用性と安全性を検証する系統的な統合は行われていなかった。本研究は、PubMed・PsycINFO・ScopusからPATの臨床試験を2名のレビュアーが独立して系統的に特定し、ランダム効果モデルによるメタアナリシスで統合した。 採用基準を満たしたのは6件の試験（計202名、うちランダム化比較試験3件）だった。群内ではすべての飲酒指標が有意に減少し、中期から長期（4〜28週）の追跡でも持続した。対照群と比べると、1日あたりの飲酒量（SMD 0.48）、飲酒日割合（SMD 0.50）、大量飲酒日割合（SMD 0.39）で短期の優位性が認められ、中期から長期では飲酒日割合のみ有意な優位性が残った。禁酒を維持できた割合はシロシビン群で有意に高かった（オッズ比2.78）。有害事象はおおむね軽度で一過性だった。 著者らは、AUDに対するPATのエビデンスはまだらだが、飲酒量の減少と長期の禁酒維持に予備的な有効性のシグナルがあり、忍容性も良好だと結論づけている。サンプルサイズの小ささが限界であり、新規治療選択肢としての可能性を確かめるにはより大規模な試験が必要だ。出典：Europe PMC",
+    "title": "Efficacy and safety of psilocybin-assisted therapy for alcohol use disorder: A systematic review and meta-analysis.",
+    "titleJa": "アルコール使用障害に対するシロシビン支援療法の有効性と安全性――系統的レビューとメタアナリシス",
+    "url": "https://europepmc.org/article/MED/42850948"
+  },
+  {
+    "authors": [
       "Mikołaj Sienicki",
       "Krzysztof Sienicki"
     ],
@@ -36181,6 +36264,32 @@
     "title": "Plasticity and language in the anaesthetized human hippocampus",
     "titleJa": "麻酔下の脳も言葉を処理し、次を予測する――海馬の単一ニューロン記録",
     "url": "https://doi.org/10.1038/s41586-026-10448-0"
+  },
+  {
+    "authors": [
+      "Liang Y",
+      "Yang W",
+      "Wang X",
+      "Ge Q",
+      "Wang J",
+      "Chen Y",
+      "Ma B",
+      "Jian M",
+      "Liu H",
+      "He J",
+      "Han R"
+    ],
+    "categories": [],
+    "excerpt": "遷延性意識障害（pDoC）に有効な治療は限られている。本研究は「サイケデリック薬剤は脳の複雑性を高めて意識の回復を促す」というエントロピック脳仮説に基づき、非古典的サイケデリックであるエスケタミンがpDoC患者の脳波（EEG）指標に及ぼす影響を調べた。植物状態／無反応覚醒症候群（VS/UWS）または最小意識状態（MCS）の患者27名を前向き探索的コホート研究に登録し、EEGの信号品質が十分な22名を解析した。 患者にはエスケタミン0.3 mg/kg/hを1時間静脈投与し、投与前、投与1時間後、投与中止30分後にEEGを記録して、パワースペクトル密度とLempel-Ziv複雑性（LZC）を解析し",
+    "field": "Journal of neurosurgical anesthesiology",
+    "genre": "Consciousness / Philosophy",
+    "page": "arxiv-archive-2026-06.html",
+    "publishedAt": "2026-06-15T00:00:00Z",
+    "source": "Europe PMC",
+    "text": "遷延性意識障害（pDoC）に有効な治療は限られている。本研究は「サイケデリック薬剤は脳の複雑性を高めて意識の回復を促す」というエントロピック脳仮説に基づき、非古典的サイケデリックであるエスケタミンがpDoC患者の脳波（EEG）指標に及ぼす影響を調べた。植物状態／無反応覚醒症候群（VS/UWS）または最小意識状態（MCS）の患者27名を前向き探索的コホート研究に登録し、EEGの信号品質が十分な22名を解析した。 患者にはエスケタミン0.3 mg/kg/hを1時間静脈投与し、投与前、投与1時間後、投与中止30分後にEEGを記録して、パワースペクトル密度とLempel-Ziv複雑性（LZC）を解析した。エスケタミンはEEGのパワースペクトルを再編し、全体のデルタ相対パワーを抑制する一方でベータとガンマの相対パワーを増加させ、アルファ相対パワーはVS/UWSで選択的に増加した。LZCは頭頂部と後頭部で上昇し、MCS患者では投与中止30分後も後頭部を中心に上昇が持続したが、VS/UWSの変化は一過性だった。 ただし、Coma Recovery Scale-Revisedによる行動面の改善は認められなかった。著者らは、エスケタミンが誘発する神経生理学的変化はEEGパワースペクトルの再編成と領域特異的な信号複雑性の増加として特徴づけられるが、行動的な応答性の改善にはつながらなかったと結論づけている。出典：Europe PMC",
+    "title": "Acute Effects of Esketamine on the EEG Power Spectrum and Signal Complexity in Prolonged Disorders of Consciousness: A Prospective Exploratory Cohort Study.",
+    "titleJa": "遷延性意識障害におけるエスケタミンの急性効果――EEGパワースペクトルと信号複雑性の検討",
+    "url": "https://europepmc.org/article/MED/42290311"
   },
   {
     "authors": [
