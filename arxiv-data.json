@@ -1197,6 +1197,50 @@
   },
   {
     "authors": [
+      "Aviv Bick",
+      "Arshia Afzal",
+      "Roger Waleffe",
+      "Aakash Lahoti",
+      "Mostofa Patwary",
+      "Mohammad Shoeybi",
+      "Bryan Catanzaro",
+      "Eric P. Xing",
+      "Albert Gu"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "ソフトマックス注意と線形注意は、記憶のトレードオフの両端にある。ソフトマックスは指数カーネルで全トークンをキャッシュするため、メモリは長さに比例して増える。線形注意は線形カーネルで過去を固定サイズの回帰状態に圧縮するが、想起は限られる。どちらもカーネルが固定で、入力に応じて計算やメモリを変えられない。<br><br>本論文はAttention Routing Kernels（Ark）を提案する。学習されたルーターが各トークンを、層とKVグループごとに2つの記憶のどちらか一方へ振り分ける。指数カーネルが必要なトークンはKVキャッシュに残し、それ以外は固定サイズの回帰状態に畳み込む。すべてのクエリは両方の記憶を読む。学習は線形時間の回帰パスと、保持されたキーへのペアワイズ注意を組み合わせ、推論時は固定サイズの回帰状態と保持されたKVだけを持つ。<br><br>4億〜20億パラメータで、ArkはTransformerや、ソフトマックス注意と線形注意の層を交互に並べたハイブリッドと同等の性能を示し、メモリはそれぞれ約90%、25〜53%少なかった。長文脈のデコードも速く、64Kでは20億モデルがGLAハイブリッドの1.8倍、FlashAttention-4の3.8倍だった。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "Not Every Token Deserves Softmax",
+    "titleJa": "すべてのトークンがソフトマックスに値するわけではない――トークンごとにカーネルを選ぶ注意機構Ark",
+    "url": "https://arxiv.org/abs/2612.06276"
+  },
+  {
+    "authors": [
+      "Maya Vishnevsky",
+      "Shelly Golan",
+      "Guy Ohayon",
+      "Daniel Cohen-Or",
+      "Or Patashnik"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "創造性は一般に、新規で意味のある内容を生み出すことと理解される。既存の拡散モデルは学習データを超えて一般化したように見える画像を合成できるが、創造的な能力は限られている。<br><br>本論文は、拡散モデルを微調整し、初期の出力分布を超えた創造性の高い画像サンプルを生成する方法を提案する。モデル自身から導いた距離関数を使い、元の出力から知覚的に遠い画像を生成することに報酬を与え、同時にKLペナルティで分布を事前学習モデルに近く保つ。外部の教師や報酬関数は使わない。既存の拡散モデル事後学習の強化学習手法は、同じ形のKL正則化付き報酬目的を最適化するため、そのまま使え、モデル自身の新規性シグナルで創造性を増幅できる。つまり過程は自己強化的になる。<br><br>2次元分布や無条件MNIST生成から大規模テキスト画像モデルまで検証し、微調整したモデルは事前学習モデルの典型的な生成から離れつつ、整合的な構造を保った出力を、通常のサンプリングだけで生成した。画像品質も維持された。1サンプルごとの最適化や推論時の特別な制御は要らない。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+    "titleJa": "拡散生成モデルにおける自己強化的創造性――モデル自身の新規性シグナルで創造力を高める",
+    "url": "https://arxiv.org/abs/2612.06302"
+  },
+  {
+    "authors": [
       "Sandra Monika Frycz",
       "Marek Binder"
     ],
@@ -1546,40 +1590,5 @@
     "title": "Making Scientific Decisions Explicit in Agent-Driven Bioinformatics",
     "titleJa": "エージェント主導バイオインフォマティクスの意思決定を可視化する――VerioBenchによる選択と回復の評価",
     "url": "https://arxiv.org/abs/2612.03627v1"
-  },
-  {
-    "authors": [
-      "Claire Pinson",
-      "Guido K W Frank"
-    ],
-    "categories": [],
-    "field": "CNS Drugs",
-    "genre": "Psychedelics / Trauma",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "PubMed",
-    "summaryHtml": "神経性やせ症は死亡率の高い深刻な精神疾患だが、承認された薬物治療はいまだ存在しない。本ナラティブレビューは、抗うつ薬や抗精神病薬、抗不安薬、気分安定薬、食欲刺激薬、ホルモン療法など従来の薬剤の多くが、中核症状への効果は限定的だったことを整理した。そのうえで、ケタミン／エスケタミン、セロトニン作動性サイケデリック（シロシビン）、組換えレプチン、神経活性ステロイド、カンナビノイドなど、新たな介入の研究動向を検討している。<br><br>これらの新規薬剤は、恐怖条件づけやドーパミン回路、代謝経路といった異なる神経生物学的機序を標的とする。現時点のエビデンスはまだ初期段階で、安全性の検討や治療上の課題も多いが、神経科学に基づく多様式アプローチが有望だとされている。著者らは、単一の薬剤ではなく、病態の複数の側面に働きかける組み合わせが今後の方向性だと述べている。<br><br>サイケデリック薬を含む新規治療の研究動向を包括的にまとめたレビューとして、摂食障害の治療開発の現在地を示す内容だ。シロシビンなど精神疾患への応用が広がるなか、神経性やせ症という難治領域での位置づけを整理した点に意義がある。出典：PubMed",
-    "timestamp": 1796169600000,
-    "title": "Pharmacological Management of Anorexia Nervosa: Current and Emerging Strategies.",
-    "titleJa": "神経性やせ症の薬物治療――現状と新たな選択肢",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43123447/"
-  },
-  {
-    "authors": [
-      "Qihong Lin",
-      "Xinyu Xie",
-      "Huabing Yan"
-    ],
-    "categories": [],
-    "field": "arXiv",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "arXiv",
-    "summaryHtml": "長い思考連鎖を持つ推論モデルは「考えすぎ（overthinking）」に悩まされ、遅延の増大や、自己疑念によるループと自己覆しを引き起こす。従来のデコード時の打ち切りや早期終了プローブは推論のリズムそのものを変えられず、長さにペナルティを与えるオンライン強化学習は、コストの高い検証器と不安定な学習を要した。本研究は、強化学習を使わず推論時のオーバーヘッドもゼロの、静的な重み編集手法StratEditを提案する。<br><br>容易な問題のロールアウトから長さと結びついたフィッシャー方向を抽出し、重みの0.3%未満に一度だけ較正された更新を加えることで、モデルが「いつ考えるのをやめるか」を変える。Qwen3-8B（密）とQwen3-35B-A3B（MoE）での検証では、思考長を57%削減し、易しい問題での回答後の後戻りを14〜20回から約4回へ減らし、難易度の違いによる思考長の分離も強まった。<br><br>数学プロンプトからのみ抽出した編集にもかかわらず、論理・非数学タスクにも転移し、35Bモデルでは全ての未知ベンチマークで精度が向上した。一般的なパープレキシティはほぼ変わらない。推論効率と精度を両立する手法として注目される。出典：arXiv",
-    "timestamp": 1796169600000,
-    "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
-    "titleJa": "推論モデルの「考えすぎ」を0.3%の重み編集で治す――強化学習なしのStratEdit",
-    "url": "https://arxiv.org/abs/2612.04220"
   }
 ]
