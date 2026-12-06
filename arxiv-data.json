@@ -1428,6 +1428,81 @@
   },
   {
     "authors": [
+      "Yuye Li",
+      "Liulei Li",
+      "Ruoyu Qi",
+      "Guanghui Ren",
+      "Wei-Shi Zheng",
+      "Wenguan Wang"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "Hugging Face Papers",
+    "summaryHtml": "映像を手がかりに行動を決めるワールド・アクションモデルでは、行動のひとまとまりを生成するたびに10回の逐次的なノイズ除去が必要で、推論時間の大半を占めていた。投機的デコーディングは安価な下書きを教師モデルに検証させることで高速化を図るが、下書きと教師を二者択一として扱い、採用された下書きをさらに磨く余地や、棄却された下書きに残る有用な情報を見逃していた。本論文はこの点を改め、下書きと凍結した教師が実行するすべてのチャンクを共同で作る枠組みSpecWAMを提案する。<br><br>キャッシュを意識した下書きモデルが教師のキャッシュを読み、チャンク全体を一度の下書きで提示する。続くバッチ内チェック＆描き直しでは、下書きを低ノイズと高ノイズの2水準にノイズを加え、教師がそれぞれに1ステップずつを1回のバッチ呼び出しで実行する。低ノイズ側は採用された下書きを修正し、高ノイズ側は棄却された下書きを描き直す。学習するのは330万パラメータのLoRAのみで、学習時間は1GPU時間未満と、一段階の学生モデルに報告された時間の180分の1以下だ。<br><br>同じ下書きを用いた比較で、SpecWAMは投機的デコーディングをRoboTwin 2.0で18.84%上回り、教師の呼び出しは2.70回から1回に減った。キャッシュ付き映像のワールド・アクションモデル2種に載せると、10ステップの教師と同等の性能をRoboTwin 2.0とLIBEROで示し、LIBERO-Plusではゼロショットでも並んだ。ビット不変の実行エンジンと組み合わせると、公式の教師より最大23.7倍速く動いた。出典：Hugging Face Papers",
+    "timestamp": 1796256000000,
+    "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+    "titleJa": "SpecWAM――下書きと修正でワールド・アクションモデルをリアルタイム化する",
+    "url": "https://arxiv.org/abs/2612.05210"
+  },
+  {
+    "authors": [
+      "Yusuf Dalva",
+      "Arpit Bansal",
+      "Ashwini Pokle",
+      "Peyman Milanfar",
+      "Mauricio Delbracio"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "複数の解像度やアスペクト比にまたがって生成ビジョンモデルを直接学習するのは、従来のパッチ式トークナイザではコストが高い。視覚トークン数は画像面積に比例して増え、拡散トランスフォーマーの自己注意の計算量はトークン数の2乗で増える。本論文は、潜在系列長をパッチ格子から切り離す連続視覚トークナイザScaleTokを提案し、トークン予算をどう配分すべきかを問う。<br><br>連続アスペクト対応位置埋め込みCAPEは、共有の座標格子を各アスペクト比に合わせて切り取ってから補間する。これにより、固定・平方根・線形の3種の配分を、4種のImageNet-1K形状で同時に学習する1つのトークナイザで比較できる。トークナイザ内部の容量と生成器に渡す視覚予算を区別するため、クラス名と視覚予算を固定したまま、パディングしたテキスト位置の数を変えて調べた。<br><br>ViT-B/16では、追加のテキスト位置は固定・平方根配分で大きな画像の再構成FIDを改善したが、線形配分では悪化し、視覚予算が限られるときにレジスタのような役割を果たすことが示唆された。視覚予算は画像面積の平方根に比例させて伸ばしても、再構成の忠実度と生成品質を保てた。512×512でテキスト位置256の条件では、平方根配分は線形とほぼ同等の再構成FIDを半分の視覚トークンで達成し、生成FIDもほぼ同等で、1ステップあたりのDiT-XL推定コストはおよそ半分だった。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "ScaleTok: How Should Latent Token Budgets Scale for Diffusion Transformers?",
+    "titleJa": "ScaleTok――拡散トランスフォーマーで潜在トークン予算をどう伸ばすべきか",
+    "url": "https://arxiv.org/abs/2612.06314v1"
+  },
+  {
+    "authors": [
+      "Zuhao Liu",
+      "Tolga Birdal"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "器用な操作の先行知識を学ぶには、少数のデモから、物体に依存するロボットハンドの配置空間をモデル化しなければならない。本論文は、身体構造をまたぐ物体対応の幾何学的ニューラル距離場DexNDFを提案する。回転関節を円の積の上に表すTorusHandにより、関節の幾何を扱いやすくする。身体ごとの埋め込み、物体対応の把持プーリング、負例サンプリングを通じて、距離場の勾配をリーマン・スコアへ結びつける共有の条件付き場を学ぶ。<br><br>この場はエネルギーに基づくモデルとして定式化され、距離の回帰に加えてスコア方向の教師信号を与える。新たに提案する確率的焼きなまし測地射影は、ノイズ除去とサンプリングを統一する。未知のハンドへのゼロショット汎化では、運動学的対応だけを用いて軽量なアダプタを学習し、対象ハンドとの相互作用データは不要だ。<br><br>6種の学習用身体構造と1種の未知ハンドでの評価では、姿勢のノイズ除去、姿勢生成、器用な把持、強化学習による模倣学習、モデル予測制御のいずれでも性能が改善した。物体と身体構造の違いをまたいで共有できる距離場が、器用な操作の学習に有効な先行知識となることが示された。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+    "titleJa": "DexNDF――物体を意識した器用なロボットハンドの幾何学的先行知識",
+    "url": "https://arxiv.org/abs/2612.06306v1"
+  },
+  {
+    "authors": [
+      "Ijay Narang",
+      "Jia Deng"
+    ],
+    "categories": [],
+    "field": "arXiv",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-03T00:00:00Z",
+    "source": "arXiv",
+    "summaryHtml": "視覚方策はしばしばカメラ画像の全体を毎ステップ処理するが、制御に関わるのはごく狭い領域だけということが多い。本論文は、ピクセル数に厳しい上限を課したうえでの行動クローニングを扱い、どこを見るかと何をするかを同時に学ぶ手法GlimpseBCを提案する。モデルはオフラインの全体像の軌跡から、注視位置と行動を共同で学習する。<br><br>学習時は微分可能な切り出しで全体像の軌跡から注視位置を学び、推論時は硬い切り出しに切り替えるため、モデルが全体像の観測にアクセスすることはない。RoboMimicとPush-Tでは、同等の構造の全体像方策と競合する性能を示しながら、学習と推論の両方で計算コストを下げた。LIBERO-Spatialのベンチマークでは、狭い注視が苦手な場面も調べた。<br><br>全体像を見ずに必要な場所だけを見る方策でも、操作タスクで十分な性能が出ることが示された。視覚方策の計算を必要な注視に絞る設計が、効率と性能の両立に寄与することが確認された。どこを見るかを学習で決める発想が、視覚に基づくロボット制御の計算コストを下げる道を開く。コードは公開されている。出典：arXiv",
+    "timestamp": 1796256000000,
+    "title": "GlimpseBC: Learning Saccadic Visual Policies from Global View Demonstrations",
+    "titleJa": "GlimpseBC――全体像のデモからサッケード型の視覚方策を学ぶ",
+    "url": "https://arxiv.org/abs/2612.06251v1"
+  },
+  {
+    "authors": [
       "Sandra Monika Frycz",
       "Marek Binder"
     ],
@@ -1518,84 +1593,5 @@
     "title": "The Short General Attitudes Towards Artificial Intelligence Scale in Japan: Psychometric Validation and Exploratory Measurement Invariance with the Original UK Sample",
     "titleJa": "日本版・AIへの一般的態度尺度（短縮版）の心理測定学的検証――英国原版との比較",
     "url": "https://osf.io/preprints/psyarxiv/fjdn6_v4/"
-  },
-  {
-    "authors": [
-      "Agnieszka Szczotka",
-      "Vera Hagemann",
-      "Agnieszka Skorupa"
-    ],
-    "categories": [],
-    "field": "Frontiers in Psychology",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "Frontiers in Psychology",
-    "summaryHtml": "将来の火星ミッションでは、乗員と地球の同期通信が制限され、健康モニタリングと支援に使う私的な心理面談も難しくなる。受動センサーや質問票、検査は通信遅延の中でも使えるが、人との対話を再現するものではない。本論文は、機上の会話AIエージェントを自己開示の相手とみなすことを提案する展望論文である。<br><br>ただし会話AIが役立つかどうかは技術の成熟度だけでなく、宇宙飛行士が自分の状態についての情報を預ける相手として十分に安全だと感じるかどうかにかかる。宇宙飛行の文献は、症状の過小報告、プライバシーやキャリアへの懸念、地上要員とのやり取りのフィルタリングを示している。AIへの自己開示の実態と、開示された情報の妥当性を調べる必要がある。<br><br>著者らは、会話AIをモニタリング道具として検討する前に、宇宙飛行士の実際の自己開示行動と開示情報の妥当性に関する研究を進めるべきだと提言する。技術が使えても、人が安心して話せる相手でなければ、健康モニタリングの手段にはならないという指摘である。出典：Frontiers in Psychology",
-    "timestamp": 1796169600000,
-    "title": "Conversational artificial intelligence as a potential recipient of self-disclosure in astronaut wellbeing monitoring",
-    "titleJa": "会話AIは宇宙飛行士の自己開示の相手になれるか――火星ミッションの心の健康モニタリングに向けて",
-    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2023573"
-  },
-  {
-    "authors": [
-      "Aishwarya Rajesh",
-      "Timothy O. Laumann",
-      "Qing Wang",
-      "Meng Jiang",
-      "Yong Wang",
-      "Deanna Barch",
-      "Benjamin P. Kay",
-      "Roselyne J. Chauvin",
-      "Joshua S. Shimony",
-      "Ashley C. Meyer",
-      "Nico U. F. Dosenbach",
-      "Evan M. Gordon"
-    ],
-    "categories": [],
-    "field": "Nature Communications",
-    "genre": "Neuroscience",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "Nature Communications",
-    "summaryHtml": "外傷性脳損傷は認知と感情を支える白質の経路を乱すが、拡散テンソル画像（DTI）では回復との関連が限定的にしか示されてこなかった。再編が複雑で個人差が大きいため、単発の計測では回復の過程を捉えきれない可能性がある。<br><br>本研究は複雑性軽度脳外傷後の白質回復を、緻密な縦断画像で追跡した。20代女性の参加者（交通事故、GCS15、意識消失や健忘なし、右側頭部の硬膜下血腫）と同年代の男性対照者が、半年と1年で計28回のMRIセッションを受けた。参加者では多くの線維束で異方性比（FA）が低下したのち18週ごろに反転し、長期にわたる非線形の再編が明らかになった。30代女性の2人目の参加者（13回）でもFAは多くの線維束で低下したが、1年後の値は回復方向へずれ、遅れた非単調な変化が示唆された。FAの軌跡は認知と感情の改善を媒介し、FAが損傷だけでなく能動的な回復過程を反映することが示された。<br><br>1人目の参加者では拡散基底スペクトル画像により、線維・細胞性・細胞外水分・灌流に関連する成分が協調して変化し、多面的な再編の証拠が得られた。回復は2週間という臨床上の想定を超えて続くことが示され、軌跡に基づく個別化された回復の枠組みが支持された。ただし対象は2名の事例研究であり、一般化にはさらなる検証が要る。出典：Nature Communications",
-    "timestamp": 1796169600000,
-    "title": "Prolonged white matter remodeling trajectories associate with cognitive and emotional recovery after mild traumatic brain injury",
-    "titleJa": "軽度脳外傷後の白質は数か月かけて再編される――認知・感情の回復と連動する長期変化",
-    "url": "https://www.nature.com/articles/s41467-026-79366-z"
-  },
-  {
-    "authors": [
-      "Zhihao Ma",
-      "Junhua Dang",
-      "Yufei Zhang"
-    ],
-    "categories": [],
-    "field": "OSF Preprints",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "OSF Preprints",
-    "summaryHtml": "大規模言語モデル（LLM）は今や社会科学の分析道具であり、同時に人間の代理でもある。だがモデル内部の幾何学が、性格のような科学的概念や個人差をどう表象しているかは未解明だった。本研究は性格をベンチマークとして、21のオープンウェイトLLM、6つの性格検査、多言語、2つの調査データによる参加者シミュレーションで検証した。<br><br>結果として、モデルの幾何学は理論的な階層よりも人間の回答パターンに近い対応を示した。ただしその対応は、人間と理論の一致度には及ばなかった。項目を検査全体の文脈で提示すると特性の区別は鋭くなり、構成概念の方向の関係からは確立した外的関連の符号を復元できた。一方、同じ個人でもモデルや入力が変わると異なる表象コミュニティを形成した。豊かな個人情報は個別化を高め、観測された特性スコアと強く相関する特徴は特性の一致を強めたが、回答バイアスの対応は弱かった。<br><br>LLMが科学的探究を媒介するなかで何を保持し、何を再編し、何を置き去りにするかを照らし出す結果である。性格を測る道具としてのLLMの限界と可能性を示すもので、モデルを人間の代理として使う際の注意点を示唆する。出典：OSF Preprints",
-    "timestamp": 1796169600000,
-    "title": "Personality Geometry in Large Language Models",
-    "titleJa": "大規模言語モデルのパーソナリティ幾何学――21モデル・6尺度で検証する性格の表象",
-    "url": "https://osf.io/preprints/psyarxiv/7d35p_v1/"
-  },
-  {
-    "authors": [
-      "Amanda Kavner"
-    ],
-    "categories": [],
-    "field": "OSF",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-02T00:00:00Z",
-    "source": "OSF Preprints",
-    "summaryHtml": "大規模言語モデル（LLM）は言葉や数値で確信度を報告し、人はそれを頼りにするかどうかを決める。だがその報告が本当にメタ認知を反映しているのかは論争が続いており、これまでの研究は測定中心で理論が乏しかった。本稿は人間とLLMの双方で、確信度を知識の直接の読み出しではなく利用可能な手がかりからの推論と捉える二チャンネル推論理論を提案する。<br><br>手続き的チャンネルはトークン尤度など生成時の証拠を読み出し、宣言的チャンネルはその証拠をもう一度ノイズの多い形でサンプリングし、事後学習や引き出し形式による基準シフトを受けて明示的な報告を作る。理論は二次信号検出モデルとして定式化され、自己整合性・推論・棄却にも拡張された。言語的確信度が集団のヘッジ規範の模倣にすぎないという説や、サンプルした回答間の一致を反映するという説と、公表された知見とシミュレーションで比較している。<br><br>公表結果は課題依存の手がかりによる読み出し説を支持したが、読み出し説と模倣説を分ける決定的な検証を含むデータセットはまだ存在しない。著者は難易度内での分解能検証、合意性検証、推論における検証と確認が誤りへの確信度に逆の効果をもたらすことなど、人間のベンチマークと反証条件を備えた6つの予測を導き、AIへの較正された依存のあり方への示唆を論じている。出典：OSF Preprints",
-    "timestamp": 1796169600000,
-    "title": "Procedural Readout and Declarative Report: A Two-Channel Inferential Theory of  Metacognition in Large Language Models",
-    "titleJa": "大規模言語モデルのメタ認知――確信度を読み解く二チャンネル推論理論",
-    "url": "https://osf.io/preprints/psyarxiv/3cyr7_v1/"
   }
 ]
