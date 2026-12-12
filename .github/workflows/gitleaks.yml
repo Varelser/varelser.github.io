@@ -2,6 +2,10 @@
 # Runs gitleaks on every push and pull request. A red check means a secret
 # was found in the diff/history — it does not block direct pushes by itself
 # (no branch protection), but makes leaks visible immediately.
+# Since 2026-12-12 the scan runs the gitleaks binary directly (pinned
+# 8.30.1, checksum-verified) instead of gitleaks/gitleaks-action@v2: the
+# action intermittently failed with "missing gitleaks license" when its
+# unauthenticated license check hit GitHub API rate limits.
 name: gitleaks
 
 on:
@@ -18,4 +22,26 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-      - uses: gitleaks/gitleaks-action@v2
+      - name: Install gitleaks 8.30.1
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o /tmp/gitleaks.tar.gz
+          echo "551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  /tmp/gitleaks.tar.gz" | sha256sum -c -
+          sudo tar -xzf /tmp/gitleaks.tar.gz -C /usr/local/bin gitleaks
+          gitleaks version
+      - name: Run gitleaks
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PUSH_BEFORE: ${{ github.event.before }}
+          PUSH_AFTER: ${{ github.sha }}
+        run: |
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            LOG_OPTS="--no-merges ${PR_BASE_SHA}...${PR_HEAD_SHA}"
+          elif [ -n "$PUSH_BEFORE" ] && [ "$PUSH_BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            LOG_OPTS="--no-merges ${PUSH_BEFORE}...${PUSH_AFTER}"
+          else
+            LOG_OPTS="-1"
+          fi
+          echo "gitleaks scan range: ${LOG_OPTS}"
+          gitleaks git --redact -v --log-opts="$LOG_OPTS" .
