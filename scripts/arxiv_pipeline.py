@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fixed pipeline for the Research Digest pages (arxiv.html) of varelser.github.io.
+"""Fixed pipeline for the Research Digest pages (arxiv.html) of varelser.com.
 
 This script is the canonical, deterministic half of the hourly update.
 The selecting/summarizing (LLM) half stays with the calling agent; everything
@@ -178,7 +178,7 @@ def build_feed(articles, updated_at_iso: str) -> str:
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0">\n<channel>\n'
         " <title>Research Digest（研究論文ダイジェスト）</title>\n"
-        " <link>https://varelser.github.io/arxiv.html</link>\n"
+        " <link>https://varelser.com/arxiv.html</link>\n"
         " <description>arXiv・Crossref・PubMed など複数の学術ソースから集めた研究論文を、"
         "日本語要約・ジャンル分類付きで届ける Research Digest の新着フィード</description>\n"
         " <language>ja</language>\n"

@@ -341,7 +341,7 @@ def build_feed(articles, updated_at_iso):
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0">\n<channel>\n'
         " <title>Instruments News（楽器ニュース）</title>\n"
-        " <link>https://varelser.github.io/instruments-news.html</link>\n"
+        " <link>https://varelser.com/instruments-news.html</link>\n"
         " <description>国内外の楽器ニュースを日本語要約で届ける Instruments News の新着フィード</description>\n"
         " <language>ja</language>\n"
         f" <lastBuildDate>{format_datetime(parse_iso(updated_at_iso))}</lastBuildDate>\n"

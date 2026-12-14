@@ -22,7 +22,7 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 
-# Sources already verified live in the varelser.github.io world fetcher
+# Sources already verified live in the varelser.com world fetcher
 # (2026-11-12) and relevant to Japanese domestic politics, plus NHK politics
 # probed fresh from this environment (world fetcher's 2026-11-12 probe was a
 # different environment; the probe result here is recorded in the summary).

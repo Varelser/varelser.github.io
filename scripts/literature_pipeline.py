@@ -341,7 +341,7 @@ def build_feed(articles, updated_at_iso):
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0">\n<channel>\n'
         " <title>Literature News（文学ニュース）</title>\n"
-        " <link>https://varelser.github.io/literature-news.html</link>\n"
+        " <link>https://varelser.com/literature-news.html</link>\n"
         " <description>国内外の文学・小説・詩・書評・翻訳文学・出版ニュースを日本語要約で届ける Literature News の新着フィード</description>\n"
         " <language>ja</language>\n"
         f" <lastBuildDate>{format_datetime(parse_iso(updated_at_iso))}</lastBuildDate>\n"

@@ -341,7 +341,7 @@ def build_feed(articles, updated_at_iso):
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<rss version="2.0">\n<channel>\n'
         " <title>Japan Politics（国内政治ニュース）</title>\n"
-        " <link>https://varelser.github.io/jp-politics-news.html</link>\n"
+        " <link>https://varelser.com/jp-politics-news.html</link>\n"
         " <description>日本の国会・政党・内閣・選挙・自治体など国内政治ニュースを日本語要約で届ける Japan Politics の新着フィード</description>\n"
         " <language>ja</language>\n"
         f" <lastBuildDate>{format_datetime(parse_iso(updated_at_iso))}</lastBuildDate>\n"
