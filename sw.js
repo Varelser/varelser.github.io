@@ -1,5 +1,5 @@
 // Noise PWA service worker: cache-first for the app shell, stale-while-revalidate.
-// Hosts: varelser.github.io (app at /noise.html; the origin root is a different
+// Hosts: varelser.com (app at /noise.html; the origin root is a different
 // page, so only /noise.html is treated as the app document there) and
 // Cloudflare Pages (app also served at /, /index.html and /noise due to
 // pretty-URL canonicalisation).

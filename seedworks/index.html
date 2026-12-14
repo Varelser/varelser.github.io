@@ -8,10 +8,10 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="SeedWorks — 統合シード作品機">
 <meta property="og:description" content="SeedWorks は、1つのマスターシードから音楽・音響・映像など7つの生成アプリの作品レシピを決定的に導出する、VARELSER の統合シード作品機です。">
-<meta property="og:url" content="https://varelser.github.io/seedworks/">
-<meta property="og:image" content="https://varelser.github.io/img/emblem.png">
+<meta property="og:url" content="https://varelser.com/seedworks/">
+<meta property="og:image" content="https://varelser.com/img/emblem.png">
 <meta name="twitter:card" content="summary">
-<link rel="canonical" href="https://varelser.github.io/seedworks/">
+<link rel="canonical" href="https://varelser.com/seedworks/">
 <style>
   :root{ --bg:#0b0b0c; --panel:#121213; --line:#2c2c2e; --txt:#e8e8e8; --dim:#9a9a9e; --accent:#f2f2f2; }
   *{ box-sizing:border-box; }
@@ -236,7 +236,7 @@ const MEIKYO_GENRE_SCALES={
 const MEIKYO_CHORDS=['C','Am','F','G','Dm','Em','Cmaj7','Am7','Fmaj7','G7','Dm9','Em7b5','Asus4','Bsus2','Dsus4'];
 
 /* --- Lien の実データ (本体コードから抽出: PRESET_DEFAULTS / PRESETS / sanitize・共有エンコード) --- */
-const LIEN_URL='https://varelser.github.io/lien.html';
+const LIEN_URL='https://varelser.com/lien.html';
 const LIEN_PRESET_DEFAULTS={ particleCount:6000, stepsPerLine:2000, stepLength:1.0, noiseFreq:0.0006, curlStrength:1.5, lineWidthMin:0.5, lineWidthMax:1.5, opacity:12, clustering:0.0, waveMode:'perlin', flowDirection:'omni', seed:1, zoom:1.0, colorInvert:false, lineColor:'#ffffff' };
 const LIEN_PRESETS={
   drift:    { seed: 1,     flowDirection: 'omni', waveMode: 'perlin', stepsPerLine: 2000, stepLength: 1.0, noiseFreq: 0.0006,  curlStrength: 1.5, particleCount: 6000,  clustering: 0,    opacity: 12, lineWidthMin: 0.5, lineWidthMax: 1.5 },
@@ -252,11 +252,11 @@ const LIEN_PRESET_KEYS=Object.keys(LIEN_PRESETS);
 function lienEncodeShare(cfg){ return btoa(unescape(encodeURIComponent(JSON.stringify(cfg)))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''); }
 
 /* --- Leary / TOPO の URL --- */
-const LEARY_URL='https://varelser.github.io/leary.html';
-const TOPO_URL='https://varelser.github.io/topo.html';
+const LEARY_URL='https://varelser.com/leary.html';
+const TOPO_URL='https://varelser.com/topo.html';
 
 /* --- Yayoi の実データ (本体コードから抽出: DEFAULT_CONFIG / PRESETS / applyPresetConfig / encodeShareConfig) --- */
-const YAYOI_URL='https://varelser.github.io/yayoi.html';
+const YAYOI_URL='https://varelser.com/yayoi.html';
 const YAYOI_SHAPE_ORDER=['circle','square','triangle','pentagon','hexagon','octagon','star','diamond','cross','ring','heart','arrow'];
 function yayoiDefaultMap(v){ const o={}; for(const k of YAYOI_SHAPE_ORDER) o[k]=v; return o; }
 /* DEFAULT_CONFIG と同一 (seed は本体では Date.now() だが、ここではプリセット適用時に導出シードで上書きされる) */
@@ -281,8 +281,8 @@ const T_JP_A=['静かな','遠い','硝子の','鉄の','月下の','漂う','�
 const T_JP_B=['潮汐','庭園','機械','合唱','残響','記録','回路','祭祀','水位','標本'];
 
 /* --- 本体URL --- */
-const MEIKYO_URL='https://varelser.github.io/meikyoshisui/';
-const NOISE_URL='https://varelser.github.io/noise.html';
+const MEIKYO_URL='https://varelser.com/meikyoshisui/';
+const NOISE_URL='https://varelser.com/noise.html';
 const KG_URL='https://monosphere.pages.dev/';
 const KG_PRESET_JSON='https://monosphere.pages.dev/presets/';
 
