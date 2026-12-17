@@ -1328,6 +1328,60 @@
   },
   {
     "authors": [
+      "Ardalan Aryashad",
+      "Parsa Razmara",
+      "Tina Khezresmaeilzadeh",
+      "Sajjad Ghiasvand",
+      "Seyedarmin Azizi"
+    ],
+    "categories": [],
+    "field": "agentic video tracking",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-15",
+    "source": "arXiv",
+    "summaryHtml": "参照動画オブジェクトセグメンテーションは、文で記述された対象を動画全体にわたって切り出し追跡する課題である。動き、消失、似た対象との相互作用を経ても対象の同一性を保たなければならず、誤った対応付けは多くのフレームにわたって持続してしまう。本研究は、マルチモーダル大規模言語モデルに「見る・追う・再考する」ためのツールを与えた、訓練不要のエージェント的フレームワークReSightを提示する。<br><br>エージェントは視覚的検査、点ベースのマスク編集、追跡の伝播、編集可能な書き込みメモリを組み合わせ、元の参照表現を追い続ける。現在の予測と短い視覚履歴が判断材料となり、メモには観察、不確実性、次回確認の計画が記録される。修正したマスクを見直し、対象の選択を再考し、対象が不在だと判定し、再検査のタイミングも自ら選べる。推論時には現在と過去の観察のみを使い、注釈は受け取らず、既に出力した予測は修正できない。<br><br>ReasonVOS、MeViS、Long-RVOSで評価した結果、J&Fはそれぞれ79.6％、88.1％、77.1％に達した。Qwen3-VL-8Bを用いたReasonVOS動画の統制研究では、後の判断が、同じ初期選択を介入なしに伝播させる場合と比べてJ&Fを絶対値で7.5ポイント改善した。動画の進行に伴って対象の同一性を見直し、新しい視覚的証拠に基づいて行動することの価値が示されている。出典： arXiv",
+    "timestamp": 1797292800000,
+    "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+    "titleJa": "ReSight――参照動画オブジェクトセグメンテーションのためのエージェント的追跡",
+    "url": "https://arxiv.org/abs/2612.25148v1"
+  },
+  {
+    "authors": [
+      "Yasmin Moslem",
+      "John D. Kelleher"
+    ],
+    "categories": [],
+    "field": "LLM serving latency",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-15",
+    "source": "arXiv",
+    "summaryHtml": "大規模言語モデル（LLM）を運用するハードウェアを選ぶには、まだ測定されていないGPUやモデルに対するレイテンシ推定が必要である。本研究は、GPU、モデル、デプロイ構成が訓練データと異なる場合に推定誤差がどう変化するか、そして対象GPUでの1回の測定が推定をどれだけ改善するかを調べた。出力トークン当たり時間（TPOT）を、公開仕様から計算するルーフライン上限と、それへの学習済み補正で予測する。<br><br>公開ベンチマークInferenceXの3,286ランからGPU、GPUファミリー、モデル、アテンション設計をホールドアウトし、さらに11種類のGPUで自ら測定した5バッチ（ServeRoofline-Benchとして公開）で盲検テストを行った。訓練データ近傍では学習手法のTPOT誤差中央値は11.7〜12.4％で、上限のみの68.5％を大きく下回った。一方、InferenceXのみで訓練した補正は自前ランの約9割でレイテンシを過大推定した。これはInferenceXの多くが4〜8GPUで大モデルを運用し上限から遠いのに対し、自前ランの多くは1〜2GPUで上限に近いためである。<br><br>自前ラン530件を訓練に加えると、全訓練データに含まれない3GPUでの補正誤差中央値は63.0％から11.5％へ低下した。対象GPUで短いランを1回行えば、上限の再スケーリングによりNVIDIA GPUの全盲検テストで誤差中央値7％未満、AMD MI350Xでも21.7〜23.3％となった。著者らは、デプロイ測定前にTPOTを推定するツールServeRooflineも公開している。出典： arXiv",
+    "timestamp": 1797292800000,
+    "title": "Estimating LLM Serving Latency Near and Beyond the Training Data",
+    "titleJa": "訓練データの近傍とその外側におけるLLM推論レイテンシの推定",
+    "url": "https://arxiv.org/abs/2612.25078v1"
+  },
+  {
+    "authors": [
+      "Anurag Shekhar",
+      "Thulile L. Ngonyama-Ndou"
+    ],
+    "categories": [],
+    "field": "algorithmic technostress",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-15",
+    "source": "Frontiers in Artificial Intelligence",
+    "summaryHtml": "生成AIはコードを書き、情報を分析し、問題解決を助けられるようになった。仕事を容易にする一方で、雇用の安定、専門的スキル、人間の専門性の価値への懸念も高めている。従来のテクノストレス研究は主に職場テクノロジーを使う圧力を検討してきたが、本研究はAIが専門的仕事の一部も遂行する場合に生じうる負担を検討する。<br><br>混合手法のクリティカルケース設計を用い、生成AIとソフトウェア工学に関する単一の議論からRedditコメント1,631件を分析した。反射的テーマ分析では高スコアの400件を検討し、トピックモデリングで議論全体のパターンを特定した。インドのソフトウェアエンジニア21名への調査が実務者の視点を補った。質的分析により「アルゴリズミック・テクノストレス」の暫定的6次元が精緻化された。AI関連の成果期待からの圧力（アルゴリズミック評価負担）、職を失う恐れ（自動化不安）、専門スキルを使う・伸ばす機会の減少（スキル価値低下負担）である。<br><br>残りの3次元は、自分が置き換えられることへの関与感（共犯感負担）、主にコストや成果として価値づけられる感覚（アルゴリズミック非人間化負担）、AIが共有タスクを担うことで同僚との交流が減ること（関係媒介負担）だった。コメントでは生産性・学習・問題解決の利点も語られており、利点と懸念は共存しうる。6次元は暫定的で、職業や組織設定を越えたさらなる検証が必要だと著者らは述べる。出典： Frontiers in Artificial Intelligence",
+    "timestamp": 1797292800000,
+    "title": "Algorithmic Technostress: extending technostress theory for generative artificial intelligence in knowledge work",
+    "titleJa": "アルゴリズミック・テクノストレス――知識労働における生成AIへテクノストレス理論を拡張する",
+    "url": "https://www.frontiersin.org/articles/10.3389/frai.2026.1971197"
+  },
+  {
+    "authors": [
       "Salman Majeed",
       "Woo Gon Kim"
     ],
@@ -1734,67 +1788,5 @@
     "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
     "titleJa": "解釈可能性には行動が必要である――信念・欲望の帰属を厳密にテストするために",
     "url": "https://arxiv.org/abs/2612.22864"
-  },
-  {
-    "authors": [
-      "Paul LaPosta"
-    ],
-    "categories": [],
-    "field": "agent governance operational legibility",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "Frontiers in Artificial Intelligence",
-    "summaryHtml": "エージェントは、責任あるチームがその行いを説明・操作・異議申立てできないまま、重大な変更を終えることがある。サービステレメトリは、次の変更や障害まで理解の喪失を明らかにしないかもしれない。「運用上の可読性」は、帰結に比例した十分な分散的理解の能力を指す。社会技術的ワークフローに責任を持つ人々は、忠実な説明を得て、その根拠に異議を唱え、有用な決定がまだ可能なうちに正当な権限に到達できなければならない。<br><br>本論文は、競合テレメトリとMap, Probe, Trace, Teach（MPTT）に関する公表済みAAAI提案を、組織的知識、システム保証、人間の制御、人々が異議を唱えられる条件についての学際的検討へ拡張する。運用事例は仕事・理解・制御の間の6つの提案された分離を動機づけるが、これらは例示であり体系的サンプルではない。5つの反証可能な命題と6つの候補指標は、重大な引き継ぎの時限付き審査が有能な通常の保証に何を加えるかを問う。方法は統制された組織研究では検証されていない。<br><br>実践的関心は、エージェントが生成した仕事を引き継ぐ人々のために、リーダーが保持する知識と異議申立ての機会である。AIエージェントのガバナンスを「説明可能性」から「引き継ぐ側の理解と異議の可能性」へずらす視点が提示される。出典： Frontiers in Artificial Intelligence",
-    "timestamp": 1797206400000,
-    "title": "Operational legibility in agent-mediated business workflows: conflict telemetry, human accountability, and the governance of intelligent transformation",
-    "titleJa": "運用上の可読性――エージェントが仕事を終えても、責任あるチームが説明・操作・異議申立てできるか",
-    "url": "https://www.frontiersin.org/articles/10.3389/frai.2026.2029967"
-  },
-  {
-    "authors": [
-      "Yuanzhe Ni",
-      "Zhangzheng Tu",
-      "Yao Mu"
-    ],
-    "categories": [
-      "cs.RO"
-    ],
-    "field": "robot manipulation multimodal reasoning action priors",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "arXiv",
-    "summaryHtml": "マルチモーダル大規模言語モデル（MLLM）を基盤とするロボット利用エージェントは、タスクを推論し制御プログラムを生成できる。しかし操作タスクには、自然言語やコードで明示的に指定しにくい複雑な物理的相互作用がしばしば含まれる。一方、相互作用データから振る舞いを学ぶ行動基盤モデルは、複雑なタスク推論や失敗からの回復に苦労する場合がある。本研究はこの両者の弱点を補い合う統合の枠組みを提案する。<br><br>PRIORAはMLLMを中心に構築されたロボット利用エージェントのハーネスであり、共有の行動インターフェースを通じてマルチモーダル推論と学習済み行動事前分布を統合する。行動基盤モデルからの運動提案は、実行可能な軌道としてだけでなく、MLLM自身の行動推論と生成の基盤としても働く。マルチモーダルな行動表現、外部ツール、スキルを用い、エージェントは観測環境の文脈で候補運動を反復的に推論し、提案行動を選択的に保持・改良・置換しながら、後続の行動生成を導く言語指示を動的に適応させる。<br><br>GPT-6.3 AstraとWALL-OSS 1.0 Liteを用いた評価では、PRIORA-FullはRoboDojoの5つの能力次元で平均85.28%の成功率を達成し、42タスク中34タスクで80%を超えた。Openを除く4次元ではPRIORA-Fullが89.31%、RoboDojo Agent Track向け変種PRIORA-RGBが85.42%の平均成功率を示した。推論と学習済み行動の統合が汎用操作に有効であることを示す結果である。出典： arXiv",
-    "timestamp": 1797206400000,
-    "title": "PRIORA: Integrating Multimodal Reasoning and Learned Action Priors for Generalist Robot Manipulation",
-    "titleJa": "PRIORA――マルチモーダル推論と学習済み行動事前分布を統合する汎用ロボット操作エージェント",
-    "url": "https://arxiv.org/abs/2612.22936v1"
-  },
-  {
-    "authors": [
-      "Yuxuan Gu",
-      "Xiaocheng Feng",
-      "Kun Zhu",
-      "Lunjun Liu",
-      "Zhihao Yao",
-      "Lei Huang",
-      "Weihong Zhong",
-      "Bing Qin"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ],
-    "field": "LLM safety jailbreak smoothing defense",
-    "genre": "Ethics / Safety",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "arXiv",
-    "summaryHtml": "大規模言語モデル（LLM）は広範な安全性アライメントにもかかわらず、ジェイルブレイク攻撃に依然として脆弱である。スムージングに基づく防御手法はLLM固有の安全性能力を活用できるが、その有効性はジェイルブレイク攻撃の脆さに依存し、攻撃文脈の意味的マージンが大きくなると低下する。著者らは、成功する攻撃が通常、入力空間の低確率領域を悪用しており、そこではLLMの安全境界が信頼性高く一般化しにくいことを観察した。<br><br>そこで本研究は、摂動をより高密度な領域へ誘導することでLLMの安全性機構の有効性を回復させる方策を提案する。具体的には、ランダムノイズと、文脈依存入力分布の対数密度へのGauss-Southwell型反復上昇を組み合わせた勾配誘導スムージングを提示する。単にランダムに揺らすのではなく、自然な入力分布の密度が高い方向へ意図的に寄せることで、モデルが本来備える安全な振る舞いが働く領域に戻すという発想である。<br><br>4種類のジェイルブレイク攻撃と3つの指示追従ベンチマークでの実験結果は、本手法がLLMの有用性を維持しながら安全性を効果的に改善することを示した。アライメントそのものを変えるのではなく、入力側の摂動設計で既存の安全能力を引き出す防御として、実運用への組み込み可能性が注目される。出典： arXiv",
-    "timestamp": 1797206400000,
-    "title": "Gradient-Guided Smoothing for LLM Safety Defense",
-    "titleJa": "勾配誘導スムージングによるLLM安全性防御――ジェイルブレイク攻撃を高密度領域へ誘導する",
-    "url": "https://arxiv.org/abs/2612.22423v1"
   }
 ]
