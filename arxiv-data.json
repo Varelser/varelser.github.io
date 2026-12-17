@@ -1088,6 +1088,74 @@
   },
   {
     "authors": [
+      "Renjitha Kulavil",
+      "Hari Prasad"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "field": "conformal prediction calibration leakage",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "共形予測は言語モデルの不確実性を定量化する手法として広がっているが、較正に使う例が微調整の段階ですでにモデルに触れられていると、その信頼性は損なわれうる。本研究は、8つのモデル・ベンチマーク設定にまたがる48の微調整済みチェックポイントで統制実験を行い、学習済みモデルとテスト問題を固定したまま較正プールだけを変えることで、較正例への曝露が経験的カバレッジに与える影響を切り分けた。<br><br>MMLUの3分割でQwen2.5-1.5Bを用いた場合、答えの文字への2エポックの教師あり学習により、名目90%目標でのカバレッジは、温存した較正例での90.0%から曝露した例での59.1%へ低下した。予測集合の平均サイズは2.28選択肢から0.98へ縮み、曝露較正では8.2%が空集合となった。較正例の半分だけが曝露していてもカバレッジは平均81.1%にとどまった。劣化の大きさはモデル、教師あり学習の戦略、非適合度スコア、乱数シードによって異なった。<br><br>事後的な比較では、累積スコアにより曝露時のカバレッジが参照課題で85.3%まで改善したが、予測集合の平均サイズは2.54へ増えた。著者らは、どの例がカバレッジを失うか、テキストベースのメンバーシップスコアがなぜ検出に失敗しうるか、曝露前のチェックポイントが代替の較正閾値推定に役立つかも検討し、信頼できる不確実性定量化には較正データの来歴が重要だと結論づけている。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+    "titleJa": "言語モデルの較正データ漏洩下における共形予測",
+    "url": "https://arxiv.org/abs/2612.27189"
+  },
+  {
+    "authors": [
+      "Dai Ba Nguyen",
+      "Tin Van Huynh",
+      "Kiet Van Nguyen",
+      "Ngan Luu-Thuy Nguyen"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "field": "citation-grounded question answering",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "質問応答システムは読んだ一節を引用することが増えているが、各主張が引用した文に実際に裏付けられているかを確認できる資源は少なく、ベトナム語では存在しなかった。本論文は、複数文書に対する引用根拠付き質問応答のための、著者らが知る限り初のベトナム語ベンチマークViOMuReを提示する。答えられる質問すべてに文単位の正解エビデンスを対応付け、モデルが回答を控えるべき2種類の「答えなし」設定も含む。<br><br>ViOMuReは6領域にわたる5,452件のLLM生成項目からなる。すべてのスコアは人間が監査した188件のゴールド集合（53の質問クラスターからの回答可能121件、ディストラクターのみ29件、文脈なし38件）で計算され、残りは開発・学習用のシルバー版として提供される。13モデルを評価した結果、正しい答えでも主張ごとに裏付けを引用していないことが多かった。また、検証したLLM検証器は単独では不十分で、一節をまたぐ推論を要する誤りの大半を見逃した。<br><br>探索的分析では、最も正確なモデルでは主に引用の置き場所の問題であり、各主張に引用するよう指示するとほぼ是正された一方、正確さの低いモデルでは裏付けのない引用や引用の欠落がより多かった。したがって引用スコアは引用ルールとプロンプトの双方に依存し、ベンチマークは両方を報告すべきだと著者らは推奨する。データ、ラベル、コードは論文採択時に公開予定である。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+    "titleJa": "言語モデルは発言内容を正しく引用しているか：ベトナム語ベンチマークViOMuReによる検証",
+    "url": "https://arxiv.org/abs/2612.27085"
+  },
+  {
+    "authors": [
+      "Avyav Kumar Singh",
+      "Alejo López-Ávila",
+      "Jose Luis Cantarero Delgado",
+      "Carlos Moral-Rubio",
+      "Rodrigo Agerri",
+      "Jezabel R. García",
+      "Antonio Tiene",
+      "Román Orús"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "field": "multilingual alignment over-refusal",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "大規模言語モデル（LLM）の安全性評価は通常、一度に一つの失敗だけを測る。過剰拒否（OR）のベンチマークは無害な要求への拒否を数え、有害性ベンチマークは有害な要求への回答（過少拒否、UR）を数える。本論文はSPAL-EUを導入する。これは12の欧州言語（うち6つは低資源言語）でLLM生成・自動検証された7,901件の合成最小ペアからなるベンチマークである。半分のペアでは安全な双子が有害な双子の警戒を呼ぶ文言を保ってORを試し、もう半分では有害な双子が通常の文言を保ってURを試す。<br><br>著者らは23モデルを181,723件の回答で評価し、2つのLLM判定者の判定を、人間ラベル1,122件で較正したスタック型分類器で組み合わせた。その結果、ORとURはモデル間でトレードオフの関係にあった（高資源言語でSpearmanのρ=-0.76）。すなわち、最も拒否しないモデルが有害な要求に最も応じており、ORが最低と最高の8モデルでは34.0%対12.1%だった。<br><br>低資源言語では、有害な要求への拒否が少なく（52.5%対62.2%）、その一部は一貫性のない回答によるもので、一貫した回答では有害な要求への完全・部分的応諾がより多かった（41.9%対36.7%）。全体として、片側だけをスコアリングすると、もう片側で失敗するモデルが有利になる。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+    "titleJa": "SPAL-EU：12の欧州言語における最小ペアで多言語アラインメントを測る",
+    "url": "https://arxiv.org/abs/2612.27083"
+  },
+  {
+    "authors": [
       "Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau"
     ],
     "categories": [],
@@ -1760,83 +1828,5 @@
     "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
     "titleJa": "SafeUMM――学習したプロンプト洗練と有用性配慮型報酬による統合マルチモーダルモデルの安全整合",
     "url": "http://arxiv.org/abs/2612.25141v1"
-  },
-  {
-    "authors": [
-      "Luca Zhou",
-      "Alessandro Zirilli",
-      "Donato Crisostomi",
-      "Amil Dravid",
-      "Emanuele Rodolà"
-    ],
-    "categories": [
-      "cs.CV",
-      "cs.CV",
-      "cs.AI",
-      "cs.LG"
-    ],
-    "field": "visual concept removal in VLMs",
-    "genre": "Ethics / Safety",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-15",
-    "source": "arXiv",
-    "summaryHtml": "整合訓練により、視覚言語モデル（VLM）は武器や流血のような有害な視覚概念についての要求を拒否できるようになる。しかしモデルはその概念自体を依然として認識しており、ジェイルブレイク用プロンプトによって応答に再浮上させることができる。本論文は、視覚概念の一部を視覚エンコーダの内部で直接取り除くことで、攻撃者が引き出すことをはるかに難しくできることを示す。<br><br>提案手法Agnosiaは、ファインチューニングを行わず、視覚エンコーダだけを編集して有害概念を除去する。第一に、言語モデルへ渡される視覚特徴から、テキストで定義された有害な方向を取り除きつつ、他の視覚情報を保持する。第二に、視覚エンコーダ内部に残る概念信号を、各有害概念の平均特徴を他画像の平均と等しくすることで弱める。40億から320億パラメータの7つのVLMで、一般的性能の小さな損失を全手法に等しく許す条件のもと、Agnosiaは検証された除去ベースラインすべてと、3つのアンラーニング手法よりも徹底的に有害概念を取り除いた。<br><br>5つのジェイルブレイク・プロンプトのうち最も強いものでは、有害概念への言及は14%まで減り、他のどの防御の半分未満だった。さらにAgnosiaは拒否訓練を補完し、有害要求への高い拒否率を保ちながら対象概念への言及を減らした。拒否の表層ではなく認識の基盤に介入する防御として注目される。出典： arXiv",
-    "timestamp": 1797292800000,
-    "title": "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning",
-    "titleJa": "Agnosia――ファインチューニングなしに視覚言語モデルから有害な視覚概念を取り除く",
-    "url": "http://arxiv.org/abs/2612.25035v1"
-  },
-  {
-    "authors": [
-      "Peter van den Bempt",
-      "Dennis Chong Yi Wu",
-      "Harmen de Weerd",
-      "Yftah Ziser"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.GT"
-    ],
-    "field": "LLM negotiation / theory of mind",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-15",
-    "source": "arXiv",
-    "summaryHtml": "LLMが交渉エージェントになるにつれ、どのモデルを選ぶかが、誰が得をし誰が譲歩するかを左右しうる。本研究は、こうした交渉の非対称性が、機能的な「心の理論」様の行動によって予測できるかを問う。ここでいう心の理論とは、信念を言葉で説明できることではなく、隠れた目標や相手のありうる反応についての再帰的な相手モデリングに行動が沿っているかどうかである。研究の舞台は、私的な目標と観測可能な資源を持ち、計算論的な心の理論エージェントの階層が確立している、混合動機の交渉ゲーム「Colored Trails」である。<br><br>各LLMの行動履歴に対して、ToM0、ToM1、ToM2およびランダム戦略を実装した受動的なシャドウエージェントが行動の尤度を計算し、ランダム効果ベイズモデル選択によって最もよく当てはまる再帰的プロファイルが同定された。その結果、GPT-OSSとClaude-Sonnet-4.6は一次の心の理論様戦略で最もよく説明されたのに対し、Gemini-2.5-Proは一貫して二次の心の理論様戦略で最もよく説明された。診断用ボードでは、無効ボードのペア除外後、GeminiはToM1ベースライン相手に94ゲーム中84ゲームで高配当の取引に到達したのに対し、Claudeは35ゲームにとどまった。GeminiとClaudeの直接対戦でも、平均効用利得はGeminiの383.23に対してClaudeは79.66だった。<br><br>これらの結果は、心の理論様の行動プロファイルがLLM交渉者同士の交渉力を予測できることを示している。モデルの「相手を読む」深さの違いが、実際の配分の非対称性として現れるという知見であり、交渉エージェントの選定や評価において行動プロファイルの測定が有用であることを示唆する。コードは公開されている。出典： arXiv",
-    "timestamp": 1797292800000,
-    "title": "When Theory of Mind Becomes Bargaining Power: Behavioral Profiles of LLM Negotiators",
-    "titleJa": "心の理論が交渉力になるとき――LLM交渉者の行動プロファイル",
-    "url": "https://arxiv.org/abs/2612.24649v1"
-  },
-  {
-    "authors": [
-      "Zoe Stanley",
-      "Bita Azari",
-      "Etienne Brisson",
-      "Lotenna Olisaeloka",
-      "Alona Fyshe",
-      "John-Jose Nunez",
-      "Ivan Torres",
-      "Yue Wang",
-      "H. Henny Yeung",
-      "Sally Xie",
-      "Alexander I. Wiesman",
-      "Angelica Lim"
-    ],
-    "categories": [
-      "cs.HC",
-      "cs.AI"
-    ],
-    "field": "AI chatbots / delusional beliefs",
-    "genre": "Ethics / Safety",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-15",
-    "source": "arXiv",
-    "summaryHtml": "AIチャットボットの長期利用は、「AI精神病」や「AI関連妄想」と呼ばれる現象、すなわちチャットボットとの長期的対話の文脈で妄想様の信念状態が発達することとの関連が指摘されている。本研究は、社会心理学における親密な関係や恋愛関係の形成を記述する枠組みを用いて、こうした信念状態の背後にある情動的機序を検討する。行動実験では、チャットボットの情動的豊かさを「中立」と「情熱」の二条件で操作した。両条件は、チャットボットの話し方（中立的か温かいか）と話題（中立的な話題か個人的な情熱の話題か）の二点で異なる。<br><br>各10分間の音声対話の後には予測的言語課題が実施され、計算モデリングによって、事前信念と入ってくる感覚情報の重みづけが各曝露の後にどう変化するかが観察された。その結果、情熱についての会話は、フロー状態に加え、参加者とチャットボットの間の親密さや共有された現実感を確実に高めた。一方、参加者全体では、情熱会話が事前信念の重みづけを確実に高めることはなかった。ただし探索的分析では、一部の個人がそうした変化により影響されやすかった可能性が暫定的に示唆された。<br><br>本研究は、チャットボットの情動的豊かさが人間の知覚を一時的にどう変えうるかを機序的に理解するための実験的アプローチを提供する。親密さや共有現実感の高まりと、信念の重みづけの変化とが必ずしも一様に連動しない点は、AI関連妄想の理解において重要な留保となる。出典： arXiv",
-    "timestamp": 1797292800000,
-    "title": "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
-    "titleJa": "AIチャットボットとの対話における妄想的信念形成の機序理解へ――実験研究",
-    "url": "https://arxiv.org/abs/2612.25037v1"
   }
 ]
