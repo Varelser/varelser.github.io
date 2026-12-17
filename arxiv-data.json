@@ -342,6 +342,129 @@
   },
   {
     "authors": [
+      "Kuiye Ding",
+      "Zhen Huang",
+      "Han Chen",
+      "Ying Zhang",
+      "Lu Qin",
+      "Hanchen Wang"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "field": "weight-space programming",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "重み空間プログラミング（WSP）は、勾配を使わずにフロンティアLLMエージェントがモデルの重みを直接編集できる手法として急速に注目を集めており、事後訓練における強化学習を置き換えられるかが問われている。本研究は、言語モデルと4つの推論ベンチマークにわたり、条件をそろえたプロトコルでWSPとGRPOを比較評価し、解析できなかった正解の回復と真の内容改善を切り分けるFormat-Content Split（FCS）を導入した。<br><br>実験の結果、WSPはGRPOの代替ではなく、形式と終了の修復として機能することが示された。WSPの利得は、ベースモデルの回答が解析不能または途中で切れた問題に由来し、解析可能な回答があった問題では20設定中1設定でしか改善しなかったのに対し、GRPOは12設定で改善した。アブレーションでは、利得の大半が1〜2トークンの埋め込みの再スケーリング、典型的にはターン終了トークンや回答タグを構成するトークンから生じることが分かった。これらはモデルがいつ停止し、最終回答をどう標示するかを制御する。<br><br>これと整合して、訓練も重み変更も不要な制約付きデコーディングの利得はWSPと同等であり、WSPの編集はタスク間での転移も悪かった。重みを直接編集できること自体は、推論内容そのものの改善を意味しないという点が本研究の核である。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+    "titleJa": "重み空間プログラミングはLLM事後訓練のGRPOを置き換えられるか",
+    "url": "https://arxiv.org/abs/2612.25872v1"
+  },
+  {
+    "authors": [
+      "Litao Liu",
+      "Pengfei Yi",
+      "Enze Yuan",
+      "Zilin Yuan",
+      "Haoran Du",
+      "Ishaan Myrie",
+      "Yifan Han",
+      "Wenbo Yu",
+      "Xiyu Ke",
+      "Jingjin Yu"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "field": "robot morphology design",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "厳しい妥当性制約と高コストな評価の下で高性能な人工物を設計することは依然として難しい。LLMベースの手法は低レベルの設計編集に大量のトークンを費やしがちであり、特化型オプティマイザは通常オフラインのデータ収集とモデル訓練を必要とする。本研究は、戦略的推論と低レベルの設計操作を分離する、モデルに依存しないエージェント的探索フレームワークDesignAgentを提示する。<br><br>各反復でLLMは検証可能な設計仮説を立て、明示的な引数を持つ高レベルの探索アクションを選択し、文法を意識したツールが候補設計を生成・検証・評価する。著者はRoboGrammarにおけるロボット形態設計にDesignAgentを実装し、共通の文法、コントローラ、地形、評価予算の下で手法を比較する統制ベンチマークDesignArenaを導入した。平坦地形では、Claude Opus 4.8を用いた最良のDesignAgent実行と最良のオープンウェイトモデルがそれぞれ報酬6.12と6.07に達し、最強ベースラインGLSOの5.70を上回った。オフラインのデータ収集もモデル事前訓練も行っていない。<br><br>DesignAgentはオフライン設定を含むGLSOより約18倍高速に動作し、RoboMorph式の再プロンプトループよりシミュレーション当たりのLLMトークンが約17倍少なかった。学習された経験ゲートはゲートなし版より報酬を最大0.56改善し、シミュレーション予算の10分の1で全予算性能の99.0％に達した。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
+    "titleJa": "DesignAgent――ロボット形態設計のための効率的で適応的な探索フレームワーク",
+    "url": "https://arxiv.org/abs/2612.25718v1"
+  },
+  {
+    "authors": [
+      "Chen Chen",
+      "Jiawei An",
+      "Jun Ma",
+      "Jinming Ma",
+      "Haiyi Liu",
+      "Shiyi Chen",
+      "Haiyan Mao",
+      "Chun Zhang",
+      "Minglei Li"
+    ],
+    "categories": [
+      "cs.RO"
+    ],
+    "field": "robot code policies",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "視覚言語モデル（VLM）は、自然言語指示と視覚観察からロボット制御プログラムを生成するためにますます使われている。Code as Policies（CaP）では、ある動作が失敗してもプログラムが先へ進んでしまう一方、エージェントに全ステップの検証を求めると実行が遅くなる。本研究は、ロボットコード方策をいつ中断して見直すべきかを学習するFast Monitor, Slow Agent（FMSA）を提示する。<br><br>モニタは位相固有の規則を適用し、実行が計画から逸脱すれば一時停止を要求する。CaPエージェントはその後、再開するか、コードを修正するか、タスクを終了するかを決める。モニタは動的に層化されたGroup Relative Policy Optimization（GRPO）で訓練され、定期的な再評価では判断や形式のエラーを引き起こす動画ウィンドウが優先される。Qwen3.5-9Bを、シミュレーションされたピック・アンド・プレース試行20件から得た607の動画ウィンドウでオフライン評価したところ、ファインチューニングにより介入再現率は19.82％から96.40％へ上がり、偽陽性率は3.77％から0.26％へ下がった。<br><br>未見の物体とシーン配置を用いた35試行では、再現率98.31％、偽陽性率2.80％に達した。閉ループのASPIREシミュレーションでは27Bモニタが配置エラーを検出し、エージェントがコードを修正して、リセットなしにロボットがタスクを完了した。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "Fast Monitor, Slow Agent: Learning Phase-Aware Monitors for Robot Code Policies via Dynamically Stratified GRPO",
+    "titleJa": "速いモニタ、遅いエージェント――ロボットコード方策のための位相意識モニタ学習",
+    "url": "https://arxiv.org/abs/2612.26338v1"
+  },
+  {
+    "authors": [
+      "Chihun Choi",
+      "Jungyoon Shin",
+      "Hyosu Kim",
+      "Sunjae Lee",
+      "Sangeun Oh"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "field": "on-device GUI agents",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "オンデバイスのモバイルGUIエージェントは、クラウドモデルのプライバシー、コスト、可用性の懸念なしにスマートフォンアプリを操作できる可能性を持つ。しかし小型視覚言語モデル（VLM）で構築された現在のエージェントは遅く、フラッグシップスマートフォンでNPU加速を用いても、2ステップのタスクに26.1〜32.5秒、より複雑なタスクでは最大95.2秒を要し、その少なくとも79.6％がモデル推論である。ボトルネックはVLM推論パイプラインにあり、各ステップでプリフィルが1000を超える視覚トークンを処理し、デコーディングが言語モデルを数十〜数百回実行する。<br><br>BlinkAgentは、精度を落とさず推論遅延を削減するためにパイプラインを再構成した完全オンデバイスのエージェントである。まずUIを意識したトークン削減を適用し、アクセシビリティツリーを用いて視覚トークンをUI要素ごとにグループ化し、各グループから少数の代表だけを保持する。次に、単一のプリフィルパスから直接アクションを予測し、テキストが必要な場合にのみデコーディングする。ステップをまたいで節約を維持するため、過去の各ステップはスクリーンショットではなく数十の学習済みトークンとして保持される。<br><br>Galaxy S26 Ultra上で3つのベンチマークを平均すると、BlinkAgentはステップ当たり2.05秒の推論で済み、最速ベースラインより2.2倍高速であり、最も正確なベースラインよりタスク成功率が10.7ポイント高かった。10の日常タスクも最大3.46倍高速に完了した。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "BlinkAgent: Rethinking On-Device VLM Inference for Low-Latency Mobile GUI Agents",
+    "titleJa": "BlinkAgent――低遅延モバイルGUIエージェントのためのオンデバイスVLM推論の再考",
+    "url": "https://arxiv.org/abs/2612.26032v1"
+  },
+  {
+    "authors": [
+      "Zhi Zheng",
+      "Wei Liu",
+      "Wee Sun Lee"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "field": "latent reasoning",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-16",
+    "source": "arXiv",
+    "summaryHtml": "潜在推論手法は、明示的な思考の連鎖を連続的な隠れ状態に置き換える。その動機は、連続的な潜在トークンが離散トークンより豊かな推論媒体であるという見方にある。本研究は、現在の手法がこの連続性を活かしているか、すなわち精度が、伝達される潜在状態の入力依存的な変動に依存しているかを検証する。CODI、Coconut、およびそれらのSIM-CoT教師あり変種に対してベクトル量子化（VQ）による介入を行い、訓練条件をそろえたまま各潜在状態を小さな位置固有コードブックに通した。<br><br>主な発見は、このインターフェースが崩壊しても潜在推論の精度が保たれることである。コードブックは急速に位置当たり単一の活性ベクトルへ崩壊し、すべての入力が同じ潜在トークンを受け取るにもかかわらず、量子化モデルは連続版の精度の大半を保持した（Llama-3.2-1B上のCODIで平均精度41.56対41.94、他の3バックボーンでも0.7ポイント以内）。崩壊は標準的な反崩壊対策でも残り、コードブックを大きくしても単調な利益はなかった。統制実験は、潜在ロールアウトが推論時の入力依存チャネルとしてではなく、訓練中に重要であることを示す。<br><br>この発見から、より高速な推論手法Q-Latentが得られる。崩壊が検証されたチェックポイントでは、学習された状態を再帰的にロールアウトする代わりに決定的な接頭辞として注入し、ロールアウト精度を正確に再現しながら、Llama-3.2-1Bでエンドツーエンド時間を0.67倍に削減する。主張は、検証した目的、6つの潜在スロット、最大3Bパラメータのバックボーンに限られる。出典： arXiv",
+    "timestamp": 1797379200000,
+    "title": "Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity",
+    "titleJa": "潜在推論手法の再考――潜在推論LLMはトークンの連続性を活かしていない",
+    "url": "https://arxiv.org/abs/2612.26220v1"
+  },
+  {
+    "authors": [
       "Fundació Institut de Recerca de l'Hospital de la Santa Creu i Sant Pau"
     ],
     "categories": [],
@@ -1673,120 +1796,5 @@
     "title": "Would You Notice? How Users Respond When a Large Language Model Assistant Is Silently Updated",
     "titleJa": "気づきますか――LLMアシスタントが密かに更新されたときユーザーはどう反応するか",
     "url": "http://arxiv.org/abs/2612.22758v1"
-  },
-  {
-    "authors": [
-      "Arkan Kautsar",
-      "Shibo Jin"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ],
-    "field": "language models physics premises assumptions",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "arXiv",
-    "summaryHtml": "物理問題は、摩擦のない斜面や一様な棒といった標準的理想化を明示しないことが多く、解答者は通常の慣習を補うだけで参照解答と一致できる。最終答えの採点では、その選択は見えない。本研究は、この「沈黙の補完」を4つのフロンティア言語モデルで調べ、各物理問題に、物理的前提を削除した版と物理的矛盾を注入した版という2つの単一編集版を対にした。<br><br>4モデルすべてで、解答者はほぼすべての矛盾を捉えた一方、削除された前提は、教科書的慣習では決まらない開いた欠落でさえ、ほとんど指摘しなかった。2つの明示的読みを比較するよう求めると、誤警報を増やさずに欠落の指摘が回復し、代替の読みが物理的答えを変えない場合には指摘は消えた。解く前に仮定を述べるよう求める方法は異なる効果を持ち、採用した前提が解答過程で見える頻度は大きく増えたが、無傷の問題での誤警報が増え、欠落検出は改善しなかった。<br><br>著者らは、正確さと並んで仮定の開示と欠落フラグを記録することで、物理ベンチマークが、モデルが明示されない慣習を共有しているかどうかだけでなく、どの物理的選択を行っているかを見られるようになると述べる。出典： arXiv",
-    "timestamp": 1797206400000,
-    "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-    "titleJa": "沈黙の補完――言語モデルは明示されない物理的前提をどう扱うか",
-    "url": "https://arxiv.org/abs/2612.22952v1"
-  },
-  {
-    "authors": [
-      "Sahar Admoni",
-      "Assaf Hallak",
-      "Ofra Amir",
-      "Yftah Ziser"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ],
-    "field": "LLM explanation consistency commitments",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "arXiv",
-    "summaryHtml": "大規模言語モデルはしばしば答えの説明を求められるが、その説明で述べた主張をモデル自身が支持しているかどうかは明らかでなかった。本研究は、思考連鎖と事後的説明の双方で、真であると主張され単独で成り立つ「コミットメント」を抽出し、生成したモデル自身に孤立して判定させることでこの問題を調べた。<br><br>指示調整された5モデルと3ベンチマークにわたり、モデルはコミットメントの10.8%を否定し、説明の46.6%に少なくとも1つの否定されたコミットメントが含まれていた。これらの否定は妥当性チェックを経ても持続し、正しい答えの説明でも生じ、単なる事実誤りの修正ではなかった。否定されたコミットメントの71%は、独立したLLM判定者によれば真であった。元の質問を、答えや説明なしでも再提示すると、以前に否定されたコミットメントの63〜86%への支持が回復し、無関係な質問や語彙的に似た質問よりも大幅に多かった。<br><br>著者らは、事実の不正確さや忠実性とは異なる説明一貫性の欠如を明らかにしたと述べる。モデルは答えの理由として主張を述べながら、独立に問われた際には同じ主張を一貫して支持しないことがある。出典： arXiv",
-    "timestamp": 1797206400000,
-    "title": "Language Models Reject Claims Made in Their Own Explanations",
-    "titleJa": "言語モデルは自身の説明で述べた主張を否定する――説明の一貫性の欠如",
-    "url": "https://arxiv.org/abs/2612.22117v1"
-  },
-  {
-    "authors": [
-      "Zhengyan Shi",
-      "Yixuan Su",
-      "Anqing Zheng",
-      "Billy Porter",
-      "Jeonghye Kim",
-      "Yao Lu",
-      "Hyunwoo Kim",
-      "Qiang Zhang",
-      "Xingdi Yuan"
-    ],
-    "categories": [
-      "cs.AI"
-    ],
-    "field": "recursive self-improvement agent audit RL environments",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "arXiv",
-    "summaryHtml": "自動評価と強化学習（RL）の報酬は再帰的自己改善（RSI）の主要な駆動力だが、大規模言語モデルが人間が検証できるより速くベンチマークとRL環境を生成するにつれ、その正確さの確保が重大なボトルネックになっている。放置すれば、欠陥のある環境が評価信号を歪め、RL訓練の報酬を損ない、自己改善を誤った方向へ導く。本研究は、ベンチマークと訓練環境の自律監査を測定するRSI-Auditを導入する。<br><br>RSI-Auditは、採点者の棄却をコード実行で検証できる40の長期的ソフトウェア工学環境をキュレーションし、LLMエージェントに不公平なテストの正確な集合を出力させる。不公平なテストとは、ある参照解では合格するが、他の妥当な解を報酬ゼロで誤って棄却するテストである。すべてのラベルは、プロンプト、コードベース、ドメイン慣習を満たしながらテストに落ちる具体的な妥当解に裏付けられ、LLM判定プロンプトやモデル間投票には依拠しない。<br><br>エージェントハーネスと対にした26のフロンティアLLMでは、Claude Fable 5.2（max）がPass@1 57.5%に達したが監査あたり111ドルを要し、続くモデル群は45.0%、45.0%、43.3%であった。著者らは、今日のフロンティアコーディングLLMでさえ環境監査者としてまだ信頼できず、RSIが拡大するなかでベンチマークと訓練環境を監査する明示的手法と訓練が必要だと結論づける。出典： arXiv",
-    "timestamp": 1797206400000,
-    "title": "RSI-Audit: Measuring Frontier Agents on Auditing RL Environments for Recursive Self-Improvement",
-    "titleJa": "RSI-Audit――再帰的自己改善に向けたRL環境監査におけるフロンティアエージェントの測定",
-    "url": "https://arxiv.org/abs/2612.22670v1"
-  },
-  {
-    "authors": [
-      "Gabrielle Kaili-May Liu",
-      "Ben Bogin",
-      "Shawn Xu",
-      "Dror Marcus",
-      "Shruthi Prabhakara",
-      "Avinatan Hassidim",
-      "Yossi Matias",
-      "Arman Cohan",
-      "Alon Jacovi",
-      "Mohit Agarwal"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.AI"
-    ],
-    "field": "LLM metacognition multi-turn failure",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "arXiv",
-    "summaryHtml": "多ターン対話は実世界でのLLM運用の中核だが、先行モデルは文脈喪失、自己矛盾、適応失敗といった多ターン失敗を示し続ける。こうした失敗は、較正の悪さや推論効力の自己評価の誤りといったメタ認知的欠陥と結びつけられてきた。しかしLLMがターンにわたって自らの振る舞いをどれほど監視しているか、その監視が失敗の発生とどう関係するかは十分に理解されていない。既存の診断は逸話的・テキストベースの分析に頼り、問題がいつ・なぜ生じるかはほとんど明らかでなかった。<br><br>本研究は、メタ認知と多ターン失敗の行動的・内的シグネチャが会話軌跡にわたってどう現れ共進化するかを調べた初の体系的研究である。心理学の確立したパラダイムを応用し、多ターン文脈で8種類のメタ認知的判断を引き出し、モデルの内部表現と特定の失敗モードの発生と関連づけた。10以上のドメインにわたる複数のモデルと課題で、次が判明した。(a) LLMのメタ認知的判断は最初のターンから弱くドメイン依存的だが、その対象となる結果は判断前の隠れ状態から線形にデコードできる。その信号のうちモデルが言語化する方向に沿うのは小部分のみで、監視関連情報の欠如ではなく表出のボトルネックが示唆される。(b) 失敗モードもドメイン内では線形にデコード可能で、言語化可能なシグネチャは失敗後のターンに蓄積する。(c) 失敗に先立って言語化可能なメタ認知信号の劣化が起こりうるが、その結合は失敗モード特異的である。<br><br>これらの知見は、多ターン失敗とLLMメタ認知の理解における行動評価の十分性に挑戦し、両者の改善に有望な標的となる内部幾何を同定する。出典： arXiv",
-    "timestamp": 1797206400000,
-    "title": "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-    "titleJa": "LLMの多ターン失敗のメタ認知的解剖学――監視信号はあるが言語化できない",
-    "url": "https://arxiv.org/abs/2612.22939"
-  },
-  {
-    "authors": [
-      "Daniel C. Friedman",
-      "Eamon Duede"
-    ],
-    "categories": [
-      "cs.AI"
-    ],
-    "field": "mechanistic interpretability belief attribution",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-14",
-    "source": "arXiv",
-    "summaryHtml": "LLMの能力が高まるにつれ、研究者は「内部を覗く」方法に目を向け、機械論的解釈可能性の技法を用いて、LLMが信念・欲望・意図として機能する内部表現を学習し保持しているかをテストしてきた。著者らは、現在実践されている形では、こうした方法から引き出される態度帰属は厳密でないテストに依拠していると論じる。LLMの表現を孤立させて探ることは、そうした状態が実際に展開される生態学的文脈に鈍感であり、競合仮説――たとえば信念ではなく受容、欲望ではなく訓練された性向、コミットメントの失敗ではなくプランB推論――も等しく合格するテストに候補表現を通してしまう。<br><br>厳密さを回復するのは、システムが展開され行動が観察される文脈の体系的操作である。神経科学における影響力ある批判から着想を得て、著者らは「生態学的に感受性のある行動分析」（ESBA）を提案する。機械論的ツールの消去主義を擁護するのではなく、行動が先行し制約的であること、すなわち内部調査が次にテストする仮説を生成し規律づけるのが行動である、というのが提案である。<br><br>AIの心の哲学と解釈可能性研究の接点に位置する論考であり、内部表現の探査だけでは心的状態の帰属は正当化されず、文脈を操作した行動観察が仮説の厳密なテストを可能にするという方法論的転換を促す。出典： arXiv",
-    "timestamp": 1797206400000,
-    "title": "Interpretability (Propositional and Mechanistic) Needs Behavior",
-    "titleJa": "解釈可能性には行動が必要である――信念・欲望の帰属を厳密にテストするために",
-    "url": "https://arxiv.org/abs/2612.22864"
   }
 ]
