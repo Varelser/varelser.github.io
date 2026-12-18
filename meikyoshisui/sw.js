@@ -1,6 +1,6 @@
 /* MEIKYOSHISUI Service Worker — cache-first for same-origin GET.
    Bump CACHE_VERSION on every release so clients pick up new files. */
-const CACHE_VERSION = 'meikyoshisui-v50-20261125';
+const CACHE_VERSION = 'meikyoshisui-v51-20261218';
 const CORE = [
  "./",
  "./index.html",
@@ -114,27 +114,70 @@ const CORE = [
  "./js/105-studio-features.js",
  "./js/106-cc-freehand.js",
  "./js/107-gen-worker.js",
+ "./js/100-free-edition.js",
+ "./js/108-dot328-features.js",
+ "./js/109-mk2-features.js",
+ "./js/meikyo05-playability.mjs",
+ "./js/meikyo13-similarity-map.mjs",
+ "./js/meikyo19-replay-capsule.mjs",
+ "./js/meikyo20-practice-sheet.mjs",
+ "./js/meikyo03-elites.mjs",
+ "./js/meikyo04-timing.mjs",
+ "./js/meikyo12-motif.mjs",
+ "./js/meikyo16-pitch-audit.mjs",
+ "./js/meikyo01-infill.mjs",
+ "./js/meikyo02-recall.mjs",
+ "./js/meikyo17-midi-clip.mjs",
+ "./js/meikyo18-dawproject.mjs",
+ "./js/meikyo08-search-scoring.mjs",
+ "./js/meikyo09-opfs-scratch.mjs",
+ "./js/meikyo10-live-timing.mjs",
+ "./js/meikyo06-local-pitch.mjs",
+ "./js/meikyo14-score-reader.mjs",
+ "./js/meikyo07-constraint-draft.mjs",
+ "./js/meikyo15-branch.mjs",
+ "./js/meikyo11-trace.mjs",
+ "./js/mk2-tail-preview.mjs",
+ "./js/mk2-rest-reservation.mjs",
+ "./js/mk2-phase-meeting.mjs",
  "./js/gen-worker.js",
  "./js/99-varelser-link.js",
- "./js/100-free-edition.js",
  "./js/101-studio-resonance.js",
  "./js/102-studio-freedom.js",
  "./js/103-studio-dock.js"
 ];
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(CACHE_VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE_VERSION).then(async c => {
+    try { await c.addAll(CORE); }
+    catch (err) {
+      /* One missing optional asset must not fail the whole install:
+         fall back to per-item caching and log what could not be cached. */
+      const results = await Promise.allSettled(CORE.map(u => c.add(u)));
+      results.forEach((r, i) => { if (r.status === 'rejected') console.warn('[sw] precache failed:', CORE[i], String(r.reason && r.reason.message || r.reason)); });
+    }
+  }).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== CACHE_VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k.startsWith('meikyoshisui-') && k !== CACHE_VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
+const CORE_SET = new Set(CORE.map(p => new URL(p, self.registration.scope).pathname));
 self.addEventListener('fetch', e => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
-  e.respondWith(caches.match(e.request).then(hit => hit || fetch(e.request).then(res => {
-    if (res && res.ok && res.type === 'basic') {
+  /* Runtime caching is limited to the precache allowlist (CORE), without
+     query strings, and never for no-store responses. Arbitrary same-origin
+     GET responses (share links, dynamic data) are not persisted. */
+  const cacheable = CORE_SET.has(url.pathname) && !url.search;
+  e.respondWith(caches.open(CACHE_VERSION).then(cache => cache.match(e.request)).then(hit => hit || fetch(e.request).then(res => {
+    if (cacheable && res && res.ok && res.type === 'basic' && !/no-store/.test(res.headers.get('Cache-Control') || '')) {
       const copy = res.clone();
-      caches.open(CACHE_VERSION).then(c => c.put(e.request, copy)).catch(() => {});
+      /* Tie the write to the fetch event lifetime so the worker is not
+         terminated before the put completes; failures are logged. */
+      e.waitUntil(caches.open(CACHE_VERSION).then(c => c.put(e.request, copy)).catch(err => console.warn('[sw] runtime cache put failed:', String(err && err.message || err))));
     }
     return res;
-  }).catch(() => caches.match('./index.html'))));
+  }).catch(() => {
+    if (e.request.mode === 'navigate') return caches.open(CACHE_VERSION).then(c => c.match('./index.html'));
+    return new Response('', { status: 504, statusText: 'Offline' });
+  })));
 });
