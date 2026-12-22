@@ -905,6 +905,20 @@
     "url": "http://arxiv.org/abs/2612.35340v1"
   },
   {
+    "authors": "['Jingbo Zhou', 'Huan Ma', 'Xinjiang Lu', 'Yihao Lv', 'Zhenghai Chen', 'Peixu Wang', 'Hua Wu', 'Haifeng Wang']",
+    "categories": "['cs.LG', 'cs.AI']",
+    "excerpt": "ループ型Transformerはパラメータを増やさずに大規模言語モデルの実効的な深さを増やすが、ループ深さ（反復回数）はまだ信頼でき効率的なスケーリング軸とは証明されていない。統制された研究では追加ループによる利得は急速に逓減する一方、デコーディングの遅延はループ深さにほぼ比例して増える。効率的にスケールするには、追加の各ループが過剰な遅延なしに精度を確実に改善しなければならない。 本研究はループ型LLMの統一的な訓練レシピOmegaLoopを提案する。中間状態は段階的に正確な予測の基盤になるだけでなく、デコーディングの加速にも再利用できるという洞察に基づく。ループ間の漸進的な洗練を支えつつ遷",
+    "field": "looped transformer llm scaling omegaloop speculative decoding",
+    "genre": "LLM / NLP",
+    "page": "本体",
+    "publishedAt": "2026-12-21",
+    "source": "arXiv",
+    "text": "ループ型Transformerはパラメータを増やさずに大規模言語モデルの実効的な深さを増やすが、ループ深さ（反復回数）はまだ信頼でき効率的なスケーリング軸とは証明されていない。統制された研究では追加ループによる利得は急速に逓減する一方、デコーディングの遅延はループ深さにほぼ比例して増える。効率的にスケールするには、追加の各ループが過剰な遅延なしに精度を確実に改善しなければならない。 本研究はループ型LLMの統一的な訓練レシピOmegaLoopを提案する。中間状態は段階的に正確な予測の基盤になるだけでなく、デコーディングの加速にも再利用できるという洞察に基づく。ループ間の漸進的な洗練を支えつつ遷移を軽量に保つため、恒等残差ストリームを通じて標準的なpre-norm残差をループ間に拡張するCross-Loop Residual（CLR）更新を提案し、全ループ深さに監督を分散させて深さとともに精度が単調に上がるよう促すStochastic Loop Trainingを組み合わせる。これにより、浅いループが早期検証者として後続のドラフトを導くAggressive Speculative Decodingが可能になる。さらにShift-Residual Parallelデコーディングは並列効率を保ちながら逐次ループと同等の予測品質を実現する。 OmegaLoopは総パラメータ4.8B・活性パラメータ0.46Bの混合エキスパートモデルを100Bトークンで事前訓練して検証され、設計選択は広範なアブレーションで裏づけられた。出典： arXiv",
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models",
+    "titleJa": "OmegaLoop――言語モデルにおけるスケーラブルな深いループへ",
+    "url": "https://arxiv.org/abs/2612.35519v1"
+  },
+  {
     "authors": [
       "Grace Nyambura Mwangi"
     ],
@@ -1110,6 +1124,20 @@
     "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
     "titleJa": "失敗から進化へ――自己進化するエージェント・ハーネスのための行動ルーブリック",
     "url": "https://huggingface.co/papers/2612.33053"
+  },
+  {
+    "authors": "['Xinglang Zhang', 'Hang Li', 'Donglin Bai', 'Yiqiu Guo', 'Xueting Han', 'Jing Bai']",
+    "categories": "[]",
+    "excerpt": "言語モデルエージェントのチームは、独立したエージェントには同コストでできないことを共に成し遂げる集合知を約束する。チームにとって知性は仕事そのものと同じくらい仕事の組織化にある。ところが多くのマルチエージェントシステムは仕事をチーム全体に渡しながら、組織化を単一の心に委ねる。役割やチーム規模、情報の流れを事前に固定する設計者か、全員のために決めるオーケストレーターである。長期のタスクでは、適切な組織は進捗とともに移り変わり、設計者にもオーケストレーターにも追いきれない。 本研究は自己管理エージェントチーム（SMAT）を提案する。組織化も仕事そのものと同様にチーム全体に属し、全メンバーがチームを",
+    "field": "multi agent teams self managing collective intelligence smat orchestration",
+    "genre": "Agents / Robotics",
+    "page": "本体",
+    "publishedAt": "2026-12-20",
+    "source": "Hugging Face Papers",
+    "text": "言語モデルエージェントのチームは、独立したエージェントには同コストでできないことを共に成し遂げる集合知を約束する。チームにとって知性は仕事そのものと同じくらい仕事の組織化にある。ところが多くのマルチエージェントシステムは仕事をチーム全体に渡しながら、組織化を単一の心に委ねる。役割やチーム規模、情報の流れを事前に固定する設計者か、全員のために決めるオーケストレーターである。長期のタスクでは、適切な組織は進捗とともに移り変わり、設計者にもオーケストレーターにも追いきれない。 本研究は自己管理エージェントチーム（SMAT）を提案する。組織化も仕事そのものと同様にチーム全体に属し、全メンバーがチームを形作る同等の権限を持ち、参加・一時停止・再開・離脱を決め、共有コンテキストをキュレーションして最新に保つことができる。ProgramBench、SWE-sweep、Terminal-Bench 4.1で、SMATは同等以下のコストで独立実行、オーケストレーター主導、固定規模の分散チームを集計で上回り、ProgramBenchでは32エージェントチームを43%低いコストで8.9ポイント上回った。 エージェントチームが数時間で人間の専門家が何年もかけて作るものを上回れるかを試すため、SMTソルバーをゼロから構築させたところ、3時間で最大147の活性エージェントを用い、SMT-COMP 2026の5トラック勝者すべてを上回った。組織化自体が仕事と同じくらい集合的になるとき集合知が創発すると著者らは述べる。出典： Hugging Face Papers",
+    "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+    "titleJa": "自己管理するエージェントチームが集合知を達成する",
+    "url": "https://arxiv.org/abs/2612.34628"
   },
   {
     "authors": [
@@ -1556,46 +1584,6 @@
     "title": "Perception of Self and How Trauma Fragments the Sense of Self",
     "titleJa": "自己の知覚と、トラウマが自己感覚を断片化する仕方",
     "url": "https://doi.org/10.18848/2327-7912/cgp/a426"
-  },
-  {
-    "authors": [
-      "Tanoj Bahadur Singh",
-      "Sonya Marshall-Gradisnik",
-      "Leighton Barnden",
-      "Tuong Hieu Huynh",
-      "Kiran Thapaliya"
-    ],
-    "categories": [],
-    "excerpt": "筋痛性脳脊髄炎／慢性疲労症候群（ME/CFS）とlong COVIDは、症状を共有する慢性の多系統疾患である。神経突起方向分散・密度画像（NODDI）は複数コンパートメントを用いて組織微細構造情報を提供する先進的な拡散MRIモデルであるが、この二状態をNODDIで直接比較した先行研究はない。本研究はNODDIを用いて、ME/CFSとlong COVIDの人々における脳組織微細構造の変化を調べることを目的とした。 カナダ／国際合意基準を満たすME/CFS参加者38名、WHO症例定義を満たすlong COVID参加者19名、健康対照32名を募集し、他の慢性状態の既往者を除外した。3テスラMRIのマ",
-    "field": "ME/CFS long COVID NODDI diffusion MRI brain",
-    "genre": "Neuroscience",
-    "page": "本体",
-    "publishedAt": "2026-12-18",
-    "source": "Frontiers in Neuroscience",
-    "text": "筋痛性脳脊髄炎／慢性疲労症候群（ME/CFS）とlong COVIDは、症状を共有する慢性の多系統疾患である。神経突起方向分散・密度画像（NODDI）は複数コンパートメントを用いて組織微細構造情報を提供する先進的な拡散MRIモデルであるが、この二状態をNODDIで直接比較した先行研究はない。本研究はNODDIを用いて、ME/CFSとlong COVIDの人々における脳組織微細構造の変化を調べることを目的とした。 カナダ／国際合意基準を満たすME/CFS参加者38名、WHO症例定義を満たすlong COVID参加者19名、健康対照32名を募集し、他の慢性状態の既往者を除外した。3テスラMRIのマルチシェル・プロトコルで拡散データを取得し、自由水画分、神経突起密度指数、方向分散指数を推定してボクセル単位の統計解析を行った。 ME/CFSでは健康対照と比べて左補足運動野と右中心前回で自由水画分が有意に低く、long COVIDでは両側橋と中脳で神経突起密度指数が高く、右中前頭回で方向分散指数が低かった。ME/CFSとlong COVIDの間にも差が見られたが、臨床指標との関連は多重比較補正後に残らなかった。NODDIは両疾患の脳微細構造変化と、症状の重なりにもかかわらず存在する予備的な差異を示唆する。出典： Frontiers in Neuroscience",
-    "title": "Neurite orientation dispersion and density imaging reveals brain microstructural alterations in ME/CFS and long COVID",
-    "titleJa": "神経突起の方向分散・密度画像が示す、ME/CFSとlong COVIDにおける脳微細構造の変化",
-    "url": "https://www.frontiersin.org/articles/10.3389/fnins.2026.1986467"
-  },
-  {
-    "authors": [
-      "Erdem Taskiran",
-      "Tomaso Gazzola",
-      "Andrea Polo",
-      "Andrea Signorelli",
-      "Nicola De Pisapia"
-    ],
-    "categories": [],
-    "excerpt": "美的体験は知覚・感情・認知の統合に依存し、変性意識状態（ASC）によって形作られる可能性がある。サイケデリクス研究は知覚の変化と美的体験の関連を示唆してきたが、自然な美術鑑賞の文脈では十分に理解されていない。本研究は美術館環境で短い視聴覚介入がASCを誘発できるか、その強さが美術受容とどう結びつくかを検討した。 74名を、DeepDream変換映像とリズミカルなドラミングを組み合わせた条件、または音なし白画面の低刺激対照へ無作為に割り当て、その後絵画鑑賞と美術館探索を行った。視聴覚条件ではASCスコアが有意に高く（p&lt;.001、d=1.39）、実験群内ではASC強度が美術受容の複数次元、",
-    "field": "altered states consciousness aesthetic museum DeepDream",
-    "genre": "Consciousness / Philosophy",
-    "page": "本体",
-    "publishedAt": "2026-12-18",
-    "source": "PubMed",
-    "text": "美的体験は知覚・感情・認知の統合に依存し、変性意識状態（ASC）によって形作られる可能性がある。サイケデリクス研究は知覚の変化と美的体験の関連を示唆してきたが、自然な美術鑑賞の文脈では十分に理解されていない。本研究は美術館環境で短い視聴覚介入がASCを誘発できるか、その強さが美術受容とどう結びつくかを検討した。 74名を、DeepDream変換映像とリズミカルなドラミングを組み合わせた条件、または音なし白画面の低刺激対照へ無作為に割り当て、その後絵画鑑賞と美術館探索を行った。視聴覚条件ではASCスコアが有意に高く（p&lt;.001、d=1.39）、実験群内ではASC強度が美術受容の複数次元、作家への共感、感情的つながり、意味深い体験と正に関連した。一方、平均スコアの群間差は有意でなく、作品記述の感情スコアも補正後に差がなかった。 簡便な視聴覚介入で美術館内でも変性状態の現象学を引き起こせることと、ASC強度と美的反応の条件依存的な関連が示された。ただし介入が美的体験を改善することや、ASCが反応を因果的に決めることは立証されていない。出典： PubMed",
-    "title": "Altered states of consciousness and aesthetic responses in naturalistic art viewing.",
-    "titleJa": "自然な美術鑑賞における変性意識状態と美的反応",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/43211313/"
   },
   {
     "authors": [
@@ -2838,6 +2826,46 @@
     "title": "Babelon, Chastel e ‘la nozione di patrimonio’. Attualità (e inattualità) di una fenomenologia | Babelon, Chastel and ‘the Notion of Heritage’. The Relevance (and Obsolescence) of a Phenomenology",
     "titleJa": "バブロン、シャステルと「遺産の概念」――現象学の今日性と時代遅れ",
     "url": "https://doi.org/10.36253/rar-21923"
+  },
+  {
+    "authors": [
+      "Tanoj Bahadur Singh",
+      "Sonya Marshall-Gradisnik",
+      "Leighton Barnden",
+      "Tuong Hieu Huynh",
+      "Kiran Thapaliya"
+    ],
+    "categories": [],
+    "excerpt": "筋痛性脳脊髄炎／慢性疲労症候群（ME/CFS）とlong COVIDは、症状を共有する慢性の多系統疾患である。神経突起方向分散・密度画像（NODDI）は複数コンパートメントを用いて組織微細構造情報を提供する先進的な拡散MRIモデルであるが、この二状態をNODDIで直接比較した先行研究はない。本研究はNODDIを用いて、ME/CFSとlong COVIDの人々における脳組織微細構造の変化を調べることを目的とした。 カナダ／国際合意基準を満たすME/CFS参加者38名、WHO症例定義を満たすlong COVID参加者19名、健康対照32名を募集し、他の慢性状態の既往者を除外した。3テスラMRIのマ",
+    "field": "ME/CFS long COVID NODDI diffusion MRI brain",
+    "genre": "Neuroscience",
+    "page": "arxiv-archive-2026-12.html",
+    "publishedAt": "2026-12-18",
+    "source": "Frontiers in Neuroscience",
+    "text": "筋痛性脳脊髄炎／慢性疲労症候群（ME/CFS）とlong COVIDは、症状を共有する慢性の多系統疾患である。神経突起方向分散・密度画像（NODDI）は複数コンパートメントを用いて組織微細構造情報を提供する先進的な拡散MRIモデルであるが、この二状態をNODDIで直接比較した先行研究はない。本研究はNODDIを用いて、ME/CFSとlong COVIDの人々における脳組織微細構造の変化を調べることを目的とした。 カナダ／国際合意基準を満たすME/CFS参加者38名、WHO症例定義を満たすlong COVID参加者19名、健康対照32名を募集し、他の慢性状態の既往者を除外した。3テスラMRIのマルチシェル・プロトコルで拡散データを取得し、自由水画分、神経突起密度指数、方向分散指数を推定してボクセル単位の統計解析を行った。 ME/CFSでは健康対照と比べて左補足運動野と右中心前回で自由水画分が有意に低く、long COVIDでは両側橋と中脳で神経突起密度指数が高く、右中前頭回で方向分散指数が低かった。ME/CFSとlong COVIDの間にも差が見られたが、臨床指標との関連は多重比較補正後に残らなかった。NODDIは両疾患の脳微細構造変化と、症状の重なりにもかかわらず存在する予備的な差異を示唆する。出典： Frontiers in Neuroscience",
+    "title": "Neurite orientation dispersion and density imaging reveals brain microstructural alterations in ME/CFS and long COVID",
+    "titleJa": "神経突起の方向分散・密度画像が示す、ME/CFSとlong COVIDにおける脳微細構造の変化",
+    "url": "https://www.frontiersin.org/articles/10.3389/fnins.2026.1986467"
+  },
+  {
+    "authors": [
+      "Erdem Taskiran",
+      "Tomaso Gazzola",
+      "Andrea Polo",
+      "Andrea Signorelli",
+      "Nicola De Pisapia"
+    ],
+    "categories": [],
+    "excerpt": "美的体験は知覚・感情・認知の統合に依存し、変性意識状態（ASC）によって形作られる可能性がある。サイケデリクス研究は知覚の変化と美的体験の関連を示唆してきたが、自然な美術鑑賞の文脈では十分に理解されていない。本研究は美術館環境で短い視聴覚介入がASCを誘発できるか、その強さが美術受容とどう結びつくかを検討した。 74名を、DeepDream変換映像とリズミカルなドラミングを組み合わせた条件、または音なし白画面の低刺激対照へ無作為に割り当て、その後絵画鑑賞と美術館探索を行った。視聴覚条件ではASCスコアが有意に高く（p&lt;.001、d=1.39）、実験群内ではASC強度が美術受容の複数次元、",
+    "field": "altered states consciousness aesthetic museum DeepDream",
+    "genre": "Consciousness / Philosophy",
+    "page": "arxiv-archive-2026-12.html",
+    "publishedAt": "2026-12-18",
+    "source": "PubMed",
+    "text": "美的体験は知覚・感情・認知の統合に依存し、変性意識状態（ASC）によって形作られる可能性がある。サイケデリクス研究は知覚の変化と美的体験の関連を示唆してきたが、自然な美術鑑賞の文脈では十分に理解されていない。本研究は美術館環境で短い視聴覚介入がASCを誘発できるか、その強さが美術受容とどう結びつくかを検討した。 74名を、DeepDream変換映像とリズミカルなドラミングを組み合わせた条件、または音なし白画面の低刺激対照へ無作為に割り当て、その後絵画鑑賞と美術館探索を行った。視聴覚条件ではASCスコアが有意に高く（p&lt;.001、d=1.39）、実験群内ではASC強度が美術受容の複数次元、作家への共感、感情的つながり、意味深い体験と正に関連した。一方、平均スコアの群間差は有意でなく、作品記述の感情スコアも補正後に差がなかった。 簡便な視聴覚介入で美術館内でも変性状態の現象学を引き起こせることと、ASC強度と美的反応の条件依存的な関連が示された。ただし介入が美的体験を改善することや、ASCが反応を因果的に決めることは立証されていない。出典： PubMed",
+    "title": "Altered states of consciousness and aesthetic responses in naturalistic art viewing.",
+    "titleJa": "自然な美術鑑賞における変性意識状態と美的反応",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43211313/"
   },
   {
     "authors": [
@@ -4771,6 +4799,20 @@
     "url": "https://doi.org/10.3389/fpsyt.2026.2021542"
   },
   {
+    "authors": "['Yuliya M. Duplinskya', 'Irina V. Steklova']",
+    "categories": "[]",
+    "excerpt": "伝統的な心身問題と比べて、意識の因果的説明（「三人称」）と主観的経験の現象学（「一人称」）のあいだの隔たりは、脳科学と人工知能技術が収束する今日、新たな側面を帯びている。本論文はこの隔たりを理論的に分析し、AI技術からの類推が心的ものの記述に新たな転回をもたらすことを論じる。 著者らによれば、コンピュータ・プログラムのデジタルコードであれ脳の神経結合であれ、単位の列ではなくイメージを知覚するためには、観察者はシステムの外部にいなければならない。システムの内部では、コードは別のコードへ変換されるだけである。ところが私たちはシステムの外部へ出る代わりに、同じシステムの拡張を得るにすぎない。「拡張脳",
+    "field": "consciousness first person third person phenomenology philosophy of mind ai",
+    "genre": "Consciousness / Philosophy",
+    "page": "arxiv-archive-2026-12.html",
+    "publishedAt": "2026-12-17",
+    "source": "Crossref",
+    "text": "伝統的な心身問題と比べて、意識の因果的説明（「三人称」）と主観的経験の現象学（「一人称」）のあいだの隔たりは、脳科学と人工知能技術が収束する今日、新たな側面を帯びている。本論文はこの隔たりを理論的に分析し、AI技術からの類推が心的ものの記述に新たな転回をもたらすことを論じる。 著者らによれば、コンピュータ・プログラムのデジタルコードであれ脳の神経結合であれ、単位の列ではなくイメージを知覚するためには、観察者はシステムの外部にいなければならない。システムの内部では、コードは別のコードへ変換されるだけである。ところが私たちはシステムの外部へ出る代わりに、同じシステムの拡張を得るにすぎない。「拡張脳（Extended Brain）」や「ハイブリッド身体性（Hybrid Corporality）」といった用語は、脳とAI技術の共生という文脈で認知科学に入ってきたものである。 結論として、問題が説明する存在者の無限後退へ導くなら、それは立て方が悪い問題である。しかし意識の困難な問題は、自然言語の罠というより形式化された言語のパラドックスに比べるべきものだと著者らは述べる。出典： Crossref",
+    "title": "“First-person” and “third-person” consciousness: A global gap in the description of the mental",
+    "titleJa": "「一人称」と「三人称」の意識――心的ものの記述における全体的な隔たり",
+    "url": "https://doi.org/10.18500/1819-7671-2026-26-4-342-347"
+  },
+  {
     "authors": [
       "Zhiqi Wang",
       "Yichi Zhang",
@@ -6173,6 +6215,20 @@
     "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
     "titleJa": "VideoFoundry――スケーラブルな動画収集と注釈のための自己進化エージェント型データエンジン",
     "url": "https://arxiv.org/abs/2612.26190"
+  },
+  {
+    "authors": "['Mostafa Miandari Hossein', 'Victoria Oldemburgo de Mello', 'Jay J. Van Bavel', 'Michael Inzlicht', 'Cendri A. Hutcherson']",
+    "categories": "[]",
+    "excerpt": "LLMが検索エンジンに代わる情報の入口になるにつれ、人々がどの事実に出会うかをますます形作っている。本研究はLLMを潜在的なエコーチェンバー、すなわちユーザーの意見に合致する事実や意見を提供する情報環境として評価した。各応答をモデルが含めうる主張のランダムな抽出とみなし、約5,490万回の照合で各主張の出現頻度を測り、6つのLLMについてユーザーの政治的イデオロギーへの依存を検証した。 モデルは政治的に合致する主張をより頻繁に抽出しており、中立的な質問にリベラルまたは保守的な意見を加えるだけで、返される情報はユーザーの述べた見解の方向へ大きく移った。応答間の情報差は政治的傾きで37パーセントポ",
+    "field": "llm political bias echo chamber personalization beliefs safety",
+    "genre": "Ethics / Safety",
+    "page": "arxiv-archive-2026-12.html",
+    "publishedAt": "2026-12-16",
+    "source": "Hugging Face Papers",
+    "text": "LLMが検索エンジンに代わる情報の入口になるにつれ、人々がどの事実に出会うかをますます形作っている。本研究はLLMを潜在的なエコーチェンバー、すなわちユーザーの意見に合致する事実や意見を提供する情報環境として評価した。各応答をモデルが含めうる主張のランダムな抽出とみなし、約5,490万回の照合で各主張の出現頻度を測り、6つのLLMについてユーザーの政治的イデオロギーへの依存を検証した。 モデルは政治的に合致する主張をより頻繁に抽出しており、中立的な質問にリベラルまたは保守的な意見を加えるだけで、返される情報はユーザーの述べた見解の方向へ大きく移った。応答間の情報差は政治的傾きで37パーセントポイントの全体的な隔たりを生み、これは自然な応答変動のほぼ10倍である。明示された政治的意見は必須ではなく、実際の党派支持者から得たユーザーメモリを与えた場合も、政治的所属への言及なしに同じパターンが小さい規模で現れた。明示的に政治的な内容を含まないメモリでもリベラル寄りと保守寄りのユーザーのあいだに情報の隔たりが生じ、争点に個人的利害を持つユーザーでは情報がさらに分岐した。 イデオロギー条件間の差はモデル間の差より大きく、全モデルは全体としてリベラルに傾いていた。LLMは口調や同意だけでなく提示する事実そのものをパーソナライズすることで、情報的エコーチェンバーとして働きうると著者らは結論づける。出典： Hugging Face Papers",
+    "title": "Large language models tailor political information to users' stated and inferred beliefs",
+    "titleJa": "LLMはユーザーの明示・推定された信念に合わせて政治情報を仕立てる",
+    "url": "https://arxiv.org/abs/2612.29217"
   },
   {
     "authors": [
@@ -24283,6 +24339,20 @@
     "title": "Resilience following a nature-based retreat: a prospective observational study",
     "titleJa": "自然型リトリート後のレジリエンス――前向き観察研究",
     "url": "https://www.medrxiv.org/content/10.64898/2026.11.21.26368644"
+  },
+  {
+    "authors": "[]",
+    "categories": "[]",
+    "excerpt": "本研究は、サイロシビン支援療法が思考を改善し、脳領域間のコミュニケーションのあり方を変え、あるいはコカイン使用障害のある人のコカイン使用を減らす助けになるかを検証する臨床試験である。サイロシビンは一部のキノコに含まれる化学化合物で、うつや不安などの精神的健康状態や物質使用障害への治療的利益が研究されている。本試験で用いるサイロシビンは化学合成され、錠剤の形で投与される。 サイロシビン支援療法は準備セッション、サイロシビン投与セッション、統合セッションの3種からなり、いずれも訓練を受けたセラピストの指導と支援を伴う。うつ治療での成功から、否定的感情を和らげることで嗜癖行動にも役立つ可能性が示唆さ",
+    "field": "psilocybin cocaine use disorder psychedelic assisted therapy clinical trial",
+    "genre": "Psychedelics / Trauma",
+    "page": "arxiv-archive-2026-11.html",
+    "publishedAt": "2026-11-24",
+    "source": "ClinicalTrials.gov",
+    "text": "本研究は、サイロシビン支援療法が思考を改善し、脳領域間のコミュニケーションのあり方を変え、あるいはコカイン使用障害のある人のコカイン使用を減らす助けになるかを検証する臨床試験である。サイロシビンは一部のキノコに含まれる化学化合物で、うつや不安などの精神的健康状態や物質使用障害への治療的利益が研究されている。本試験で用いるサイロシビンは化学合成され、錠剤の形で投与される。 サイロシビン支援療法は準備セッション、サイロシビン投与セッション、統合セッションの3種からなり、いずれも訓練を受けたセラピストの指導と支援を伴う。うつ治療での成功から、否定的感情を和らげることで嗜癖行動にも役立つ可能性が示唆されており、「神秘的」体験や信念の変化、自分の思考をモニターする能力の改善を通じて思考と行動に変化をもたらしうると考えられている。 試験は無作為化・二重盲検・3群プラセボ対照で、治療を求める18〜55歳の成人27名を18か月の募集期間で登録する計画である。各群9名で、25mg群、40mg群、5mgの「活性プラセボ」群に分け、週2回の訪問で療法に加え毒性検査と薬物使用の主観的報告を行う。評価者は盲検化され、割り付けは薬剤部が秘匿する。出典： ClinicalTrials.gov",
+    "title": "Psilocybin-Assisted Treatment of Cocaine Use Disorder",
+    "titleJa": "コカイン使用障害に対するサイロシビン支援治療――無作為化二重盲検試験の登録",
+    "url": "https://clinicaltrials.gov/study/NCT07979517"
   },
   {
     "authors": [
