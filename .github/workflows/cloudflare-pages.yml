@@ -17,6 +17,7 @@ on:
 permissions:
   contents: read
   deployments: write
+  issues: write
 
 concurrency:
   group: cloudflare-pages
@@ -64,8 +65,9 @@ jobs:
           CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -z "$CF_TOKEN" ] || [ -z "$CF_ACCOUNT" ]; then
-            echo "::warning::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets are not set yet. Skipping deploy."
+            echo "::error::CLOUDFLARE_API_TOKEN / CLOUDFLARE_ACCOUNT_ID secrets are not set. Failing the job so the missing deploy is noticed."
             echo "missing=true" >> "$GITHUB_OUTPUT"
+            exit 1
           else
             echo "missing=false" >> "$GITHUB_OUTPUT"
           fi
@@ -78,3 +80,18 @@ jobs:
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           command: pages deploy cf-site --project-name=varelser --branch=main --commit-dirty=true
           gitHubToken: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Open issue on failure
+        if: ${{ failure() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          label="cf-pages-deploy-failure"
+          run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          existing=$(gh issue list --repo "${{ github.repository }}" --label "$label" --state open --json number --jq 'length')
+          if [ "$existing" -gt 0 ]; then
+            number=$(gh issue list --repo "${{ github.repository }}" --label "$label" --state open --json number --jq '.[0].number')
+            gh issue comment "$number" --repo "${{ github.repository }}" --body "Deploy failed again: $run_url"
+          else
+            gh issue create --repo "${{ github.repository }}" --title "Cloudflare Pages deploy failed" --label "$label" --body "The 'Deploy to Cloudflare Pages' workflow failed. Run: $run_url"
+          fi
