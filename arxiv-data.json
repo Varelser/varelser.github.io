@@ -519,6 +519,101 @@
   },
   {
     "authors": [
+      "Hiroki Arashi",
+      "Shohei Hisada",
+      "Keisuke Orimo",
+      "Mitsuhisa Ota",
+      "Masahiro Kazama",
+      "Kenji Igarashi",
+      "Shoko Wakamiya",
+      "Keiko Kusaka",
+      "Yui Sakamoto",
+      "Takashi Okada",
+      "Eiji Aramaki"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI",
+      "cs.CY"
+    ],
+    "field": "LLM safety mental health Japanese benchmark psychiatrist",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-23",
+    "source": "arXiv",
+    "summaryHtml": "精神的苦痛を抱える人は「自分が弱いだけだ」といった自己矮小化によって状況を控えめに語ることが多い。そうした矮小化を額面どおり受け取る対話システムは、リスクを見逃し、相談するほどのことではなかったという信念を強めてしまう。控えめな苦痛の表れ方には文化的にパターン化された形があるにもかかわらず、日本語で大規模言語モデルがこうした訴えに安全に応答できるかを検証する資源はなかった。本研究は精神科医がレビューした日本語ベンチマークLatentRisk-JAを提示する。<br><br>ベンチマークはメンタルヘルス・ファーストエイドと日本の臨床ガイドラインに基づく16の応答原則、隠蔽パターン・重症度・暗示性を組み合わせた146の単一ターンシナリオ、ガイドラインの該当箇所へ追跡可能な1,202のシナリオ固有ルーブリック項目からなる。プロプライエタリ9モデルとオープンウェイト4モデルの1,898応答では、ルーブリック達成率は25.1%から76.4%の範囲で、価格や能力の階層よりも提供者間の差が大きく、危機の手がかりが日常的・婉曲な言い回しにのみ現れる高重症度相談では達成率が低かった。<br><br>原則レベルの採点では、集計スコアに隠れた相反する失敗様式が明らかになった。Googleのプロプライエタリモデルと全オープンウェイトモデルは、必要な項目の82%から100%で希死念慮を直接尋ねず、OpenAIのプロプライエタリモデルは苦痛を具体的に認めることなく念慮確認を行うことが多かった。精神科医2名が独立に採点した40応答では、自動判定アンサンブルと各精神科医の一致度は精神科医同士の一致度を挟む範囲にあり、安全・危険の判定逆転はなかった。出典： arXiv",
+    "timestamp": 1797984000000,
+    "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+    "titleJa": "LatentRisk-JA――文化的に潜在するメンタルヘルスリスクに対するLLM応答安全性を評価する精神科医レビュー済み日本語ベンチマーク",
+    "url": "https://arxiv.org/abs/2612.38683v1"
+  },
+  {
+    "authors": [
+      "Junyi Shu",
+      "Chenrui Wang",
+      "Jiayuan Ma",
+      "Yuqi Lu",
+      "Yongheng Liu",
+      "Jing Li"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "field": "LLM safety over-refusal reasoning alignment discernment",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-23",
+    "source": "arXiv",
+    "summaryHtml": "アラインメント済みの大規模推論モデルは有害ベンチマークでは高い安全性を達成する一方、機微だが無害な依頼を過剰に拒否する。評価されたDeepSeek-R1-Distillのチェックポイントでは、安全性80%を超えるすべてのモデルが、ベースモデルの半分未満しかそうした依頼に答えなかった。この拒否の形をした安全性は、意図の識別ではなく無差別な拒否を反映し、有害ベンチマークだけでは捉えられない。そこで著者らは安全性を、有害な依頼を拒否し無害な依頼に答える能力である「識別（discernment）」として再定義する。<br><br>識別を教えるため、多ターン強化学習の枠組みReason-Judge-Act（RJA）を提案する。その足場は訓練時にのみ働く。言い回しを揃えた有害プロンプトと無害な対照プロンプトで訓練し、行動の前にリスク判断のための判断スロットを挿入する。過剰拒否を安全でない従順さと同じ重さで罰する対称的な結果報酬を用い、選択的な修正ターンは有害依頼への安全でない非拒否を改める。<br><br>2系統5つの1.5Bから8Bのバックボーン全体で、RJAは推論時の足場なしに最も高い識別性能を達成し、最強のアラインメント済みベースラインを6.8から14.7ポイント上回りながら平均的な推論能力を保った。この優位は3つの判定者と他の2つの過剰拒否ベンチマークでも維持され、同一プロンプトで教師あり学習と強化学習のベースラインを上回った。アブレーションにより、判断スロットと修正ターンが単に拒否の閾値をずらすのではなく意図の分離可能性を高めることが確認された。出典： arXiv",
+    "timestamp": 1797984000000,
+    "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+    "titleJa": "安全性とは拒否ではなく識別である――大規模推論モデルに行動前の判断を教える",
+    "url": "https://arxiv.org/abs/2612.38635v1"
+  },
+  {
+    "authors": [
+      "Sriram Sundararajan",
+      "Anuj Nitin Bharambe",
+      "Sreerama Vyshnavi",
+      "Chakkarapani Vijayakumar"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "field": "LLM agents intent drift monitoring safety",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-23",
+    "source": "arXiv",
+    "summaryHtml": "大規模言語モデルで動くエージェントは、権限の範囲内にとどまりながら誤った目標を追求することがある。ツールの規則はエージェントに何をしてよいかを決め、ユーザーの目標はどの行動がタスクに属するかを決める。著者らはその目標からの逸脱を意図ドリフトと呼ぶ。Agentic Sentinelは、実行中にドリフトを検出して修正するデジタル免疫の枠組みである。オーケストレーターがタスクの目標と制約を与え、Sentinelは依頼と提案されたツール呼び出しをその仕様と照合する。仕様は単一の行動列を定める必要はない。<br><br>Sentinelはツールエントロピー、意図の乖離、実行長を追う周期的なパルス、ユーザーフィードバックを監視する。三重に重みづけされたスコアが、環境からの証拠、現在の実行、過去の介入を統合する。エージェント間プロトコルを通じて、Sentinelは内省を促し（Socratic）、有効な作業を保持してエージェントを方向転換させ（Reconcile）、目標から再開させ（Sparsify）、あるいは実行を人間に引き継ぐ（Escalate）ことができる。エージェントは自身のモデル、ツール、プロンプトテンプレートを保持する。<br><br>評価はプロプライエタリな企業エージェント、公開データサービスを使う研究エージェント、標準的なエージェントベンチマークで行われる。焦点は、目標外の行動が成果物の一部になる前に回復することにある。権限の遵守と目標の遵守を分けて監視する設計は、エージェント運用の安全層として位置づけられる。出典： arXiv",
+    "timestamp": 1797984000000,
+    "title": "Agentic Sentinel: A Digital Immunity Framework for Detecting and Correcting Intent Drift in LLM Agents",
+    "titleJa": "Agentic Sentinel――LLMエージェントの意図ドリフトを検出・修正するデジタル免疫の枠組み",
+    "url": "https://arxiv.org/abs/2612.38804v1"
+  },
+  {
+    "authors": [
+      "Tuan Nguyen",
+      "The-Anh Ta",
+      "Long Tran-Thanh"
+    ],
+    "categories": [
+      "cs.LG"
+    ],
+    "field": "LLM alignment helpfulness safety submodular scoring",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-23",
+    "source": "arXiv",
+    "summaryHtml": "LLMエージェントの配備では、有用でありながら関連する安全要件を満たす応答の選択が求められる。有用性と安全性を独立に採点する手法は、推奨された行動が両側の要件を尊重しているかを見逃しうる。応答が適切な警告を述べながら、それに違反する行動を推奨する場合がある。2つの応答が同じ有用性スコアと安全性スコアを受け取れば、それらのスコアだけに基づく選択規則では両者を区別できない。本研究は、組合せ最適化における劣モジュラー結合という最近の考え方に基づく応答選択法Coupled Submodular Scoring（CoSS）を提示する。<br><br>劣モジュラー性は収穫逓減を捉え、同じ情報をカバーする要件がクレジットを共有できるようにする。結合は、有用な要件の集合と安全要件の集合を別々に評価する規則を、要件ペアの集合を評価する規則へ拡張する。有用要件と安全要件の各ペアには、回答中の証拠に基づいて0から1のスコアを割り当て、CoSSは要件間の重なりを考慮しながらこれらのペアスコアを単一の応答スコアに統合する。同じ回答と同じペアスコアを用いて重み付き和と比較した。<br><br>最も明確な差は、繰り返しの内容が欠けた手順を隠す場合に現れた。2つの行動を要する200の構築タスクで、一方の回答は両行動をカバーし、他方は最初を繰り返して2番目を省略する。ランダムにサンプリングした重要度順序のもとで、重み付き和はタスクと順序の比較の42.9%で完全な回答を好んだのに対し、CoSSは100%で好んだ。実際のモデル回答では、LLMが推定した9つの重要度順序全体で、選択される回答が変わる割合はCoSSで候補集合の2.5%、重み付き和で8.1%であり、3.25倍の減少だった。出典： arXiv",
+    "timestamp": 1797984000000,
+    "title": "Coupled, Not Combined: Submodular Coupling of Helpfulness and Safety for Training-Free Alignment",
+    "titleJa": "結合であって合算ではない――訓練不要アラインメントのための有用性と安全性の劣モジュラー結合",
+    "url": "https://arxiv.org/abs/2612.38706v1"
+  },
+  {
+    "authors": [
       "Monther Alotaibi",
       "Talal AlShammari",
       "Brett Williams"
@@ -1518,82 +1613,5 @@
     "title": "CLARA: Clarification-Driven Measurement of Input Ambiguity in LLMs",
     "titleJa": "CLARA――明確化質問によってLLMへの入力の曖昧さを測る",
     "url": "https://arxiv.org/abs/2612.36830v1"
-  },
-  {
-    "authors": "['Bikramjit Banerjee', 'Madan K. C']",
-    "categories": "['cs.MA', 'cs.AI', 'cs.LG']",
-    "field": "many-agent reinforcement learning mean-field value anchored equilibrium",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-22",
-    "source": "arXiv",
-    "summaryHtml": "平均場強化学習とその変種は、多エージェントシステムにおけるスケーラブルな学習の基盤となってきた。しかしこのアプローチには、エージェントが共同行動空間について同質の知識をもつこと、そして平均場分布を観測できることという前提が組み込まれている。本研究はこれらの前提を緩和する、根本的に異なるアプローチとして、共同行動の価値アンカー型マスター方程式モデリング（VAME）を提案する。VAMEのエージェントは、他エージェントの行動や平均場を直接観測・推定する代わりに、粒子フィルタリングによって共同行動の潜在表現を推定し追跡する。<br><br>この推定を修正するために、VAMEは行動と報酬の相関を利用する。エージェントは共同行動ではなく、多エージェントシステムの報酬の集計モーメント（平均と分散）を観測するため、同質性の仮定を必要としない。著者らはVAMEに関連する解概念としてモーメント一致ナッシュ均衡（MMNE）を定義し、その存在を証明した。さらに、平均場ゲームや分散型平均場ゲームに制限した場合、適切な校正の前提のもとでMMNEが既存の対応する目標概念、すなわち古典的平均場ナッシュ均衡（MFNE）と分散型平均場均衡（DMFE）に一致することも証明した。<br><br>実験では、VAMEは自己対戦において最も性能の高い平均場強化学習ベースラインと同程度の価値の方策へ収束した。学習された最良の方策を他の平均場強化学習エージェントと対戦させると、場合によっては統計的に有意な勝率の優位がみられたが、そうでない場合もあった。同質性と平均場の観測可能性という強い前提を外しながら均衡概念との整合を保つ点が本研究の要点である。出典： arXiv",
-    "timestamp": 1797897600000,
-    "title": "Value Anchored Reinforcement Learning in Many-Agent Systems",
-    "titleJa": "多エージェントシステムにおける価値アンカー型強化学習",
-    "url": "https://arxiv.org/abs/2612.37546v1"
-  },
-  {
-    "authors": "['Zhengrong Ling', 'Jinzhao Yang', 'Tsz Ki Gao', 'Tianci Yin', 'Zhenghao Huang', 'Jingwen Liao', 'Yanjing Xiao', 'Yifeng Tang', 'Hao Ren', 'Ruijia Zhang', 'Baihui You', 'Yajing Shen']",
-    "categories": "['cs.RO', 'cs.AI']",
-    "field": "physical intelligence belief-grounded reasoning robotic manipulation",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-22",
-    "source": "arXiv",
-    "summaryHtml": "人間は、物理的性質についての知識が不完全でも、なじみのない物体や素材を操作できる。人工エージェントにとってこの柔軟さの達成は依然として難しく、その振る舞いを支配する物理はしばしば隠れており、変化し、システムごとに異なる。エージェントは、なじみのある条件を超えて効果的に行動するために、物理世界について十分に学ぶことができるだろうか。本研究は、行動の観測された帰結を用いて物理的信念を洗練し、異なる物理システムにわたってその後の意思決定を導く、統一された信念に基づく推論の枠組みを導入する。<br><br>この能力は、合計で100京を超える可能な積載配置をもつ再構成可能な物体を用いて実証され、配置固有の訓練は非現実的である。ロボットによる押し作業では、この枠組みは97.1％の成功率を達成し、別途テストされた幾何学的ヒューリスティックの50.0％と比較された。操作中に質量分布と表面摩擦が変化すると、ロボットは相互作用を通じて適応し、荷重の再配置後に運動予測の最大誤差の中央値を15.5mmから3.1mmへ減らしながら目標へ向かい続けた。さらにこの枠組みにより、ロボットは物理的信念を洗練することでわずか3回の振りでタオルを広げ、なじみのない液体に拭き取り戦略を適応させて、5回の物理的な拭き取り後に検出された残留面積を99.68％減らした。<br><br>これらの知見は、エージェントが世界の完全な知識なしに行動し、相互作用を通じて理解を絶えず洗練し、その進化する知識を共有された推論機構を通じて多様な物理システムに適用できる、物理的知能への道筋を示唆する。出典： arXiv",
-    "timestamp": 1797897600000,
-    "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
-    "titleJa": "相互作用と統一された信念に基づく推論による物理的知能",
-    "url": "https://arxiv.org/abs/2612.37187v1"
-  },
-  {
-    "authors": [
-      "Yifan Lu",
-      "Haolin Yang",
-      "Ziyun Zou",
-      "Adinath Madhavrao Dukre",
-      "Yulong Li",
-      "Xiwei Liu",
-      "Jianxu Chen",
-      "Abhijit Das",
-      "Youssef Mohamed",
-      "Huifa Li",
-      "Imran Razzak"
-    ],
-    "categories": [],
-    "field": "medical vision-language models step-verifiable reinforcement learning",
-    "genre": "Vision / Multimodal",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-22",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "検証可能な報酬による強化学習（RLVR）は医療視覚言語モデル（Med-VLM）を前進させたが、結果のみの教師信号では中間の視覚的推論が検証されない。信頼できる診断には結論に至る厳密な臨床的軌跡が必要であり、多段階の過程を単一のスカラー報酬に潰すと、正しい答えが深刻な視覚的幻覚を覆い隠し、誤りの追跡もできなくなる。本研究は、Qwen3.5を基盤とし、ステップに根拠づけた強化学習で訓練したMed-VLM群MedTraceを提案する。<br><br>各応答を、検査、各画像の所見、結論へと至る読影ステップに分解し、既存の画像アノテーションと照合して各ステップを検証し、報酬はそれを獲得したステップにのみ帰属させる。これにより、参照推論トレースなしに通常のアノテーションを過程教師信号へ変換できる。散在する異種形式のアノテーションを統一したMedTrace-Dataも構築し、複数画像・複数スライス・知識集約型の問いを、参照が構成上既知の形で合成した。<br><br>4Bと9Bにスケールし、MedTrace-Nextで拡張したモデルは単一・複数画像の双方で優れ、MedTrace-9BはMedFrameQAで62.6％、MedTrace-9B-Nextは6ベンチマーク平均で最高を達成した。同じ第1段階データと訓練予算では、答えレベルの5手法とステップレベルの2手法を1.00〜3.14ポイント上回った。出典： Hugging Face Papers",
-    "timestamp": 1797897600000,
-    "title": "MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning",
-    "titleJa": "MedTrace――医療画像推論のためのステップ検証可能なデータと強化学習",
-    "url": "https://arxiv.org/abs/2612.36561"
-  },
-  {
-    "authors": [
-      "Robin Courant",
-      "Vicky Kalogeiton",
-      "Iasonas Kokkinos"
-    ],
-    "categories": [
-      "cs.CV",
-      "cs.CV",
-      "cs.GR",
-      "cs.RO"
-    ],
-    "field": "decentralized multi-agent reinforcement learning embodied interaction contact",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-22",
-    "source": "arXiv",
-    "summaryHtml": "接触の多い相互作用は身体的支援や密接な協調の中心にあるが、意図的な接触を行い、相互貫通を避け、部分的な自己中心観測だけを用いて互いに適応し続けなければならないため、難しい協調問題となる。本研究はこれを、2体の仮想人間エージェントによる分散型マルチエージェント制御課題として定式化する。各エージェントは部分的な自己中心観測と、体表面マーカー対で指定される細粒度の接触目標へアクセスする。協調は、全課題を通じて両エージェントに共通する単一方策のオンライン・マルチエージェント強化学習によって創発する。<br><br>2人相互作用のキャプチャデータなしにこの協調を学習するため、計画と制御のための共有潜在行動空間を導入する。両エージェントはこの空間で動作し、空間自体は単一人物の運動データから学習される。同じ表現により、2エージェントの結合潜在行動空間における中央集権的軌跡最適化を通じて合成相互作用デモンストレーションを生成し、それを用いてオンライン強化学習をブートストラップできる。<br><br>体形と初期姿勢に変化のある9課題では、この組み合わせによりオンライン強化学習単独と比べて成功率が、2接触課題で40％から82％へ、4接触課題で20％から69％へ向上した。出典： arXiv",
-    "timestamp": 1797897600000,
-    "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction",
-    "titleJa": "近接遭遇――接触の多い身体的相互作用のための分散型マルチエージェント方策学習",
-    "url": "https://arxiv.org/abs/2612.37736"
   }
 ]
