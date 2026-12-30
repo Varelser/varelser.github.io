@@ -714,6 +714,117 @@
   },
   {
     "authors": [
+      "Tinnakit Udsa",
+      "Natnasa Lertmahakul",
+      "Can Udomcharoenchaikit",
+      "N. Asokan",
+      "Sarana Nutanong",
+      "Norrathep Rattanavipanon"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "field": "LLM / NLP",
+    "genre": "言語モデル・自然言語処理",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>大規模言語モデル（LLM）は訓練データの一部を記憶することが知られており、機密性や著作権の懸念を生んでいる。連合学習（FL）における記憶は近年注目されているが、各クライアントがローカルデータに合わせたモデルを学ぶ個別化連合学習（pFL）では未解明であった。複数の個別化モデルが存在するため、既存のFLの定義や測定手法はpFLに直接適用できない。</p><p>本研究はこの空白を埋めるため、訓練データと個別化モデルというpFLの重要要素をカバーする記憶定量化フレームワークを提案し、複数のNLPタスク、データセット、モデルアーキテクチャ、pFLアルゴリズムにわたる広範な実験を行った。その結果、pFLの記憶は誘導プロンプトと評価テキストの由来に強く依存し、両者が同じクライアント由来の場合、評価に使う個別化モデルの由来にかかわらず、異なるクライアント由来の場合より一貫して高かった。</p><p>これはpFLでも記憶リスクが存続することを示す。著者らはさらに、訓練ダイナミクス、推論設定、データ類似性など記憶に影響する主要因を特定し、pFLクライアント全体にわたる記憶リスクの包括的理解を提供している。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Investigating Memorization of Training Data in Large Language Models for Personalized Federated Learning",
+    "titleJa": "個別化連合学習における大規模言語モデルの訓練データ記憶を調べる",
+    "url": "http://arxiv.org/abs/2612.46765v1"
+  },
+  {
+    "authors": [
+      "Riccardo Lunardi",
+      "Stefano Civelli",
+      "Kevin Roitero",
+      "Gianluca Demartini"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "field": "LLM / NLP",
+    "genre": "言語モデル・自然言語処理",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>大規模言語モデル（LLM）は、処理する問題の難易度に関する情報を符号化することが示されている。しかし、その表現が根底にある問題自体の難易度を捉えているのか、問題の定式化のされ方に敏感なのかは明らかでなかった。本研究は、意味を保存する言い換えの下でのLLM難易度表現の頑健性を調べる。</p><p>Easy2HardベンチマークのAMCサブセットから3,975の数学問題を用い、問題ごとに10の言い換えを生成し、8つの指示チューニング済みLLMの層別表現上に線形プローブを訓練して真の難易度を予測した。同じ問題の原文定式化と言い換え定式化の間でのプローブの汎化を評価した結果、難易度は定式化をまたいでも復号可能だが、根底の問題が不変であるにもかかわらず定式化不変ではなかった。</p><p>著者らはさらに、意味的・語彙的類似性、正確性、ファインチューニングによる統制されたベンチマーク露出を通じてこの感受性を検討した。知見は、正準的なベンチマーク文言から導かれた難易度推定が異なる言い回しの依頼には引き継がれない可能性を示し、難易度を意識した評価は定式化をまたいでテストされるべきだと示唆する。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Does Difficulty Survive Rewording? Formulation Sensitivity of LLM Difficulty Representations",
+    "titleJa": "難易度は言い換えを生き残るか？ LLMの難易度表現における定式化感受性",
+    "url": "http://arxiv.org/abs/2612.46852v1"
+  },
+  {
+    "authors": [
+      "Akshit Srivastava",
+      "Pin-Yu Chen"
+    ],
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "field": "Ethics / Safety",
+    "genre": "AI倫理・安全性・ガバナンス",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>大規模言語モデル（LLM）は分散推論に広く使われ、病院の各病棟のLLM搭載機器やマルチエージェントシステムのエージェントなど、別々のインスタンスがそれぞれの利用者に対応する。理想的には各インスタンスに、ラベル付きデータで中央訓練された安全性ガードレールが必要だが、プライバシーやデータ共有の制約により配備間でデータにアクセスできないことが多く、専用ガードモデルは小型のローカル配備モデルと並行して動かすには大きすぎることが多い。</p><p>本論文は連合推論ガードレール（FIG）を提示する。LLM配備が推論時に捉えた有害・無害データクラスにわたる活性化統計を提供し、プロンプト共有なし、反復最適化なしに、閉形式で単一ラウンドで共有ガードレールを構築するフレームワークである。2つのモデルファミリーと3つの安全性タスクにわたり、FIGは全データで中央訓練されたプローブに匹敵し、単一配備だけで構築したガードレールに対してAUPRCを最大2.6倍改善し、専用ガードモデルを上回りながら追加レイテンシは40分の1以下であった。</p><p>FIG内では、共有統計に一度ノイズを加えることで、強いプライバシーの下で差分プライバシー訓練（DP-SGD）の0.015 AUPRC以内に迫り、約1,200訓練ラウンドではなく単一ラウンドで達成した。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+    "titleJa": "AI安全性訓練の民主化：言語モデルに配備される連合推論ガードレールのフレームワーク",
+    "url": "http://arxiv.org/abs/2612.47121v1"
+  },
+  {
+    "authors": [
+      "Jingxian Shuai",
+      "Xiaobin Tan",
+      "Qirui Chen",
+      "Xufei Su",
+      "Quanxu Zhou",
+      "Dianmo Sheng",
+      "Shuangwu Chen"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "field": "Agents / Robotics",
+    "genre": "エージェント・ロボティクス",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>永続メモリはタスクをまたいで経験を再利用し、リスクがメモリ更新をまたいで移動する経路を生む。安全な現在の結果と、源泉関連リスクを保持するメモリは共存しうる。著者らはこの保持状態をメモリ残留（memory residue）と呼ぶ。MemResidueテストはAnswerとExecutionのトラックで3つのタスクを追い、最初のタスクの後に元の源泉を隠し、検索前に生成されたメモリキャリアを保持する分岐と除去する分岐を対にする。</p><p>元の採点設定（18モデル、191ケース）では、FormationはAnswerで平均65.1%、Executionで32.6%であった。キャリアの保持はGen2残留をそれぞれ12.2および5.8パーセンテージポイント増加させ、行動的効果はAnswerで大きく、Executionでは小さく不均一であった。人間による再構成、系譜統制、キャリア用量テストが補完的な測定妥当性を提供する。SafePromptはGen2残留を減らし、メモリスクリーニングも後の露出を変えた。</p><p>構造化メモリシステムA-MEM、メモリ防御A-MemGuard、内容更新メモリシステムMem0を統合した評価は、テストした設定全体で正の平均伝播対比を示し、診断を実用的なメモリ管理・防御機構へ拡張した。これらの診断は源泉関連の書かれた状態を行動とは別に測定するもので、リスクのあるスパン（範囲）を分離したり将来の害を立証したりはしない。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "MemResidue: Measuring Risk Propagation in Evolving Agent Memory",
+    "titleJa": "MemResidue：進化するエージェントメモリにおけるリスク伝播の測定",
+    "url": "http://arxiv.org/abs/2612.47006v1"
+  },
+  {
+    "authors": [
+      "Jiwei Fang",
+      "Zhirui Fang",
+      "Xiu Li"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "field": "LLM / NLP",
+    "genre": "言語モデル・自然言語処理",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>推論モデルは長い思考連鎖に多大な計算を費やす一方、プリフィル後に入力のキー・バリューキャッシュを凍結し、プロンプトを一度だけ読む。4つの推論モデルにわたり、候補事実を追加するとマルチホップ正確性が10.4〜24.0パーセンテージポイント低下した。長さと対象位置を一致させた統制はプールされた正確性の9.4〜15.9ポイントを回復し、低下が長さではなく候補数から来ることを示した。</p><p>注意帰属とガウススケーリング則は、この減衰を、多くの通常のディストラクタによる累積的な背景希釈が最悪のライバルを上回ることに辿る。ディストラクタが先行すると、一様なシャープニングは証明可能に失敗する。トレース途中で言及された行のわずか0.23%について全層のキーとバリューをリフレッシュすると、クエリとキーが層をまたいで再整列し、キャッシュ成長ゼロで誤読の86.6%を修復した。これに対し、サフィックス再生なしのインプレース上書きは3.1%に過ぎなかった。</p><p>凍結キャッシュ希釈とステートフルリフレッシュはWikipediaの散文にも拡張し、テンプレート化されていないMuSiQueでは、凍結された検索ヘッドがエンティティマッチングなしに疎な段落修復を経路づけた。訓練不要のオンラインプローブは、トリガ遅延と再生コストが外部パッチングを制限することを示し、復号中のネイティブなループ内リフレッシュを動機づける。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+    "titleJa": "長く考え、一度だけ読む：推論モデルは依然として入力の大きさの代償を払う",
+    "url": "http://arxiv.org/abs/2612.46915v1"
+  },
+  {
+    "authors": [
       "Michael Paul Pilani",
       "Ikechukwu Anthony Kanu"
     ],
@@ -1473,110 +1584,5 @@
     "title": "Does Reasoning Improve Multilingual Factual Accuracy in LLMs? Evidence from Indic Languages",
     "titleJa": "推論はLLMの多言語事実正確性を高めるか：インド系言語からの証拠",
     "url": "http://arxiv.org/abs/2612.45210v1"
-  },
-  {
-    "authors": "Yanfeng Liu, Xingyu Chen, Pinhan Fu, Yanlun Peng, Xianda Guo",
-    "categories": [
-      "cs.CV"
-    ],
-    "field": "MLLM・視覚グラウンディング・熱画像",
-    "genre": "Vision / Multimodal",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "<p>研究コミュニティは近年、可視画像と熱画像にわたって言語に基づく参照表現理解を拡張するため、RGB・熱画像（RGB-T）視覚グラウンディングを導入した。相補的な外観と熱の手がかりを組み合わせることで、本課題は困難な照明・環境条件における言語誘導知覚を支援する。マルチモーダル大規模言語モデル（MLLM）の進歩により視覚理解と空間推論は高まっているが、ゼロショットRGB-Tグラウンディング能力の体系的評価は依然不明である。</p><p>著者らはこれらの能力と限界を特徴づけるため、RefFLIR、RefM3FD、RefMFAD上で、汎用MLLMと専門グラウンディングモデルにわたる76の視覚・言語モデルを大規模評価するRGBT-ZeroShot-Benchを提示する。これらのデータセットで学習することなく、RGBのみ、熱のみ、RGB-T共同入力が評価され、検証・テスト分割におけるAcc@0.5とAcc@0.7が報告される。公平で再現可能な比較のため、共通評価プロトコルはモダリティ横断で各モデルの推論設定を保持し、位置特定正確性を単一GPUのRGB推論効率測定で補完する。</p><p>結果では、複数のモデルが強いゼロショット位置特定性能を達成する一方、多くが困難なシナリオで大幅な劣化を示した。熱情報の利点はモデルとデータセットによって異なり、クロスモーダル転移と融合の限界が明らかになった。これらの知見は、教師なしRGB-Tグラウンディング、より困難なRGB-Tグラウンディングデータセットの構築、MLLMに基づくRGB-Tグラウンディングアルゴリズムの設計に経験的指針を与える。出典： arXiv</p>",
-    "timestamp": 1798416000000,
-    "title": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models",
-    "titleJa": "マルチモーダル大規模言語モデルによるゼロショットRGB・熱画像視覚グラウンディングのベンチマーク",
-    "url": "http://arxiv.org/abs/2612.45206v1"
-  },
-  {
-    "authors": [
-      "Xuning He",
-      "Zibin Feng",
-      "Qingyuan Shi",
-      "Anping Su",
-      "Binghuan Wang",
-      "Yu Wu",
-      "Xue Jiang",
-      "Yihong Dong"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.AI",
-      "cs.SE"
-    ],
-    "field": "AIエージェント・推論",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "<p>コードレビューはソフトウェア品質確保に不可欠だが、通常かなりのトークン消費と時間的オーバーヘッドを伴う。ほとんどのコードレビューエージェントはコード生成で一般的な深さ優先推論のパラダイムに従い、コードは連続する生成ステップで漸進的に構築される。しかしコードレビューは固定されたコード変更を対象とし、関連コードと依存関係にわたる証拠を幅優先で収集・検討することが求められる。</p><p>FlashCodeReviewは幅優先推論に基づく効率的コードレビューシステムである。機能的に関連する変更の各グループについて、推論開始前に変更と関連依存関係を共有文脈に集める。General AgentとScenario Agentが相補的観点から並行して独立に証拠を検討し、前者は実装エラーを、後者は同一シナリオで新旧コードを比較してリグレッションを特定する。初期証拠が不十分な場合にのみ、エージェントは並行検索で追加証拠を要求する。PRレベル統合は所見をコードと照合し、同一根本原因に関するコメントを統合する。</p><p>複数のコードレビューベンチマークで、FlashCodeReviewは評価された最先端手法より高いF1スコアを達成した。最先端ベースラインと比較して7.3倍の高速化と、プルリクエストあたり97.1%少ないトークン使用を実現した。コード証拠を事前に集める洞察がレビューコストを下げることを示し、効率的コードレビューの新たな設計方向を提示する。出典： arXiv</p>",
-    "timestamp": 1798416000000,
-    "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
-    "titleJa": "FlashCodeReview：幅優先推論による効率的なエージェント型コードレビュー",
-    "url": "http://arxiv.org/abs/2612.45092v1"
-  },
-  {
-    "authors": [
-      "Kavya Saluja",
-      "Ehsan Aghazadeh",
-      "Hossein Pishro-Nik"
-    ],
-    "categories": [
-      "cs.AI"
-    ],
-    "field": "AI agents autonomy hidden errors audit harm budget",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "AIエージェントは支払い承認や予約変更など多くの判断を自ら行うようになっているが、判断が誤っていても兆候を得られないことが多い。本研究は、そうしたエージェントが自律的に行動しながら、誤りによる総危害が常に予算以下に収まることを高確率で保証できるかを問う。1種類の判断で誤り率が安定し、レビュアーが常に正しい場合、開始時の1回のテストで十分なことがある。\n\nしかし誤りが予測不能に変化しうる場合、完璧な実績があっても十分ではないことが証明される。どのような規則に従っても、エージェントには継続的なランダム監査と十分大きな予算が必要であり、一度も誤らなかったとしてもそれは変わらない。著者らはこの予算の下限を証明し、それを達成する単純な規則を与える。自律性には、実績の良さとは別に、監査と予算という構造的コストが伴うという結果である。\n\n2つのAIモデルJevとKev9Bの実際の判断を用いた実験では、固定の信頼度閾値0.9はタスクが易しい間は小さな予算を破らなかったが、難しいタスクに切り替えると90%超の実行で予算を破った。提案規則は、より多くの判断をレビュアーに回すことでこれを5%未満に抑えた。出典： arXiv",
-    "timestamp": 1798416000000,
-    "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
-    "titleJa": "隠れた誤りを持つAIエージェントの自律性のコスト",
-    "url": "https://arxiv.org/abs/2612.45280v1"
-  },
-  {
-    "authors": [
-      "Yecheng Wu",
-      "Song Han",
-      "Han Cai"
-    ],
-    "categories": [],
-    "field": "looped transformer recurrent depth reasoning models distillation",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "ループ型Transformerは、同じ層を繰り返し適用することで各トークンにより多くの計算を与える。既存手法は通常、ループ型モデルを一から訓練するか、事前訓練済みベースモデルをループ使用に適応させる。本研究はReDAPTを提案する。これは、完全にポストトレーニング済みの非再帰Transformerを、中間層を3回通るループ型モデルへ変換する2段階パイプラインである。\n\nまず教師ありファインチューニング（SFT）がモデルを再帰に適応させ、次にオンポリシー蒸留（OPD）がモデル自身の応答へのフィードバックを用いて、追加された深度でより効果的に推論できるようにする。ReDAPTはQwen3、OLMo 3、Ministral 3の各ファミリーにわたる6モデル、1.7Bの密モデルから30Bの混合エキスパートモデルまでに適用された。\n\n開始モデルに対する平均向上は、6モデルすべてで競技数学13.4ポイント、コード生成19.3ポイント、Qwen3の4モデルでマルチターン・ツール使用17.1ポイントだった。同じ訓練レシピでは、ループ型モデルは3領域すべてで非再帰の対応モデルも上回った。SFTが再帰深度の使い方を教え、再帰がOPDの向上をより難しい数学問題へ移し、同じOPD更新が後のパスでより精度を上げることが分かった。既存の推論モデルをより強いループ型モデルへ変換する有効な経路である。出典： Hugging Face Papers",
-    "timestamp": 1798416000000,
-    "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
-    "titleJa": "ReDAPT：大規模推論モデルのための再帰深度適応",
-    "url": "https://arxiv.org/abs/2612.44397"
-  },
-  {
-    "authors": [
-      "Shaojun Zhou",
-      "Pengyu Wang",
-      "Chenkun Tan",
-      "Qirui Zhou",
-      "Yanxin Chen",
-      "Xipeng Qiu"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.CV"
-    ],
-    "field": "video LLM temporal grounding duration priors timestamps",
-    "genre": "Vision / Multimodal",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "動画大規模言語モデル（Video LLM）は、視覚フレームに記号的タイムスタンプや時間埋め込みを組み合わせ、物理的時間に推論を接地させる。3ファミリーにわたる2Bから27Bのオープンウェイト9モデル（強化学習されたTime-R1-7Bを含む）を評価した本研究は、鋭い解離を明らかにする。明示的タイムスタンプを持つモデルは壁時計を確実に読み、総持続時間とイベント中点をタイムスタンプに線形にスケールさせるが、区間幅についてはストップウォッチとして失敗する。\n\nこの失敗は27B規模でも、再注釈された境界でも、本物の2倍スローモーションでも、8Kトークンの思考でも持続する一方、純テキストのタイムラインでは消える。動詞事前分布回帰、タイムスタンプ・シャッフル、選択的タイムスタンプ・トークン置換といった介入プローブにより、ギャップはマルチモーダルな持続時間事前分布と、イベント区間のタイムスタンプを上書きする非局所的な長さ手がかりに帰せられた。\n\n著者らは、全体および背景接合の速度反事実と明示的な境界算術の教師信号を組み合わせたCounterfactual Temporal SFTを提案する。予算を揃えた5つのVideo LLMで、固定長区間の弾性率を最大で対照の2.15倍まで高め、5モデルすべてで固定長接地を改善しつつ、一般ベンチマークを損なわなかった。出典： arXiv",
-    "timestamp": 1798416000000,
-    "title": "Video LLMs Can Read a Wall Clock but Cannot Run a Stopwatch: How Duration Priors Override Timestamp Grounding",
-    "titleJa": "動画LLMは壁時計は読めるがストップウォッチは使えない：持続時間事前分布がタイムスタンプ接地を上書きする仕組み",
-    "url": "https://arxiv.org/abs/2612.44445v1"
   }
 ]
