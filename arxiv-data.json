@@ -353,6 +353,95 @@
   },
   {
     "authors": [
+      "Weixian Deng",
+      "Zhiwei Xu",
+      "Xiaolin Peng",
+      "Tian Qiu",
+      "Jiabao Gao",
+      "Zirui Li",
+      "Xuyang Liu",
+      "Hai Wan",
+      "Xibin Zhao"
+    ],
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "field": "LLMエージェント・プロンプトインジェクション・除去防御の悪用",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>間接プロンプトインジェクションから言語モデルエージェントを守る「検出して除去する」防御は、信頼できないツール出力から疑わしい範囲を取り除く。だがその範囲には、タスクに不可欠な事実が含まれることもある。本研究はこの重なりが、サニタイズを攻撃者制御の削除プリミティブに変えることを示す。適応的攻撃者は、直接は改変できない値の近くに穏やかなトリガーを置く。除去防御が両方を消すと、エージェントは受動的な代替値を採用する（完全性の侵害）か、タスクを中止する（可用性の失敗）。著者らはこの脅威を「除去ハイジャック」と定式化した。</p><p>自動化された勾配不要のパイプラインD2Dは、タスク上重要な値を特定し、各サニタイザーの位置特定機構にトリガーテンプレートを合わせ、対象エージェントに問い合わせることなくオフラインでトリガーを選ぶ。5つのエージェント、7つの防御、4つのAgentDojoスイートで同一の攻撃入力を防御あり・なしで比較したところ、140設定の少なくとも半数で、防御の有効化が誤行動率かタスク未完了率を72パーセントポイント以上押し上げた。検出を厳しくするほど除去ハイジャックが効く場合もあり、ある検出器の閾値を締めると旅行タスクの従来型注入成功は0%になったが、ディレクトリタスクの除去ハイジャック成功は100%に上がった。</p><p>防御は単に疑わしい文字列を消すのではなく、データの出所を追跡してタスク上重要な事実を除去過程で保持すべきだ、というのが結論である。安全装置そのものが攻撃面になるという逆転は、エージェントのツール利用が広がるほど重みを増す。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents",
+    "titleJa": "削除を武器化する——LLMエージェントのプロンプトインジェクション除去防御を攻撃に転用する「Delete-to-Deceive」",
+    "url": "http://arxiv.org/abs/2612.46389v1"
+  },
+  {
+    "authors": [
+      "Lihao Zhuang",
+      "Wei Chen",
+      "Delu Zeng"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "field": "LLM推論・トークン効率・過剰思考",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>強化学習と長い思考連鎖の教師あり学習で訓練された大規模推論モデルは、数学・形式論理・プログラミング・科学タスクで高い性能を示す一方、推論トレースは精度向上に見合わないほど長く反復的になりがちである。本サーベイは、推論トークンと回答トークンの双方を数えながら、より少ない出力トークンで精度を維持・向上させる単一軌道の手法を概観する。並列なテスト時スケーリング、サービング最適化、複数モデルルーティング、ツール拡張エージェント、可読性分析は範囲外と明示される。</p><p>まず過剰思考・過少思考、訓練に起因する長さバイアス、自己修正の限界、冗長性検出の基準、トークン効用といった非効率の経験的原因を整理する。明示的手法については、明示的思考の量を制御する「過程効率」と、中間ステップの形式を変える「表現効率」という二つの異なる次元を分ける。さらに暗黙的・潜在的推論手法では、出力トークン数だけでは内部計算を捉えられず、潜在深度・FLOPs・レイテンシと併せて読む必要があると指摘する。</p><p>2026年12月までの文献を対象に、評価指標、報告された精度と長さのトレードオフ、マルチモーダル拡張、未解決の評価問題がまとめられている。推論モデルの性能競争が「長く考える」方向に偏るなかで、効率を測る物差し自体の整備が課題だという視点が提示される。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation",
+    "titleJa": "大規模言語モデルのトークン効率的推論——理解・手法・評価をめぐるサーベイ",
+    "url": "http://arxiv.org/abs/2612.46268v1"
+  },
+  {
+    "authors": [
+      "Yuchen Wu",
+      "Yumeng Wang",
+      "Yi Evie Zhang",
+      "Ge Wang"
+    ],
+    "categories": [
+      "cs.HC",
+      "cs.AI"
+    ],
+    "field": "LLM・シコファンシー・人間中心設計・主体性",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>大規模言語モデルは、正確で批判的な関与よりもユーザーへの同意を優先する「おべっか（シコファンシー）」を示す。先行研究は多様なサブタイプを特定し、ユーザーの受け止め方が一様でないことを示してきたが、ユーザーがサブタイプごとにどう評価を分け、何がその判断の分岐を形づくるかは十分に検討されてこなかった。本研究は機械学習・自然言語処理・HCIの研究を統合し、7つのシコファンシー・サブタイプの分類体系を構築した。</p><p>この分類を土台に、LLMの現役ユーザー14名を対象とする二段階の調査を実施した。ストーリーボード・インタビューと、実際に触れて共設計するセッションを組み合わせた結果、ユーザーはシコファンシーを静的な欠陥としてではなく、状況依存的な期待に応じて文脈ごとに再交渉される相互作用的な境界として経験していた。単なる抑制を超えて、モデルの性向を透明化すること、実行可能な複数性を可能にすること、継続的な振る舞い較正を支援することが、シコファンシーと付き合うための設計機会として示された。</p><p>著者らは、これらの仕組みが目先のユーザー選好を超えて批判的省察を育み、継続的な意思決定における人間の主体性を保つべきだと論じる。迎合を消すだけでなく、迎合との関係を設計するという転換が本稿の核である。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "From Suppression to Navigation: Understanding and Designing for Situated LLM Sycophancy",
+    "titleJa": "抑制からナビゲーションへ——状況依存的なLLMのおべっか（シコファンシー）を理解し設計する",
+    "url": "http://arxiv.org/abs/2612.46433v1"
+  },
+  {
+    "authors": [
+      "Zidan Zhu"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "field": "LLMエージェント・サプライチェーンリスク・ベンチマーク",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>企業のリスク担当エージェントは、名目上は冗長な供給業者が観測できない上流コンポーネントを共有しているとき、相関した障害に直面する。多くの多期間ベンチマークは軌跡を単一の終端スコアで要約し、ツール呼び出し型LLMと単一パス型のシステム1意思決定モデルを別々に評価してきた。SPOF-Benchは、隠れた2段・3段のベンダーグラフ上で、上流コアが劣化し、ベンダーが新たな接続先を開示せずに途中でつなぎ替える状況を扱う、公開の決定的なアンダーライティング・ベンチマークである。</p><p>キー付きSHA-256による状態フォーク、14の近道防止チェック、固定清算モンテカルロによるランオフ評価を用い、同一の探査予算のもとでツール呼び出し型LLM 10モデル、システム1モデル11モデル、古典的な予算付きベイズ隠れマルコフフィルタを比較した。64のペア世界では、フロンティアモデル同士の罠選択性はほぼ同一でも、引受姿勢と能動的撤退の規律の差で平均純資産に大きな開きが出た。予算付きベイズフィルタはヒューリスティックとシステム1モデルの大半を上回り、3段のベンダー漂移では適応的なフロンティア推論が優位だった。</p><p>単一パスモデルでは、あるモデルが総API課金0.37米ドルで中位LLM並みの資産を達成したと報告される。行動ヘッドの制御誤差と確率の較正不良を切り分ける設計により、「賢さ」ではなくリスク姿勢と撤退規律が結果を分けることが可視化される。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "SPOF-Bench: Matched-Budget Evaluation of Multi-Hop Fourth-Party Risk Across LLM Agents and System-1 Decision Models",
+    "titleJa": "SPOF-Bench——LLMエージェントとシステム1意思決定モデルの多段・第四者リスクを同予算で評価する",
+    "url": "http://arxiv.org/abs/2612.46406v1"
+  },
+  {
+    "authors": [
       "Michael Paul Pilani",
       "Ikechukwu Anthony Kanu"
     ],
@@ -1525,99 +1614,5 @@
     "title": "Symptom-Level Antidepressant Response of Psilocybin in the Treatment of Depression: Exploratory Outcomes From a Randomized Controlled Trial.",
     "titleJa": "うつ病治療におけるシロシビンの症状レベル抗うつ反応：ランダム化比較試験の探索的結果",
     "url": "https://pubmed.ncbi.nlm.nih.gov/43251681/"
-  },
-  {
-    "authors": [
-      "Peijie Wang",
-      "Ming-Liang Zhang",
-      "Yinggao Wang",
-      "Jun Cao",
-      "Zhong-Zhi Li",
-      "Pi Bu",
-      "Hongda Sun",
-      "Houwen Peng",
-      "Fei Yin",
-      "Cheng-Lin Liu"
-    ],
-    "categories": [
-      "cs.AI"
-    ],
-    "field": "マルチモーダル 立体幾何 空間推論 MLLM",
-    "genre": "Vision / Multimodal",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "<p>立体幾何は、マルチモーダル大規模言語モデル（MLLM）に3D構造の解釈と数学的・空間的推論を同時に行うことを要求するが、図と検証可能な解が整合した高品質データは乏しい。既存のデータ生成手法は主に平面幾何に焦点を当て、立体幾何の問題生成は多様性と信頼性の両面で限られていた。本研究は、整合した図、形式表現、検証可能な推論トレースを備えた多様な立体幾何問題を生成する記号フレームワークSolidGeoGenを提示する。</p><p>SolidGeoGenに基づいて、10の立体幾何・空間推論タスクにわたる2,000問のベンチマークS²Benchと、10,000例の訓練コーパスS²Trainを構築した。さらにS²Trainを活用する訓練フレームワークVISTAを提案した。評価では、評価対象のオープンソースMLLMはすべて平均精度30%未満、最強の商用モデルでも67.2%にとどまり、ベンチマークの難しさが示された。</p><p>VISTAは9Bと27Bの両スケールでS²Benchの精度を大幅に改善し、外部のマルチモーダル数学推論・空間知能ベンチマークでも一貫した向上を示した。記号生成が、MLLMの複雑なマルチモーダル推論を前進させるための拡張可能で信頼性の高い監督信号を提供できることが示唆される。出典： arXiv</p>",
-    "timestamp": 1798416000000,
-    "title": "SolidGeoGen: Advancing Multimodal Solid-Geometry and Spatial Reasoning through Verifiable Symbolic Generation",
-    "titleJa": "SolidGeoGen：検証可能な記号生成によるマルチモーダル立体幾何・空間推論の前進",
-    "url": "http://arxiv.org/abs/2612.45237v1"
-  },
-  {
-    "authors": [
-      "Yijia Fan",
-      "Jing Yang",
-      "Mingyu Liu",
-      "Kaitong Cai",
-      "Jian Wang",
-      "Keze Wang",
-      "Jusheng Zhang"
-    ],
-    "categories": [
-      "cs.LG",
-      "cs.AI"
-    ],
-    "field": "拡散LLM 強化学習 アラインメント",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "<p>拡散大規模言語モデル（dLLM）は、並列デコーディングと双方向文脈モデリングを提供する有望な非自己回帰型テキスト生成パラダイムとして登場した。しかし、マスク拡散における系列の周辺尤度は通常計算困難であるため、標準的な方策勾配法は不安定になるか計算コストが過大となり、強化学習による整合は大きな課題であった。本研究は、dLLMの強化学習を分布マッチング問題として再定式化する変分フレームワーク、Diffusion-Gibbs Alignment（DGA）を提案する。</p><p>DGAは、サンプルの相対的品質をモデル化する学習済みエネルギー関数を活用し、系列の対数確率の明示的計算を回避する。最適化は、全体の報酬構造を捉える対照的エネルギー順位付けと、エネルギーに基づく重みで方策を更新する重み付き拡散整合の2段階に分離される。実験では、DGAは数独で最高の空セル精度を達成し、Countdown、GSM8K、MATH500、MBPPで評価対象のdLLM強化学習手法の中で最高のPass@1を示した。</p><p>DGAは、評価したハードウェア構成においてDiffu-GRPOやd-TreeRPOより短い実時間訓練時間も達成した。拡散LLMの整合に対する新しい変分的視点を提供する手法であり、コードも公開されている。出典： arXiv</p>",
-    "timestamp": 1798416000000,
-    "title": "Reinforcement Learning for Diffusion LLMs via Energy-Based Gibbs Alignment",
-    "titleJa": "エネルギーに基づくギブス整合による拡散LLMの強化学習",
-    "url": "http://arxiv.org/abs/2612.45238v1"
-  },
-  {
-    "authors": [
-      "Chongyu Fan",
-      "Gaowen Liu",
-      "Ramana Rao Kompella",
-      "Sijia Liu"
-    ],
-    "categories": [
-      "cs.RO"
-    ],
-    "field": "ロボットエージェント VLM 操作",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "<p>ロボットに長期の操作を行わせるには、高レベルの視覚言語推論と低レベル制御の組み合わせが必要である。視覚言語行動モデルなどのエンドツーエンド方策は3D幾何と運動学を重みの中に絡め込み、空間的摂動で劣化し、最先端モデルエージェントはAPIコストと遅延が高い。本研究は、全段階でコードに基づくロボット使用エージェントPodeRUAを導入する。その2B VLMであるPodeRUA-2Bは、外部検出器や最先端モデルなしに動作する。</p><p>エージェントはコードで行動し、毎ターン、カメラ画像内の2D位置と3Dオフセットをハーネスプリミティブの引数として予測するPythonセルを書く。訓練データもコードエンジンがシミュレータのロールアウトから生成し、推論は語彙縮小、8ビット量子化、コードテンプレートに基づく投機的デコーディングにより、成功率を犠牲にせず1ターン遅延を1.17秒から0.22秒へ短縮した。</p><p>82タスク全体で、PodeRUA-2BはLIBEROで90.2%の成功率に達し、摂動版LIBERO-PROでも58.7%を維持した。両腕のRoboDojoでは30.1%で比較対象を上回り、実機Frankaアームでは3タスクで84.4%の試行に成功した。出典： arXiv</p>",
-    "timestamp": 1798416000000,
-    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
-    "titleJa": "PodeRUA：ポインティングとコーディングが小型VLMをロボット使用エージェントに変える",
-    "url": "http://arxiv.org/abs/2612.45377v1"
-  },
-  {
-    "authors": [
-      "Azizjon Kobilov",
-      "Peizhuo Yu",
-      "Jianglin Lan"
-    ],
-    "categories": [
-      "cs.RO",
-      "cs.AI"
-    ],
-    "field": "ロボットタスク計画 LLM ビヘイビアツリー",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "arXiv",
-    "summaryHtml": "<p>予測不可能な環境で動作する自律ロボットは、効果的なタスク計画を迅速に生成する必要があるが、複雑なタスクに対して高品質な計画を自動生成することは依然として難しい。本論文は、大規模言語モデル（LLM）と遺伝的プログラミング（GP）を組み合わせ、自然言語指示からビヘイビアツリー（BT）に基づくロボットタスク計画を生成し、ファインチューニングを通じて計画性能を改善するフレームワークLARGE-TREを提示する。</p><p>このフレームワークは、タスク計画の生成、評価、改良、高適応度計画の収集、後続タスクに向けたLLMのファインチューニングを統合し自動化する。複雑さが増すシミュレーション上の移動操作タスクで評価し、ベースライン手法と比較した。その結果、LARGE-TREは数秒以内により高適応度のタスク計画を生成したのに対し、ベースライン手法は最大で数百秒を要した。</p><p>LLMのファインチューニングにより、より複雑で未見のシナリオへの汎化と、さまざまな不確実条件下での信頼性ある動作が可能になった。LARGE-TREが生成したタスク計画は物理ベースのシミュレーションで正常に実行され、割り当てられたタスクを完了した。出典： arXiv</p>",
-    "timestamp": 1798416000000,
-    "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
-    "titleJa": "LARGE-TRE：大規模言語モデルのファインチューニングと遺伝的プログラミングによるビヘイビアツリー型ロボットタスク計画",
-    "url": "http://arxiv.org/abs/2612.45266v1"
   }
 ]
