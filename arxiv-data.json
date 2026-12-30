@@ -1286,6 +1286,119 @@
   },
   {
     "authors": [
+      "Kyosuke Takami",
+      "Masahiko Haruno"
+    ],
+    "categories": [
+      "cs.SI",
+      "cs.MA"
+    ],
+    "field": "LLMエージェント 社会シミュレーション 識別可能性",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>大規模言語モデル（LLM）に基づく社会シミュレータは、現実の社会構造を再現できるかどうかで評価されることが多い。しかし現実らしく見える構造は、必ずしも現実らしいエージェント行動を意味せず、シミュレータのアーキテクチャや表面的なプロンプトの特徴から生じている可能性がある。本論文は、創発した社会構造がLLMエージェントの方策に帰属できるかを検証する枠組み「Simulator Identifiability Audit」を提案する。</p><p>監査では各シミュレータを、LLMの選択を偶然に置き換えたアーキテクチャ一致のランダムな双子と比較し、エッジ数を揃えて評価し、ラベルを置換して個人の効果とその表現の効果を分離する。6つのアーキテクチャ、実在と合成の社会ネットワーク、商用LLM 3社とオープンウェイトモデルにわたる検証で三つのパターンが見つかった。第一に、既存シミュレータの設計から蒸留した最小のペルソナ・エージェント構成は構造的に沈黙しており、エッジ数を揃えると適合誤差はランダムな双子と区別できない。第二に、相手の特性を見せると方策は検出可能になり、クラスタリングは同類性ではなく同じ特性に惹かれる相手への収束的選択によって改善する一方、次数構造は悪化する。</p><p>第三に、見かけの成功は人工物でありうる。記憶駆動のコミュニティ形成はエッジ数を揃えると消え、名前やリスト位置が相手選択を系統的に偏らせ、女性を連想させる名前は男性を連想させる名前の最大8.7倍選ばれた。著者らはエージェント効果とシミュレータ・提示効果を分離するベンチマークClassNetBenchを公開する。社会シミュレーションの主張を検証可能にする方法論的貢献である。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "When Do LLM Agents Reproduce Human Social Structure? An Identifiability Audit of Generative Social Simulators",
+    "titleJa": "LLMエージェントはいつ人間の社会構造を再現するのか：生成社会シミュレータの識別可能性監査",
+    "url": "https://arxiv.org/abs/2612.46719"
+  },
+  {
+    "authors": [
+      "Jiayuan Zhang",
+      "Zhangcheng Wang",
+      "Kaiquan Chen",
+      "Juncheng Hu",
+      "Zhenji Li",
+      "Guotao Liang",
+      "Rijie Zeng",
+      "Jing Zhang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "field": "Webエージェント 世界モデル DOM GNN",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>世界モデルに基づくWebエージェントは、行動が引き起こすWebページ状態の変化を予測して行動方策を改善する。近年のLLMベース世界モデルは自己回帰生成でページ変化を予測するため行動ごとの遅延が大きく、Web操作中の複数候補の先読みを制限する。本論文は、行動のスコアリングは変更される要素の正確な内容よりも、どのDOM要素が変化・削除されるかに依存することが多いという観察から出発する。</p><p>著者らはWeb世界モデリングをノードレベルのDOM変異予測として再定式化し、単一の軽量な行動条件付きグラフニューラルネットワーク（GNN）の二つのヘッドで構造予測と内容予測を分離する。構造ヘッドは各既存ノードを保持・変更・削除に分類し、並行する非自己回帰の内容ヘッドは変更ノードの更新後属性を予測する。言語モデルのファインチューニングなしに、GNNはRLVR-Worldで構造F1 0.843を達成し、強化学習で微調整した生成エキスパートの0.847に迫った。同じ入力で行動あたり中央値遅延は、変更箇所の特定が16.1ミリ秒、エキスパートの編集生成が2.92秒と約180倍の差がある。</p><p>同じGNNバックボーンでのアブレーションでは、変更箇所の特定と属性予測を分離することで平均フルF1が0.591から0.612へ上がった。変更箇所の特定と内容予測の分離により、Webエージェントが複数の候補行動を効率的に比較できることを示す結果であり、コードも公開されている。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+    "titleJa": "構造と内容を分離したグラフニューラルネットワークによる効率的なWebエージェント世界モデル",
+    "url": "https://arxiv.org/abs/2612.46670"
+  },
+  {
+    "authors": [
+      "Muzammil Behzad"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "field": "IoTエージェント SLM LLM ベンチマーク",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>IoTデバイス上のAIエージェントは、常時稼働する小型言語モデル（SLM）と、必要時に呼び出すエッジまたはクラウドの大規模言語モデル（LLM）を組み合わせることが増えている。こうしたエージェントの評価にはモデルの精度以上のものが必要であり、実用価値はタスク成功、エンドツーエンド遅延、デバイスのエネルギー、送信バイト数、金銭的コスト、断続的接続への耐性、上流へ送るデータのプライバシーとセキュリティに依存する。</p><p>本論文はエージェントベンチマーク、効率ベンチマーク、LLMルーティング、IoT・エッジシミュレーションの研究をレビューし、小型・大型モデル協調のエンドツーエンド評価を検討する。協調エージェントをルーティングされた多層意思決定過程として定式化し、遅延・エネルギー・通信・コストをデバイス、ネットワーク、エッジ、クラウドに分解する指標を定義する。さらに有効性、効率、協調と耐性、信頼性と統計的妥当性をカバーする4次元・10指標族の分類体系を提示し、20を超える指標の形式的定義を含む。</p><p>19のベンチマークとフレームワークの比較では、タスク成功とツール使用のカバーは広い一方、ネットワーク条件、切断、協調、プライバシー、セキュリティの評価は限られていた。単一数値のリーダーボードが隠しうる8つの効果を解析モデルで示し、参照評価ハーネスと報告カードを記述して、実世界のIoT環境における協調エージェントの標準化された信頼できる評価への方向性を示す。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+    "titleJa": "小型・大型モデル協調のエンドツーエンド評価によるエージェント型IoTベンチマーキング",
+    "url": "https://arxiv.org/abs/2612.46468"
+  },
+  {
+    "authors": [
+      "Fulun Ye",
+      "Jiongchi Yu",
+      "Kai Huang",
+      "Xiao Peng",
+      "Haoran Wang",
+      "Zhaoxuan Li",
+      "Zhipeng Liu",
+      "Ziming Zhao"
+    ],
+    "categories": [
+      "cs.SE"
+    ],
+    "field": "TUI コーディングエージェント ベンチマーク",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>テキストユーザーインターフェース（TUI）は現代の開発ワークフローで重要な相互作用層となっており、とくにLLMベースのコーディングエージェントがターミナルネイティブなインターフェースを通じて操作する場面でそうである。しかしTUIの信頼性は十分に探求されていない。従来のコマンドラインやグラフィカルインターフェースと異なり、TUIは描画挙動やセッション文脈を含むターミナル媒介の相互作用状態に支配され、出力と制御はターミナルがセルグリッドとして描画する一つのバイトストリームを共有する。</p><p>本論文は実世界のTUI問題解決を理解・評価する再現可能なベンチマークTUIBenchを提示する。TUIBenchは、テストを備えた活発に維持されるオープンソースTUIプロジェクト11件から収集した実在のバグ報告に基づく、検証済み問題解決インスタンス110件を含み、各々に開発者の修正と隠れた検証テストが対応する。TUIバグの実証的特徴づけから、ユーザー観測可能な症状15種と根本原因10種の分類体系を導き、二人の独立コーダーが高い一致度で適用した。</p><p>8つのモデル・足場構成を各3回実行したところ、最良の構成でも平均39.4パーセントしか解決できず、41件は一度も解決されなかった。エージェントがターミナルでTUIを実行することは稀で、失敗した修正の多くは故障ではなく症状に対処していた。ターミナル媒介の相互作用と画面全体の描画挙動を考慮する修復技術と検証器の開発に向けたベンチマークである。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "TUIBench: A Reproducible Benchmark for Textual User Interface Issue Resolution",
+    "titleJa": "TUIBench：テキストユーザーインターフェースの問題解決のための再現可能なベンチマーク",
+    "url": "https://arxiv.org/abs/2612.46986"
+  },
+  {
+    "authors": [
+      "Mingxi Jiang",
+      "Zikang Chen",
+      "Xinran Yu",
+      "Yasutaka Narazaki",
+      "Ziying Song"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "field": "VLA 自己改善 技能忘却 SOLVER",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>検証可能な結果報酬からの自己訓練は大規模言語モデルの推論能力を大きく改善したが、このパラダイムを汎用視覚・言語・行動（VLA）方策の再帰的自己改善（RSI）に直接適用すると、しばしば性能劣化と技能忘却を引き起こす。本論文はこの崩壊を二つの結合した機構に求める。二値の結果が有効な接頭辞と分岐後の誤りを混同し、クリップされた結果ブロードキャスト型強化学習の下で接頭辞の侵食を駆動すること、そして自己収集した成功が易しいタスクに偏り、単一のAction Expert内部の共有速度場を曲げることである。</p><p>著者らはSOLVERを提案する。これは分岐分割と固有受容性のグリッパーガード、Flow-ODEのGrönwall boundの下での能力ゲート付き速度アンカリング、多アンカー極錐双対QP統合を結び、二値結果から単一のAction-Expert LoRAを更新するスケールフリーな枠組みであり、テスト時のオーバーヘッドはない。接頭辞の保護と忘却の抑制を同時に狙う設計により、自己訓練の利益を保持しながら技能の喪失を防ぐことを目指す。</p><p>多様なVLAスケール、操作スイート、ゼロショットの反事実的転移にわたり、SOLVERは忘却と小型モデルの崩壊を抑えながら単調な再帰的改善を持続させたという。ロボット方策の自己改善における安定性問題への具体的な処方として、エージェントの継続的学習に関心を持つ読者に示唆的である。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+    "titleJa": "知っていることを守り、進みながら直す：デモンストレーションを超えて進化する視覚・言語・行動モデル",
+    "url": "https://arxiv.org/abs/2612.46774"
+  },
+  {
+    "authors": [
       "Michael Paul Pilani",
       "Ikechukwu Anthony Kanu"
     ],
@@ -1552,100 +1665,5 @@
     "title": "Kinesthetic awareness and instructor-rated dance skill in china: testing motor imagery, cognitive flexibility, and attentional control as mediators",
     "titleJa": "運動感覚的気づきと指導者評価によるダンス技能：中国における運動イメージ・認知的柔軟性・注意制御の媒介検証",
     "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2057707"
-  },
-  {
-    "authors": [
-      "Xinhe Wang",
-      "Huiying Liu",
-      "Wei Zhen"
-    ],
-    "categories": [],
-    "field": "generative AI critical thinking disposition arts education Socratic interlocutor RCT",
-    "genre": "Ethics / Safety",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Frontiers in Psychology",
-    "summaryHtml": "<p>生成AIは芸術・デザイン教育に組み込まれ、批判的思考を支えうると報告されてきた。しかし道具的な使い方は認知の外部化を促して思考を弱める可能性があり、対話的で探究志向の使い方はそれを支えるとされる。本研究は実際の芸術ワークショップの中で、生成AIの二つの役割設定を比較した。学部生71名が生成アシスタント条件（対照、35名）または批判的対話者条件（実験、36名）にランダムに割り当てられ、同じ生成AIツールで同じ2週間のイラストワークショップを完了した。違いはモデルの設定のみで、反応的にコンテンツを生成する側か、意図を問い、前提に挑戦し、正当化を求めるソクラテス的パートナーかであった。</p><p>批判的思考傾向はカリフォルニア批判的思考傾向尺度の中国語版で事前・事後に測定され、ベースライン調整後の共分散分析などで解析された。批判的対話者群は総得点で生成アシスタント群を上回り、調整後差は3.53（95%信頼区間1.58〜5.49、p<0.001、偏イータ二乗0.161）であった。差は開放性と批判的思考への自信に集中し、認知成熟度では境界的で、分析性と体系性では見られなかった。ログのターン単位コーディングでは探求的質問と正当化要求に違いがあり、学生は正当化駆動の熟慮、前提の攪乱と再フレーミング、対話的反省の構造化という三つの過程を語った。</p><p>著者らは、生成AIを生成アシスタントではなく批判的対話者として設定することで、短いワークショップ内でも批判的思考傾向の特定要素を支えうると結論づける。ただし証拠は実証された能力、分析性・体系性、持続的変化には及ばない。出典： Frontiers in Psychology</p>",
-    "timestamp": 1798416000000,
-    "title": "From generative assistant to critical interlocutor: how the role of generative AI shapes critical thinking disposition in higher arts education – a randomized controlled trial",
-    "titleJa": "生成アシスタントから批判的対話者へ：生成AIの役割が高次芸術教育における批判的思考傾向をどう形づくるか",
-    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1926078"
-  },
-  {
-    "authors": [
-      "Nie Anke",
-      "Huang Keqi",
-      "Li Gen"
-    ],
-    "categories": [],
-    "field": "generative AI music theory learning self-first unaided near transfer calibration",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Frontiers in Psychology",
-    "summaryHtml": "<p>生成AIは支援がある間の成績を上げうるが、支援が取り除かれた後の独立した成績は別の結果である。本研究は5波・3群の設計で、AIなし、最初からAI利用可能（AI-Avail）、10分間自力で取り組み初期回答を固定してから20分間AIにアクセスするSelf-First+AIプロトコルを比較した。AI-Availでは最大30分AIが利用可能だったが、冒頭の相談は任意であった。音楽学生330名が3条件に均等に割り当てられ、T1〜T3では訓練課題と支援なしの対応する近転移課題が行われ、276名がT4の遅延・支援なし近転移を完了した。</p><p>AI支援の両群は訓練得点でAIなし群を上回った。Self-First+AIは支援なし転移でAI-AvailをT1〜T3で8.70、14.29、10.39点上回り、ベースライン調整後のT4解析でも5.31点上回った。AI-Availでは正の較正バイアスが大きく、訓練と転移の得点差も大きかった。絶対較正誤差はT2転移を媒介しなかった。すなわち、まず自力で考えてからAIを使う順序は、AIをいつでも使える条件よりも、支援なしで解く力への転移が大きかった。</p><p>ただしこれらの比較は割り当てられた指導パッケージ全体の評価であり、初期の自力作業、回答固定、AI曝露の可能性を分離できない。実際の初回使用タイミングや能動的学習時間もセッション単位では確立しておらず、無作為化記録やプラットフォーム設定等の記録も保持アーカイブにない。証拠はこの設定と研究者作成の近転移形式に限られ、要素別・広く一般化可能な因果主張は正当化されない。出典： Frontiers in Psychology</p>",
-    "timestamp": 1798416000000,
-    "title": "Self-first plus AI vs. immediate AI access in music-theory learning: unaided near transfer in a five-wave study",
-    "titleJa": "音楽理論学習における「まず自力＋AI」と即時AIアクセスの比較：5波研究における支援なし近転移",
-    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2030624"
-  },
-  {
-    "authors": [
-      "Mohd Syazreen Abdullah",
-      "Abdul Muhsien Bin Sulaiman"
-    ],
-    "categories": [],
-    "field": "Suhrawardi illuminationist philosophy light self-awareness presential knowledge",
-    "genre": "Consciousness / Philosophy",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Crossref",
-    "summaryHtml": "<p>本研究は、シハーブッディーン・スフラワルディー（没587/1191年）による自己認識（al-shuʿūr bi-l-dhāt）の再構成を検討し、現代イスラーム教育の概念語彙への含意を評価する。『照明の知恵』（第107〜118節）と『al-Talwīḥāt』のテクスト分析に、イブン・スィーナー派と照明学派の認識論の比較読解を組み合わせた質的・文献ベースの設計により、スフラワルディーによるイブン・スィーナーの「浮遊人間」論証への批判をたどる。</p><p>イブン・スィーナーは思考実験を用いて魂（nafs）を非物質的実体（jawhar）として確立しようとしたのに対し、スフラワルディーは、自己を実体として否定的に、あるいは普遍的形相（ṣuwar）を通じて定義してもその実在を捉えられないと主張する。彼は自己認識を光（nūr）に基礎づける。人間の本質（dhāt）は純粋な光（nūr mujarrad）であり、自己顕現的（ẓāhir li-dhātihi）であるため、直ちに自己を意識している。この直接性が現前知（ʿilm ḥuḍūrī）を構成し、自己とその「私性」（anāʾiyyah）と存在との無媒介の同一性であり、光の光（Nūr al-Anwār）へ向かう霊的道（sulūk）を通じて完成される。</p><p>この基盤の上で、イスラーム教育言説で用いられる反省や内省（muḥāsabah）は不正確であると論じられる。それらは主客二元性に構造化された、意識後の獲得的（ḥuṣūlī）過程を指すからである。研究は、霊的・教育的発達のより正確な基礎として「前反省」を提案する。出典： Crossref</p>",
-    "timestamp": 1798416000000,
-    "title": "Suhrawardī’s Philosophy of Light on Self-Awareness",
-    "titleJa": "スフラワルディーの自己認識に関する光の哲学",
-    "url": "https://doi.org/10.31436/jgf2s720"
-  },
-  {
-    "authors": [
-      "Maryam Imtiaz Malik",
-      "Muddassar Azam Sindhu"
-    ],
-    "categories": [
-      "cs.SE",
-      "cs.CL"
-    ],
-    "field": "large language models use case specifications abstract test cases retrieval augmented generation semantic role labeling",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "PLOS ONE",
-    "summaryHtml": "<p>大規模言語モデルはソフトウェア工学に大きな進展をもたらしたが、ユースケース仕様からテストケースを生成する既存手法はモデルベース手法や形式主義に依存するか、半自動にとどまってきた。本論文は、ユースケース仕様を生成し、そこから抽象テストケースを自動作成する方法を提案する。仕様生成には検索拡張生成（RAG）を用い、複数の大規模言語モデルをカスタムデータセットでファインチューニングしたうえで、意味役割ラベリングに基づく規則を定義してテストケースを生成する。</p><p>提案手法は、クエリに関連する応答を返すだけでなく正確な結果を示すユースケース仕様を生成した。BERT、DistilBERT、RoBERTaのファインチューニングにより、テストデータと期待出力文の分類で加重平均F1スコア95%を達成した。意味役割ラベリングの規則を用いた抽象テストデータ生成では精度99.7%、再現率99.8%、F値99.7%、抽象期待出力生成では精度98.3%、再現率99.2%、F値98.7%を示した。</p><p>産業界の実務者による評価でも、ユースケース仕様と抽象テストケース生成における提案手法の有効性が確認された。仕様記述からテスト設計までを言語モデルと規則の組み合わせで自動化する実践的な枠組みとして位置づけられる。出典： PLOS ONE</p>",
-    "timestamp": 1798416000000,
-    "title": "Generation of use case specifications and abstract test cases using large language models",
-    "titleJa": "大規模言語モデルを用いたユースケース仕様と抽象テストケースの生成",
-    "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0364698"
-  },
-  {
-    "authors": [
-      "Desheng Wang",
-      "Xufeng Lv",
-      "Jin Dong",
-      "Zeyu Han",
-      "Zhuoyue Zhao"
-    ],
-    "categories": [
-      "q-bio.NC"
-    ],
-    "field": "cognitive motor dual task athletes meta-analysis executive function working memory",
-    "genre": "Neuroscience",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Frontiers in Psychology",
-    "summaryHtml": "<p>同時の認知的要求と運動的要求はアスリートのパフォーマンスを損なう一方、認知―運動二重課題（CMDT）訓練の反復は適応を促す可能性があるが、その効果の大きさと一貫性は不明であった。本研究は、アスリートの認知・運動パフォーマンス領域における急性のCMDT干渉と長期訓練適応を定量化することを目的とした。PRISMA 2020に沿った系統的レビューと三水準メタ分析を行い、PubMed/MEDLINE、Embase、SPORTDiscus、Scopus、Web of Science Core Collectionを創刊から2026年9月1日まで検索した。</p><p>52研究・アスリート2,215名が含まれた（急性33研究1,608名、長期19研究607名）。非常に低い確実性のエビデンスながら、急性二重課題条件下ではワーキングメモリ成績の低下が示唆された（g=-0.94）。長期の統合推定値は、反応・意思決定（g=-1.25）、実行機能（g=1.08）、体力（g=0.46）でCMDTを支持し、多重検定のHolm補正後も有意であった。一方、GRADE確実性は長期実行機能で低く、その他の9転帰では非常に低かった。</p><p>著者らは、選択された転帰ではCMDTを支持する推定値が得られたものの、真の効果はこれらの推定値と大きく異なる可能性があり、知見は暫定的なものとして扱うべきだと結論する。一貫したパフォーマンス利益や、急性干渉から長期適応への因果的進行は確立されていない。出典： Frontiers in Psychology</p>",
-    "timestamp": 1798416000000,
-    "title": "Acute cognitive–motor dual-task interference and long-term training adaptations in athletes: a systematic review and three-level meta-analysis",
-    "titleJa": "アスリートにおける急性の認知―運動二重課題干渉と長期的訓練適応：系統的レビューと三水準メタ分析",
-    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2043581"
   }
 ]
