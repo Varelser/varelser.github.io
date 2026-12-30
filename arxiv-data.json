@@ -1505,6 +1505,135 @@
   },
   {
     "authors": [
+      "Chang Sun",
+      "Zhaoyang Hu",
+      "Daijun Hu",
+      "Hou Yi Chia",
+      "Wentao Yan"
+    ],
+    "categories": [
+      "cs.CE",
+      "cs.AI"
+    ],
+    "field": "AIエージェント・科学的発見",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>力学における明示的な定式化の発見には、どの物理機構が応答を支配するかを特定し、その相互作用を数学的にどう表すかを決める必要がある。本研究は、AIエージェントが共通の探究プロセスを通じて、多様な8つの力学問題でこの科学的課題を担えるかを検証した。</p><p>エージェントは既存の専門知識と高忠実度な数値的証拠をもとに、制御された数値実験を自律的に実施して欠落した機構を診断し、解析的関係から結合境界値問題、状態発展則まで、異なる数学的定式化を導出した。あわせて各定式化の有効範囲の限界も画定した。</p><p>得られた明示的定式化は古典的近似を大きく上回り、最近の専門手法に匹敵または上回り、複数の領域でシミュレーション型手法の精度に近づくか一致した。モデル発見のプロセス自体が多様な物理領域に一般化しうることが示され、機構の診断から定式化、有効範囲の画定までを一貫した探究として自動化できる可能性が開かれた。計算科学が「与えられた問題を解く」段階から「再利用可能な科学的知識を構築する」段階へ移る可能性が示唆される。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Discovering explicit mechanics formulations with agentic AI",
+    "titleJa": "エージェントAIによる明示的な力学定式化の発見",
+    "url": "https://arxiv.org/abs/2612.46805v1"
+  },
+  {
+    "authors": [
+      "Jikai Wang",
+      "Mingliang Zhang",
+      "Haolin Chu",
+      "Zixv Jiang",
+      "Tianyu Liu",
+      "Jiacheng Li",
+      "Jianchao Tan",
+      "Fengcun Li",
+      "Jiaqi Zhang",
+      "Kefeng Zhang",
+      "Yuchen Xie",
+      "Xunliang Cai"
+    ],
+    "categories": [
+      "cs.CL"
+    ],
+    "field": "言語モデル・推論高速化",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>投機的デコーディングは軽量なドラフターと並列なターゲット検証を組み合わせて大規模言語モデルの推論を高速化する。長文脈では高い受理率が遠方の文脈に依存するため、メモリと文脈のトレードオフが生じる。O(1)のスライディングウィンドウ型は長距離の証拠を捨て、全履歴型はO(L)のKVキャッシュがGPU上の並行リクエストを圧迫するか、ホストへのオフロードを要する。</p><p>提案手法BIFOCALは、近傍トークン用のO(1)私的リングを保持し、遠方のKVはターゲットキャッシュから直接読み取り、ターゲットの1層をパラメータ不要のセレクタとして使う。マルチヘッド潜在注意（MLA）向けには近傍と遠方で圧縮レイアウトを共有し、グループ化クエリ注意（GQA）向けには学習された局所残差で近傍・遠方部分空間を整合させるBIFOCAL-ANCHORを導入した。</p><p>128Kトークンで両設計とも私的ドラフトKVを99.6%以上削減し、ホストオフロードを不要にした。LongCat-Flash-Liteでは5つの長文脈検索・エージェントベンチマークで最高の受理率を達成し、Qwen3-4B/8Bでも8ベンチマークで強い受理率と高い並行128K推論効率を示した。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Bifocal: Decoupled Near-Private and Far-Shared KV Drafting for Long-Context Speculative Decoding",
+    "titleJa": "Bifocal：長文脈投機的デコーディングのための近傍私的・遠方共有KVドラフティングの分離",
+    "url": "https://arxiv.org/abs/2612.47059v1"
+  },
+  {
+    "authors": [
+      "Blanca Inigo",
+      "Michelle Song",
+      "Zeli Ma",
+      "Samuel Blake",
+      "Jain Amit",
+      "Axel Krieger",
+      "Mathias Unberath"
+    ],
+    "categories": [
+      "cs.AI"
+    ],
+    "field": "エージェント・医療ロボティクス",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>専門医の不足が進み、時宜にかなった介入治療への患者アクセスが制限されている。自律手術システムは1人の医療者が複数患者を同時に治療できる解決策となりうるが、現在のAIは大量の人手デモンストレーションから学ぶため、手術領域ではその取得が困難または不可能であることが自律化の根本的障壁だった。</p><p>本研究のシステムは、手技知識と物理デバイス制御をカバーするツールハーネスを持つエージェントAIに依拠する。公開されたマルチモーダル情報源から実行戦略を定式化し、物理ベースシミュレーションで試行し、経験トレースの分析を通じて戦略とツールの両方を改善する。専門家のデモンストレーションも実世界訓練データも使っていない。</p><p>自己改善したシステムは適応なしにシミュレーションから実世界へ転移し、摘出ヒト標本に対して3種類の針ベース脊椎介入を完全自律で実行した。23回のロールアウトで成功率91%を達成した。シミュレーションに基づく自己改善を伴うエージェントAIが、自律能力開発の有力な代替手段になることが示唆される。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "Self-improving AI successfully performs spine interventions",
+    "titleJa": "自己改善するAIが脊椎介入を成功させる",
+    "url": "https://arxiv.org/abs/2612.46970v1"
+  },
+  {
+    "authors": [
+      "Yicheng Shi",
+      "Zhe Wu",
+      "Shiyuan Dong",
+      "Jianrong Cai",
+      "Yirun Sun",
+      "Xintao Chao",
+      "Peibo Sun",
+      "Yunkai Gao",
+      "Fang Chen",
+      "Yan Wang"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI",
+      "cs.HC"
+    ],
+    "field": "ロボティクス・人間―ロボット相互作用",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>近年のロボットエージェントは人が話した後に素早く反応するが、人がいつ話すか、そもそも話すかどうかは所与とされてきた。本研究は、人は知っている手順にしか異議を唱えられないという観点から、ロボットが次の一手を一文で告げることで両方を変えられるようにする。</p><p>DuoRUAは全二重のロボット利用エージェントで、次の手順が判明した時点でそれを発話し、話しながら・動きながら応答を聞き、応答が指す手順だけを変更する。口・耳・手は1つの時計と、視覚言語モデルが書いた手順アジェンダを共有し、各手順には版と後戻りできない地点がある。検証はシミュレーション、合成音声、模擬人物で行われ、多くの試験では物体位置が既知だった。</p><p>誤った初回選択の後、この一文は期限内成功率を44.0%から67.8%へ引き上げ、完全な耳とほぼ同等の効果を示した。人がより頻繁に・より早く発言するためである。ロボット発話中にマイクを閉じると46.1ポイントを失い、手順の合間にしか聞かないロボットは実行中の選択を取り消せなかった。時間的余裕が短いときに早期の一文が効くことが示された。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "DuoRUA: Full-Duplex Human-Robot Interaction While Acting",
+    "titleJa": "DuoRUA：行動しながら対話する全二重人間―ロボット相互作用",
+    "url": "https://arxiv.org/abs/2612.46803v1"
+  },
+  {
+    "authors": [
+      "Yifei Li",
+      "Jihang Wu",
+      "Yanran Zhang",
+      "Yu Zheng",
+      "Lei Chen",
+      "Jie Zhou",
+      "Jiwen Lu"
+    ],
+    "categories": [
+      "cs.CV"
+    ],
+    "field": "画像・マルチモーダル",
+    "genre": "Vision / Multimodal",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-29",
+    "source": "arXiv",
+    "summaryHtml": "<p>AI生成画像検出器の開発では、どのフォレンジック手がかりを抽出するか、画像処理下でそれをどう保つか、既知の生成器に過適合せずに事前学習特徴をどう適応させるかという、互いに結合した選択が絡む。改訂の価値は画像ソースと処理条件を横断してテストして初めて明らかになるため、自動化には改訂がどこで効きどこで失敗するかを示すフィードバックと、その証拠を引き継ぐ記録が必要である。</p><p>ForenEvolveは仮説駆動型の検出器プログラム進化を行うエージェントフレームワークである。探索空間は、凍結されたフォレンジック特徴ビューと読み出し、訓練画像変換、プログラム可能な損失を伴う低ランク骨格適応という3層の能力階層にまたがる。各実験の前に言語モデルエージェントが仮説と予測結果を記録し、改訂は画像ソースと処理済みコピーで測定され、制御された改訂が親と比較される。</p><p>発見された検出器は12の公開ベンチマークで平均バランス精度94.34%に達し、最強の既発表検出器を9.12ポイント上回った。探索から除外された4つを含む9つで首位となり、そこでは平均バランス誤差を最良既発表結果比で55%削減した。同じ骨格と訓練データでも標準適応を4.14ポイント上回り、移植された3つの最先端レシピすべてに全ベンチマークで勝った。出典： arXiv</p>",
+    "timestamp": 1798502400000,
+    "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection",
+    "titleJa": "ForenEvolve：AI生成画像検出のための仮説駆動型プログラム進化",
+    "url": "https://arxiv.org/abs/2612.47029v1"
+  },
+  {
+    "authors": [
       "Michael Paul Pilani",
       "Ikechukwu Anthony Kanu"
     ],
@@ -1591,96 +1720,5 @@
     "title": "Transcranial direct current stimulation in patients with disorders of consciousness: A meta‐analysis",
     "titleJa": "意識障害患者への経頭蓋直流刺激：意識回復をめぐるメタ分析",
     "url": "https://doi.org/10.1002/pmrj.70249"
-  },
-  {
-    "authors": [
-      "Г. Б. Варіна",
-      "Н. М. Фалько",
-      "С. В. Шевченко"
-    ],
-    "categories": [],
-    "field": "mindfulness trauma-informed practice art therapy FFMQ",
-    "genre": "Psychedelics / Trauma",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Crossref",
-    "summaryHtml": "マインドフルネスに基づく芸術療法研修の修了後、心理学修士課程の学生325人を対象に、マインドフルネスの各側面とトラウマインフォームドな状況的専門的推論との関連を検討した研究である。研修コース「Mindfulness-Based Art Therapy with Trauma」はErasmus+ BURNプロジェクトの一環として開発され、研究は2026年1月から6月にかけてボフダン・フメリニツキー・メリトポリ国立教育大学で実施された。デザインはコース修了後の単一波相関研究であり、結果は評価時点の参加者の特徴を示すもので、コースの効果についての因果的推論は支持されない。<br><br>マインドフルネスはウクライナ語版15項目Five Facet Mindfulness Questionnaire（FFMQ-15）で評価され、状況的専門的推論は本研究のために開発されたTrauma-Informed Practice Readiness Vignette Test（TIPR-V）で測定された。TIPR-Vは6つの内容領域をカバーする18のビネットからなり、最も適切な次の専門的行動の選択を求める。FFMQ-15総得点はTIPR-V成績と正の関連を示し（Spearmanのρ=.320、p<.001）、二変量では「気づきを伴う行為（Acting with Awareness）」が最も強い関連を示した。多変量モデルでは、気づきを伴う行為、非反応性、そして心理的トラウマやトラウマインフォームドケアに関する事前の専門研修が調整後も有意であり、モデルはTIPR-V得点の分散の18.3%を説明した。<br><br>マインドフルネスとトラウマインフォームドな状況的専門的推論が関連するという知見は、トラウマに配慮した実践への準備性を育てる教育において、注意の向け方や反応の仕方といった内的態度が専門的判断と結びつく可能性を示す。因果関係は示せないものの、研修設計と評価の両面で参照できる実証データである。出典： Crossref",
-    "timestamp": 1798416000000,
-    "title": "MINDFULNESS AND TRAUMA-INFORMED PRACTICE READINESS FOLLOWING MINDFULNESS-BASED ART THERAPY TRAINING",
-    "titleJa": "マインドフルネスとトラウマインフォームド実践への準備性：芸術療法研修後の関連",
-    "url": "https://doi.org/10.32782/2707-0409.2026.2.8"
-  },
-  {
-    "authors": [
-      "Natalie Mota",
-      "Shayna Pierce",
-      "Nicole Cousins",
-      "Kristin Reynolds",
-      "Light Uchechukwu",
-      "Adi Keynan"
-    ],
-    "categories": [],
-    "field": "perinatal trauma-informed care healthcare providers PTSD",
-    "genre": "Psychedelics / Trauma",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Crossref",
-    "summaryHtml": "トラウマ歴のある周産期の人々に特化した研究は限られている。周産期の医療提供者は、母親と発達中の胎児・乳児にとって重要な時期に、心的外傷後ストレス障害（PTSD）や関連状態の発症・悪化のリスクを軽減することも高めることもあり得る。しかし、トラウマ曝露歴のある女性への周産期の保健・心理サービスをどう改善できるかについて、提供者の視点からの理解には依然としてギャップがある。本研究の目的は、妊娠中および産後の女性、とくに心的外傷的出来事を経験した女性に働く医療提供者の経験を理解することと、周産期医療提供者の見方からトラウマ関連の研修およびサービス上のニーズを評価することである。<br><br>カナダ中部の医療現場から、周産期医療に携わる医療提供者8人（27〜54歳、勤務年数1〜31年）が募集された。産科医・婦人科医、家庭医、分娩・産後看護師、理学療法士などが含まれる。グループインタビューの逐語録は逐語的に転記され、再帰的テーマ分析によって解析された。60〜90分の半構造化グループインタビュー3回から得られた結果では、周産期ケアにおける医療提供者に関する複数のテーマが浮かび上がり、その第一として、心的外傷的経験が周産期ケアに遍在していることが示された。<br><br>提供者の経験とニーズを直接聴き取る本研究は、トラウマインフォームドな周産期ケアを現場で実装するための条件を明らかにする試みである。少人数の質的研究であるため一般化には限界があるが、研修やサービス設計において、提供者自身が何を必要としているかを示す一次資料として意義がある。出典： Crossref",
-    "timestamp": 1798416000000,
-    "title": "The experiences and needs of healthcare providers caring for perinatal women with trauma histories",
-    "titleJa": "トラウマ歴のある周産期女性をケアする医療提供者の経験とニーズ",
-    "url": "https://doi.org/10.3389/frhs.2026.1944496"
-  },
-  {
-    "authors": [
-      "Arslan Bayram",
-      "Aydın Balyer",
-      "Püren Akçay",
-      "Kenan Özcan"
-    ],
-    "categories": [],
-    "field": "artificial intelligence attitudes organizational trust psychological safety education",
-    "genre": "Ethics / Safety",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Frontiers in Psychology",
-    "summaryHtml": "教育組織はかなりの不確実性の中で人工知能（AI）を導入しているが、組織的条件が教師のAIへの態度とどう関連するかはほとんど知られていない。従来の研究は個人および技術的予測因子に焦点を当てており、学校における組織的信頼と心理的安全性の共同の役割、とくにトルコにおけるそれは十分に探求されていない。本研究はこの関係を検討する説明的逐次混合研究である。量的段階では216人の教育専門職が組織的信頼、心理的安全性（寛容性と自発性）、AIへの態度の尺度に回答し、横断データは項目レベルの確認的因子分析と構造方程式モデリング（WLSMV推定）で解析された。質的段階では教師、管理者、カウンセラー14人にインタビューを行い、内容分析で解析した。<br><br>組織的信頼は心理的安全性の両次元とも、好意的態度の両次元とも正の関連を示した。予想外に、寛容性はAI態度の両結果と負の関連を示し（β=−0.312および−0.414）、自発性の経路は統計的に有意ではなかった。心理的安全性を介した間接的関連の合計は負であり、信頼の直接的関連とは符号が逆であった。インタビューでは、信頼がAIの取り組みに関与する意欲に関連し、心理的安全性が率直な議論や批判的省察に関連するものとして描かれた。<br><br>信頼がAI受容を後押しする一方で、心理的安全性の次元によっては態度と逆向きに関連するという結果は、組織条件とAI導入の関係が単純な促進要因の積み重ねではないことを示す。教育現場でAIを導入する際には、信頼の醸成と、率直な議論を可能にする条件の設計を分けて考える必要がある。出典： Frontiers in Psychology",
-    "timestamp": 1798416000000,
-    "title": "Organizational trust, psychological safety, and attitudes toward artificial intelligence in educational organizations: a mixed-methods study",
-    "titleJa": "組織的信頼・心理的安全性と人工知能への態度：教育組織における混合研究",
-    "url": "https://www.frontiersin.org/articles/10.3389/fpsyg.2026.2008022"
-  },
-  {
-    "authors": [
-      "Yue Wang",
-      "Michelle Thompson"
-    ],
-    "categories": [],
-    "field": "AI digital tools health behavior change lifestyle medicine randomized trials LLM",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Crossref",
-    "summaryHtml": "<p>生活習慣は慢性疾患の大部分を規定するが、持続的な行動変容を支援することは難しい。テキストメッセージやアプリからウェアラブル、適応型アルゴリズム、大規模言語モデル（LLM）会話エージェントに至るデジタルツールは、拡張可能で個別化された支援を約束する。本ナラティブレビューは、生活習慣医学の6つの柱にわたり、2026年10月までのPubMed収載の無作為化エビデンスを統合した。</p><p>アプリとトラッカーは身体活動を1日あたり約1800歩増やし、自動テキストメッセージは禁煙の達成を高め（リスク比1.54）、デジタル認知行動療法は不眠に持続的な利益をもたらした。チャットボットは活動・食事・睡眠に小〜中等度の利益を示したが、多くの試験は質が低かった。適応型介入ではタイミングと個別化が重要だが、プロンプトの効果は急速に減衰する。機械学習で個別化した栄養は前糖尿病の血糖転帰で地中海食を上回り、生成AI療法チャットボットは待機群に比べ抑うつ・不安症状を軽減した。</p><p>一方、行動的減量にウェアラブルを追加すると減量がむしろ減り、禁煙アプリは低強度の支援を上回らず、エンゲージメントは不良で、統合した脱落率は約43%だった。LLMベースの生活習慣コーチングの無作為化エビデンスは依然として乏しい。著者らは、能動対照、長期追跡、エンゲージメントを意識した設計、公平性評価、生成AIの安全性基準を今後の優先事項としている。出典： Crossref</p>",
-    "timestamp": 1798416000000,
-    "title": "Artificial Intelligence and Digital Tools for Health Behavior Change in Lifestyle Medicine: What Randomized Trials Show",
-    "titleJa": "生活習慣医学における健康行動変容のためのAIとデジタルツール：無作為化試験が示すこと",
-    "url": "https://doi.org/10.1177/15598276261520259"
-  },
-  {
-    "authors": [
-      "Pr. Dr. Yoser Gadhoum"
-    ],
-    "categories": [],
-    "field": "AI governance performance index KPI Lagrangian data envelopment analysis",
-    "genre": "Ethics / Safety",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-28",
-    "source": "Crossref",
-    "summaryHtml": "<p>AIガバナンスは予測精度だけでは評価できない。パフォーマンスは信頼性、分配的公平性、追跡可能性、意味のある人間の制御、実証可能な福祉転帰にも依存する。本論文は、展開されたAIシステムと自律エージェントを評価するための6つの主要業績評価指標（KPI）からなる枠組み、Performance of Artificial Intelligence Index（PAII）を提案する。</p><p>方法論は、（i）透明で固定重みの複合指数、（ii）希少性と相補的スラック性のラグランジュ的解釈を持つ資源制約付き配分モデル、（iii）CCR・BCC仕様を用いる入力指向の包絡分析（DEA）を比較する。各アプローチは異なるガバナンス上の問いに答える。すなわち、展開が規範的目標をどれほど満たすか、拘束的なコスト・エネルギー制約のもとでどの展開ポートフォリオが最も優れるか、どのシステムが同等な他者と比べて資源を効率的に使うかである。5つのサービス設定にわたる30の展開構成の完全ラベル付き合成パネルが、構築された観測を実証的知見として提示することなく方法論を例示する。</p><p>結果は、順位の実質的な不一致、高次元DEAにおける弱い識別力、非補償的な安全閾値の必要性を明らかにした。提案されたPAIIは確立した国際ベンチマークではなく、部門別の検証を要する研究設計である。その貢献は、測定、資源配分、運用監査、説明責任を結びつける検証可能な意思決定アーキテクチャにある。出典： Crossref</p>",
-    "timestamp": 1798416000000,
-    "title": "Governing the performance of Artificial Intelligence: A Six-KPI Index, Lagrangian optimization, and data envelopment analysis",
-    "titleJa": "AIのパフォーマンスを統治する：6KPI指数、ラグランジュ最適化、包絡分析",
-    "url": "https://doi.org/10.68152/2926"
   }
 ]
