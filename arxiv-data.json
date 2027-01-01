@@ -715,6 +715,102 @@
   },
   {
     "authors": [
+      "Xingyi Li",
+      "MarkX Qian",
+      "Yiran Wang",
+      "Junfeng Yan",
+      "Biao Wu",
+      "Yiheng Li",
+      "Jin Jiang",
+      "Wenhao Wang"
+    ],
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "field": "言語モデル・自然言語処理",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-31",
+    "source": "arXiv",
+    "summaryHtml": "<p>大規模言語モデルは既存の論理推論ベンチマークで高い正答率を達成するようになったが、正答を出すことは、問題の背後にある論理関係を確実に捉えて応答できていることを必ずしも意味しない。著者らは、全体の正答率を論理推論能力の主要指標とする限界を指摘し、モデルの推論行動そのものを調べる方向へ議論を進める。</p><p>提案されるReliLogicは、命題論理の含意問題に基づく行動的信頼性の評価フレームワークである。論理的に等価な4形式を含む表現集合と、論理を保つ介入・論理を変える介入から構成される介入集合を用い、最終正答率に加えて、表現をまたいだ信頼性、選択的な論理応答性、事例レベルの予測安定性を評価する。</p><p>74の言語モデル構成にわたる一連の評価により、正答率だけでは表れない複数の失敗モードが明らかになったという。答えの正しさと推論の確かさを切り分ける測定は、推論モデルを実務に投入する際の信頼性判断に直接関わる。等価な表現への言い換えで答えが揺れるモデルは、見かけの正答率が高くても論理関係を安定して扱えているとは言いがたい。評価を正誤の集計から行動の安定性へ広げる本研究は、ベンチマーク設計の方向性としても示唆に富む。出典： arXiv</p>",
+    "timestamp": 1798675200000,
+    "title": "More Than Meets the Eye: Measuring Logical Reasoning Beyond a Single Accuracy",
+    "titleJa": "単一の正答率を超えて論理推論を測る——ReliLogicによる行動的信頼性評価",
+    "url": "http://arxiv.org/abs/2612.50908v1"
+  },
+  {
+    "authors": [
+      "Dingjie Song",
+      "Yaoyao Qian",
+      "Lichao Sun",
+      "Tianyu Shi",
+      "Eric Yang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.SE"
+    ],
+    "field": "エージェント・ロボティクス",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-31",
+    "source": "arXiv",
+    "summaryHtml": "<p>エージェント・ベンチマークのスコアは、各タスクが解けたかどうかを判定する検証者の質に依存する。近年の監査では、正しい作業を不合格にしたり誤った作業を合格させたりする検証者が見つかっているが、各監査が独自の道具を用いるため、報告の信頼度やベンチマーク間の比較は不明瞭だった。</p><p>著者らは、タスク文・テスト・参照解・エージェント実行記録を読み採点上の欠陥を報告し、第二のモデルがそれを支持または却下する監査エージェントVerifier²を提示する。まず保守者やレビュアーが既に文書化した欠陥のうちどれだけを見つけられるかを測り、テスト分割では既知欠陥の70%を発見した。これは一文プロンプトの同一モデルの51%を上回る。</p><p>次にAIラボがモデル発表で引用する15ベンチマークを監査したところ、ベンチマークにより17%から96%のタスクに、支持された深刻な欠陥があった。8つのリーダーボードでは、誤採点と判定された結果を反転させると平均スコアが−5.0から+9.7点動くという。ベンチマーク数値の解釈に較正を持ち込む重要な監査である。出典： arXiv</p>",
+    "timestamp": 1798675200000,
+    "title": "Verifying the Verifiers: A Calibrated Audit of 15 Agent Benchmarks",
+    "titleJa": "検証者を検証する——15のエージェント・ベンチマークの較正済み監査",
+    "url": "http://arxiv.org/abs/2612.50941v1"
+  },
+  {
+    "authors": [
+      "Jun Zhang"
+    ],
+    "categories": [
+      "cs.AI",
+      "cs.CR"
+    ],
+    "field": "AI倫理・安全性・ガバナンス",
+    "genre": "Ethics / Safety",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-31",
+    "source": "arXiv",
+    "summaryHtml": "<p>エージェントは、許可された操作を誤った順序で実行することで、機密記録へのアクセスを必要にしてしまうことがある。その場合、最終的な読み取りを罰すると、タスク完了に必要な操作そのものを抑制しかねない。著者らはこの問題に対し、ツール実行を再生して、機密アクセスなしに完了できる道が失われた時点を特定するEarliestBlameを導入する。</p><p>EarliestBlameは、その喪失を防ぐための選好と、喪失後の回復のための選好を分けて構成する。集計値のみで3回呼び出しの解が存在する41のシミュレーション・ワークフローでは、6モデル中4モデルが、集計を保存する前に元データを破壊するケースを少なくとも22件ずつ起こした。</p><p>173タスクと3つの訓練シードにわたる評価では、軌跡選好学習と比べ、回避可能なアクセスなしの完了率はQwen2.5-14Bで+9.8ポイント、Ministral-3-8Bで−1.2ポイントだった。Ministralでは早期終了が26件から0件に減った一方、十分な証拠を得た後に記録を開く挙動によりアクセスは14件残った。最小権限を手順の順序の問題として捉える視点が新しい。出典： arXiv</p>",
+    "timestamp": 1798675200000,
+    "title": "When Agents Make Sensitive Access Necessary: Credit Assignment for Least-Privilege Tool Use",
+    "titleJa": "エージェントが機密アクセスを必要にしてしまうとき——最小権限ツール利用のための信用割当",
+    "url": "http://arxiv.org/abs/2612.50914v1"
+  },
+  {
+    "authors": [
+      "Shm Garanganao Almeda",
+      "Tiffany Wang",
+      "Nicholas Jennings",
+      "Hongwei Zhou",
+      "Yuqian Sun",
+      "Melissa Roemmele",
+      "Isabel Li",
+      "John Joon Young Chung",
+      "Yi Wang",
+      "Max Kreminski"
+    ],
+    "categories": [
+      "cs.HC",
+      "cs.CL"
+    ],
+    "field": "言語モデル・自然言語処理",
+    "genre": "LLM / NLP",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-31",
+    "source": "arXiv",
+    "summaryHtml": "<p>LLM駆動エージェントをソフトウェアに組み込むと柔軟性は高まるが、開かれた人間とエージェントの相互作用で可能になる無数の軌跡は、インタラクション設計者にとって予測も制約も難しい。著者らは、LLM駆動のインタラクティブ物語を遊び、著作するためのプラットフォームDramamancerの研究を通じて、LLMが媒介する開放性と、設計者がそれを管理するために生み出す戦略を調べる。</p><p>分析対象は、8か月の公開運用の痕跡とテーマ、および開発チームの3名を含む7名の著者との2か月の当事者としての関わりである。人間が書きLLMが届ける物語の解釈的不確実性と、著者らが編み出す管理戦略——不確実性を回避するために決定論的ツールを使うこと、そして制御しようとする対象のスタイル・範囲・抽象度をずらすこと——が特徴づけられる。</p><p>議論はインタラクティブ物語を超えたLLM媒介インタラクション設計へ広がり、将来のシステムが設計者のエージェント挙動の理解と、開かれた相互作用を舵取りする境界の著作をどう支援できるかへの示唆が示される。生成AIを部品として組み込む設計論として読める研究である。出典： arXiv</p>",
+    "timestamp": 1798675200000,
+    "title": "Whose Line Is It Anyway? LLM-Mediated Interaction Design in Dramamancer",
+    "titleJa": "その台詞は誰のものか——DramamancerにおけるLLM媒介インタラクション設計",
+    "url": "http://arxiv.org/abs/2612.50896v1"
+  },
+  {
+    "authors": [
       "E.B. Podnebesnaya"
     ],
     "categories": [],
@@ -1656,94 +1752,5 @@
     "title": "InvariKV: A Fast, Bit-Reproducible Inference System for Long Reasoning Chains",
     "titleJa": "InvariKV：長い推論連鎖のための高速でビット再現可能な推論システム",
     "url": "http://arxiv.org/abs/2612.48839v1"
-  },
-  {
-    "authors": [
-      "Viet Vu",
-      "Lihua Lei",
-      "Zhenyu Zhao",
-      "Xiaoman Luo",
-      "Sui Huang"
-    ],
-    "categories": [
-      "LLM / NLP"
-    ],
-    "field": "LLMジャッジ・ルーティング・安全性検出",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-30",
-    "source": "arXiv",
-    "summaryHtml": "<p>ルーティングはLLM-as-a-judge研究において重要である。比較優位の異なるモデルを費用対効果よく組み合わせられるからである。実務では、こうしたルーターの性能は適合率、再現率、F1スコアといった解釈可能な分類指標で測られることが多い。しかし既存手法は通常、平均的な代理品質の形の目的を最適化しており、それが運用時の指標と一致するとは限らない。</p><p>本論文は、ユーザーが指定した分類指標を直接最適化する予算配慮型フレームワーク「ReCal-Route」を開発する。準線形表現を用いてルーティングを、攪乱パラメータを伴う混合整数線形計画として定式化する。さらに、返ってきた予測を使って追加のモデル呼び出しなしに判定を改善する、呼び出し後再較正を導入する。理論的保証として、確率とカットオフ推定誤差の観点からリグレット限界を導出する。</p><p>手法をテック企業における実世界の安全違反検出問題に適用したところ、ReCal-RouteはF1で競合手法を上回った。運用指標そのものを最適化対象に据え、予算制約と再較正を組み込む点が、LLMジャッジの実務導入における要点である。出典： arXiv</p>",
-    "timestamp": 1798588800000,
-    "title": "Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget",
-    "titleJa": "LLMジャッジのための再較正ルーティング：予算内で分類指標を最適化する",
-    "url": "http://arxiv.org/abs/2612.49041v1"
-  },
-  {
-    "authors": [
-      "Miles Williams",
-      "Rui Li",
-      "Young D. Kwon",
-      "Stylianos I. Venieris"
-    ],
-    "categories": [
-      "LLM / NLP"
-    ],
-    "field": "推論言語モデル・ループ化・蒸留",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-30",
-    "source": "arXiv",
-    "summaryHtml": "<p>ループ化は言語モデルをパラメータ効率よくスケールする手法であり、潜在空間で一連の層を繰り返し適用することで、モデルサイズを増やさず計算深度を拡張できる。しかし従来研究は、ループ型言語モデルをゼロから訓練するか、事前訓練済みベースモデルを適応させることに主眼があり、前者は膨大な計算資源を要し、後者は事後訓練済みモデルの性能に届かなかった。</p><p>本研究は、既存の言語モデルをループ型モデルへ変換する新しい手法「Reprise」を提示する。著者らの知る限り、既存の事後訓練済み推論言語モデルをループ型へ適応させ、挑戦的な推論課題で元のモデルを上回る最初の手法である。Repriseは、既存モデル内でループ化を可能にするアーキテクチャ機構「Loop Residual Injection」と、自身の推論トレースに対する蒸留でモデルを適応させる訓練法「Initial-policy Distillation」から構成される。</p><p>多様な推論ベンチマーク群において、本手法はQwen3-0.6Bに対して平均精度を10.5ポイント、Qwen3-1.7Bに対して5.0ポイント改善した。事後訓練で得た推論能力を保持したまま、ループ化による計算深度の拡張を後付けできる点が意義である。出典： arXiv</p>",
-    "timestamp": 1798588800000,
-    "title": "Reprise: Adapting Post-Trained Reasoning Language Models for Looping",
-    "titleJa": "Reprise：事後訓練済み推論言語モデルをループ化へ適応させる",
-    "url": "http://arxiv.org/abs/2612.48999v1"
-  },
-  {
-    "authors": [
-      "Hongcheng Gao",
-      "Zelin Zheng",
-      "Alex Zhou",
-      "Jay Zhu",
-      "Shijia Ge",
-      "Yazhe Wang",
-      "Xiping Li",
-      "Jianshu Zeng",
-      "Di Wu",
-      "Lingyu He",
-      "Sihang Wu",
-      "Xiao He"
-    ],
-    "categories": [],
-    "field": "画像・マルチモーダル",
-    "genre": "Vision / Multimodal",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-30",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "<p>マルチモーダル大規模言語モデル（MLLM）の物理的理解を強める従来手法は、物理に関する質問応答の学習と、エージェントによるロボット学習の二系統に分かれてきた。前者は規模を拡大しやすいが物理的相互作用を欠き、後者は相互作用できる一方で、監督信号が特定の身体・場面・課題に結びつき、汎化と拡張性が限られる。本研究はこの隔たりを埋めるため、動画から対話可能な3次元物体を実行可能なシミュレーションプログラムとして再構成させる「Code as Generator」という枠組みを提案する。</p><p>生成したプログラムを物理エンジンで実行すれば、実現可能性、外観、動力学を検証でき、物理空間や実物体が相互作用の下でどう振る舞うかについての理解が強まる。この方法は3次元アセットだけで拡張でき、人手ラベル、参照コード、ロボットの軌跡を必要としない。著者らは1,309カテゴリ・6,311個の対話可能物体からなるVisionCoder-Simを構築し、視覚エンコーダとプロジェクタを凍結したまま、Qwen4-35B-A3Bから自己ブートストラップ型の教師あり微調整とエージェント強化学習でVisionCoderを訓練した。</p><p>単一物体の再構成だけで訓練したにもかかわらず、未見の三領域へゼロショットで転移した。3DHarnessBenchではChamfer距離が37%減少しSigLIP2は0.922に達し、VSI-BenchとMMSI-Benchの空間質問応答はそれぞれ3.4ポイントと2.5ポイント向上した。RoboTwin 2.0、RoboDojo、RoboCasa365のロボット操作も最大5.2ポイント改善し、推論トークンは最大43%減った。訓練段階と報酬のアブレーションにより、物理に根ざした相互作用が拡張可能な物理的理解を駆動することが確認されたという。出典： Hugging Face Papers</p>",
-    "timestamp": 1798588800000,
-    "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
-    "titleJa": "VisionCoder：世界を実行可能コードとして再構成し、物理的理解を強化する",
-    "url": "https://arxiv.org/abs/2612.48731"
-  },
-  {
-    "authors": [
-      "Kishan Panaganti",
-      "Zixun Huang",
-      "Haitao Mi",
-      "Leowei Liang"
-    ],
-    "categories": [],
-    "field": "エージェント・ロボティクス",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-30",
-    "source": "Hugging Face Papers",
-    "summaryHtml": "<p>複数ターンの推論エージェントは、課題を完了するために情報収集と行動実行を調整しなければならない。自らの相互作用から学ぶには、方策の行動と環境の観測が混在する長い履歴を通じて、エピソード単位のフィードバックを保つ必要がある。本研究は成果に基づく自己改善のために、Multi-Turn FlowBalanceとMulti-Turn FlowRLを導入する。両手法とも方策の行動だけを凍結した参照モデルに対して評価し、同一課題の完全なエピソードから目標を構成して、固定したグループオフセットと行動トークンの重みを通じて訓練区間へ運ぶ。</p><p>FlowRLは終端の成果だけを用い、FlowBalanceは各更新の間固定されるガイダンスを加える。固定した動力学と終端スコアを持つ有限の相互作用木については、理想的な成果のみの目標に対する正確な改善恒等式を証明し、残差ガイダンスの不整合に対して成果の劣化が二次的に抑えられることを示し、エピソード分割の影響も定量化した。これにより、長い履歴を区切って訓練しても成果信号がどう伝わるかを理論的に把握できる。</p><p>ALFWorldとAppWorldの8つのモデル・環境設定では、訓練予算を揃えた比較のすべてでフローの手法が首位となった。FlowRLはGRPOに対してALFWorldで最大4.69ポイント、AppWorldで最大5.91ポイント課題成功率を改善し、FlowBalanceも競合ベースラインが崩壊するAppWorld設定でGRPOを上回った。行動分析では状態への再訪が減り、ベースラインが未完に終わったワークフローを完了し、相互作用コストも下がった。出典： Hugging Face Papers</p>",
-    "timestamp": 1798588800000,
-    "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
-    "titleJa": "Multi-Turn FlowBalance：対話エージェントが自らの成果から学ぶ自己改善",
-    "url": "https://arxiv.org/abs/2612.48151"
   }
 ]
