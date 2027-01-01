@@ -197,6 +197,53 @@
   },
   {
     "authors": [
+      "Xianyue Peng",
+      "Shenyang Chen",
+      "Michael Zhang"
+    ],
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "field": "エージェント・ロボティクス",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-31",
+    "source": "arXiv",
+    "summaryHtml": "<p>自動運転車は事故や工事区間、一時的な交通規制といった交通障害で停止することがある。大規模言語モデル（LLM）はこうした障害を解釈して回復戦略を提案できるが、従来のLLMエージェントは場面の変化に応じて解釈を見直すたびにモデルを再び呼び出す必要があった。本研究は、解釈と監視を分離する仮説―証拠―決定（HED）ハーネスを提案する。</p><p>LLMは場面についての仮説を提示し、それを支持・反証する観測を明示し、各候補決定を前提とする仮説に結びつける。ハーネスは回復過程を通じて仮説を継続的に評価し、前提仮説が反証されれば決定を更新し、新たな解釈が必要な場合にのみLLMを再び呼び出す。交通障害の閉ループシミュレーションでは、HEDは50試行中44試行を完了したのに対し、同じモデルを用いるReActエージェントは38試行にとどまり、モデル呼び出しは2倍以上必要だった。</p><p>解釈を言語モデルに、反証の監視を決定的なランタイムに分担させる設計は、エージェントの推論を「仮説とその反証条件」として外在化する点で、検証可能性とコストの両面に利点を持つ。実車環境や多様な障害への一般化は今後の課題である。出典： arXiv</p>",
+    "timestamp": 1798675200000,
+    "title": "Reasoning in Motion: A Hypothesis-Evidence-Decision Harness for LLM-Guided Recovery from Driving Disruptions",
+    "titleJa": "走行中の推論：交通障害からのLLM誘導回復のための仮説―証拠―決定ハーネス",
+    "url": "http://arxiv.org/abs/2612.49521v1"
+  },
+  {
+    "authors": [
+      "Wangqian Miao",
+      "Mu-Yang Chen",
+      "Kaifa Luo",
+      "Yiyang Jiang",
+      "Hyeonhu Bae",
+      "Yufei Zhao",
+      "Chao-Xing Liu",
+      "Binghai Yan"
+    ],
+    "categories": [
+      "cond-mat.str-el",
+      "cs.AI"
+    ],
+    "field": "エージェント・ロボティクス",
+    "genre": "Agents / Robotics",
+    "monthKey": "2026-12",
+    "publishedAt": "2026-12-31",
+    "source": "arXiv",
+    "summaryHtml": "<p>競合する電子相の系統的研究では、多様な多体ハミルトニアンにわたって数値実装を適応・検証する必要がある。LLMエージェントはこの作業の自動化に有望だが、計算が完了して収束しても、間違った物理問題を解いている可能性がある。本研究は、コーディングエージェントが書かれた仕様とテスト済み数値ルーチンに基づいて作業し、ランタイムフックが物理的・数値的チェックを強制して結果の記録を独立レビュー用に残す枠組みSMARTを導入する。</p><p>テストケースとして、低次元物質の自己無撞着ハートリー―フォック計算を4つの数値表現で実装し、7つのLLMを7つのベンチマーク問題で評価した。固定パラメータの6問題に対する900回の試行では、SMARTはタスク成功率を76%から94%へ、機械検証可能な記録が保持される割合を28%から93%へ高めた。さらに50のモアレ物質・5,884パラメータ点にわたるハートリー―フォック計算の自動化により、3.5度で積層されたAB積層ツイストSnSe2における孤立したほぼ平坦なチャーンバンドと理想に近い量子幾何を同定した。</p><p>科学計算エージェントに仕様・テスト・実行時検証・記録を組み込む設計は、「動くが間違っている」計算を防ぐ検証可能性の基盤として、材料探索の自動化を支える。出典： arXiv</p>",
+    "timestamp": 1798675200000,
+    "title": "SMART: Verifiable LLM-Agent Calculations for Interacting Electrons in Low-Dimensional Materials",
+    "titleJa": "SMART：低次元物質の相互作用電子に対する検証可能なLLMエージェント計算",
+    "url": "http://arxiv.org/abs/2612.49673v1"
+  },
+  {
+    "authors": [
       "E.B. Podnebesnaya"
     ],
     "categories": [],
@@ -1710,49 +1757,5 @@
     "title": "GGUFlash: An Inference Engine for Fast, Lossless Speculative Decoding of Quantized GGUF LLMs",
     "titleJa": "GGUFlash：量子化GGUF LLMの高速で無損失な投機的デコーディング推論エンジン",
     "url": "https://arxiv.org/abs/2612.48743v1"
-  },
-  {
-    "authors": [
-      "Shuxin Zhuang",
-      "Wenpeng Zhang",
-      "Changyi Ma",
-      "Runsheng Yu"
-    ],
-    "categories": [
-      "cs.CL",
-      "cs.SD"
-    ],
-    "field": "言語モデル・自然言語処理",
-    "genre": "LLM / NLP",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-30",
-    "source": "arXiv",
-    "summaryHtml": "<p>全二重の音声対話モデルは自然でリアルタイムな対話を可能にするが、複雑な推論タスクでは依然として苦戦する。ループ型言語モデルは、共有層で計算を繰り返すことで潜在推論を深める有望な方法だが、リアルタイム音声対話へ適用すると大きな遅延が生じる。本研究は、追加ループの遅延コストが聞く側と話す側で非対称であることに注目する。入力音声の埋め込みはチャンク内で並列処理できるが、自己回帰デコーディングは生成トークンごとに全ループのコストを負う。かといって話す側のループ深度を単に減らすと、推論精度が深刻に失われる。</p><p>提案するDuplexLoopは、聞く側では深い反復推論を保ちながら自己回帰デコーディングを加速する非対称ループ折り畳みフレームワークである。Fold-LoRAにより複数ループの計算をより少ない発話パスへ圧縮しつつ深い音声キー・バリュー状態を再利用し、融合リプレイによりターン間で全深度の対話履歴を復元する。</p><p>1.4Bと2.6Bのバックボーンで、1ループおよび2ループの折り畳みはトークンあたりデコーディングをそれぞれ約4倍と約2倍に加速し、ターン交代の振る舞いは本来の4ループ推論に近いまま保たれた。1ループ折り畳みは最初の音声までの時間を半分以下にし、領域内推論精度を4ループ推論の4.4ポイント以内に保ち、2ループ折り畳みでは差が0.4ポイント以内に縮まった。厳しい遅延予算下では、1ループ折り畳みがSpoken GSM8Kで4ループ推論を上回る場合もあった。出典： arXiv</p>",
-    "timestamp": 1798588800000,
-    "title": "Listen Deep, Speak Fast: Folding Looped Language Models for Full-Duplex Spoken Dialogue",
-    "titleJa": "深く聞き、速く話す：全二重音声対話のためのループ型言語モデルの折り畳み",
-    "url": "https://arxiv.org/abs/2612.48807v1"
-  },
-  {
-    "authors": [
-      "Song Fei",
-      "Tian Ye",
-      "Sicheng Yang",
-      "Wenxue Li",
-      "Lei Zhu"
-    ],
-    "categories": [
-      "cs.CV"
-    ],
-    "field": "エージェント・ロボティクス",
-    "genre": "Agents / Robotics",
-    "monthKey": "2026-12",
-    "publishedAt": "2026-12-30",
-    "source": "arXiv",
-    "summaryHtml": "<p>現実の写真では複数の劣化が相互作用し、修復品質は操作の順序に敏感である。多くの修復エージェントは言語モデルや視覚言語モデルによる計画と候補ツールの試行に頼るため、推論遅延が大きい。本研究はRestoreJevを提案し、エージェント型画像修復をJevのSystem Oneパラダイム下の逐次意思決定として再定式化した。</p><p>現在の画像と目標が与えられると、RestoreJevは8種類の劣化にわたる23のツールと停止の選択肢に対する確率分布を1回の順伝播で予測する。ツールの寄与は後続操作と修復目標に依存するため、忠実度・知覚品質・両者のバランスで評価したオフライン軌跡から目標条件付き教師信号を導出した。各状態では、そのツールを次に適用する最高得点の軌跡でツールを評価し、追加利得が小さい場合は停止を favor する目標とした。</p><p>MiO100の3つの劣化グループすべてで、バランスモードでは最低のLPIPS、知覚モードでは3つの無参照指標すべてで最高得点を達成した。モデルを事前ロードした場合、バランス版は4KAgent比約60倍、AgenticIR比約15倍の高速化を実現した。出典： arXiv</p>",
-    "timestamp": 1798588800000,
-    "title": "RestoreJev: Learning Agentic Image Restoration with System One Decisions",
-    "titleJa": "RestoreJev：System Oneの判断で学ぶエージェント型画像修復",
-    "url": "https://arxiv.org/abs/2612.49100"
   }
 ]
