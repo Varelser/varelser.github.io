@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cinema News アーカイブ 2027年1月 | VARELSER</title>
+  <meta name="description" content="国内外の最新映画ニュースを日本語要約し、日付・カテゴリ・地域・種別で整理した一覧です。" />
+<link rel="canonical" href="https://varelser.com/cinema-news.html" />
+    <meta property="og:title" content="Cinema News（映画ニュース）| VARELSER" />
+    <meta property="og:description" content="国内外の最新映画ニュースを日本語要約し、日付・カテゴリ・地域・種別で整理した一覧です。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://varelser.com/cinema-news.html" />
+<meta property="og:image" content="https://varelser.com/img/emblem.png" />
+    <meta name="twitter:card" content="summary" />
+    <link rel="alternate" type="application/rss+xml" title="Cinema News RSS" href="cinema-feed.xml" />
+  <style>
+    :root{
+      --bg:#fff;
+      --fg:#111;
+      --muted:rgba(0,0,0,.55);
+      --border:#e8e8e8;
+      --accent:#0056b3;
+      --card-bg:#fafafa;
+      --chip:#f3f3f3;
+    }
+    *{box-sizing:border-box;}
+    body{margin:0;background:var(--bg);color:var(--fg);font-family:ui-sans-serif,system-ui,-apple-system,"Hiragino Kaku Gothic ProN","Noto Sans JP","Segoe UI",sans-serif;line-height:1.8;font-size:16px;}
+    .container{max-width:980px;margin:0 auto;padding:48px 24px 72px;}
+    .back-link{display:inline-block;margin-bottom:32px;color:var(--muted);text-decoration:none;font-size:14px;}
+    .back-link:hover{color:var(--fg);}
+    .page-title{font-size:24px;font-weight:700;margin:0 0 8px;letter-spacing:.02em;}
+    .page-desc{color:var(--muted);font-size:13px;margin:0 0 24px;}
+    .page-desc a{color:var(--accent);}
+    .filter-panel{background:var(--bg);padding:16px 0 18px;margin:0 0 28px;border-bottom:1px solid var(--border);}
+    .filter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+    .filter-item{display:flex;flex-direction:column;gap:6px;}
+    .filter-item label{font-size:12px;color:var(--muted);}
+    .filter-item input,.filter-item select{width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--fg);font-size:14px;}
+    .toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;flex-wrap:wrap;}
+    .count{font-size:13px;color:var(--muted);}
+    .reset-btn{appearance:none;border:1px solid var(--border);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;color:var(--fg);}
+    .articles{margin-top:28px;}
+    article{margin-bottom:32px;padding:24px;border:1px solid var(--border);border-radius:16px;background:var(--bg);}
+    .meta{font-size:12px;color:var(--muted);margin:0 0 10px;letter-spacing:.02em;}
+    .article-title{font-size:20px;font-weight:700;margin:0 0 14px;line-height:1.5;letter-spacing:.01em;}
+    .taxonomy{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;}
+    .chip{display:inline-flex;align-items:center;border:1px solid var(--border);background:var(--chip);border-radius:999px;padding:4px 10px;font-size:12px;line-height:1.4;color:#333;}
+    .summary{font-size:15px;color:#222;line-height:1.9;margin-bottom:18px;white-space:normal;}
+    .summary-rest[hidden]{display:none;}
+    .summary-toggle{appearance:none;border:1px solid var(--border);background:var(--bg);border-radius:999px;padding:7px 14px;font-size:13px;cursor:pointer;color:var(--accent);margin:0 0 18px;}
+    .summary-toggle:hover{text-decoration:underline;}
+    .source-box{background:var(--card-bg);border:1px solid var(--border);border-radius:10px;padding:14px 16px;font-size:13px;color:#555;line-height:1.7;}
+    .source-box strong{color:var(--fg);display:block;margin-bottom:4px;}
+    .source-box a{color:var(--accent);word-break:break-all;}
+    .empty{display:none;border:1px dashed var(--border);border-radius:16px;padding:28px 20px;color:var(--muted);text-align:center;}
+    .pager{display:flex;gap:12px;align-items:center;justify-content:center;margin:26px 0 4px;flex-wrap:wrap;font-size:13px;color:var(--muted);}
+    .pager button{appearance:none;border:1px solid var(--border);background:var(--bg);border-radius:999px;padding:8px 14px;font-size:13px;cursor:pointer;color:var(--fg);}
+    .pager button:disabled{opacity:.4;cursor:default;}
+    .pager select{width:auto;padding:6px 10px;border:1px solid var(--border);border-radius:10px;background:var(--bg);color:var(--fg);font-size:13px;}
+    .archive-links{margin-top:28px;border-top:1px solid var(--border);padding-top:18px;}
+    .archive-links h2{font-size:16px;margin:0 0 10px;color:var(--fg);}
+    .archive-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);}
+    .archive-list a{color:var(--accent);text-decoration:none;}
+    .archive-list a:hover{text-decoration:underline;}
+    @media (max-width: 860px){.filter-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+    @media (max-width: 640px){.container{padding:32px 16px 56px;}.filter-grid{grid-template-columns:1fr;}.article-title{font-size:18px;}article{padding:18px;}}
+      </style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1155410682712798" crossorigin="anonymous"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c0413bd193ab4c8c80adac07e8027864"}'></script><!-- End Cloudflare Web Analytics -->
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zce7ueghhb");
+</script>
+</head>
+<body>
+  <div class="container">
+    <a href="/" class="back-link">← ホームに戻る</a>
+    <p class="page-title">最新の映画ニュース</p>
+    <p class="page-desc">国内外の映画メディアや映画祭・批評サイトから、新作映画の公開・配信情報、レビュー、監督・俳優のインタビュー、映画祭の話題をAIで日本語要約し、日付・カテゴリ・種別・配信元で整理しています。情報源は映画.com、シネマトゥデイ、Real Sound 映画部、FILMAGA、MOVIE Collection、IndieWire、Variety Film、Deadline Film、The Guardian Film、RogerEbert.com、MUBI Notebook、Cartoon Brew など国内・海外の媒体です。</p>
+    <p class="page-desc"><a href="cinema-search.html">全件検索（全ストックから探す）</a> ・ <a href="cinema-feed.xml">RSSフィード</a></p>
+    <section class="filter-panel">
+      <div class="filter-grid">
+        <div class="filter-item"><label for="searchInput">検索</label><input id="searchInput" type="search" placeholder="タイトル・要約・タグで検索" /></div>
+        <div class="filter-item"><label for="monthFilter">月</label><select id="monthFilter"><option value="">すべて</option><option value="2027-01">2027-01</option><option value="2026-12">2026-12</option><option value="2026-11">2026-11</option></select></div>
+        <div class="filter-item"><label for="categoryFilter">カテゴリ</label><select id="categoryFilter"><option value="">すべて</option><option value="SF・ファンタジー">SF・ファンタジー</option><option value="その他">その他</option><option value="アクション">アクション</option><option value="アニメ">アニメ</option><option value="コメディ">コメディ</option><option value="ドキュメンタリー">ドキュメンタリー</option><option value="ドラマ">ドラマ</option><option value="ホラー・スリラー">ホラー・スリラー</option></select></div>
+        <div class="filter-item"><label for="sourceFilter">配信元</label><select id="sourceFilter"><option value="">すべて</option><option value="Animation Magazine">Animation Magazine</option><option value="Bright Wall/Dark Room">Bright Wall/Dark Room</option><option value="CINEMA Life!">CINEMA Life!</option><option value="CINRA">CINRA</option><option value="Cartoon Brew">Cartoon Brew</option><option value="Cinema Escapist">Cinema Escapist</option><option value="Collider">Collider</option><option value="Deadline Film">Deadline Film</option><option value="Dread Central">Dread Central</option><option value="EasternKicks">EasternKicks</option><option value="FILMAGA">FILMAGA</option><option value="Fan&#x27;s Voice">Fan&#x27;s Voice</option><option value="Fangoria">Fangoria</option><option value="Far Out Magazine">Far Out Magazine</option><option value="Film Inquiry">Film Inquiry</option><option value="Film Obsessive">Film Obsessive</option><option value="FirstShowing.net">FirstShowing.net</option><option value="HeyUGuys">HeyUGuys</option><option value="High on Films">High on Films</option><option value="In Review Online">In Review Online</option><option value="IndieWire">IndieWire</option><option value="Ioncinema">Ioncinema</option><option value="JoBlo">JoBlo</option><option value="MOVIE Collection">MOVIE Collection</option><option value="MUBI Notebook">MUBI Notebook</option><option value="MovieWeb">MovieWeb</option><option value="Next Best Picture">Next Best Picture</option><option value="No Film School">No Film School</option><option value="POV Magazine">POV Magazine</option><option value="Real Sound 映画部">Real Sound 映画部</option><option value="RogerEbert.com">RogerEbert.com</option><option value="Rue Morgue">Rue Morgue</option><option value="Screen Rant">Screen Rant</option><option value="Slant Magazine">Slant Magazine</option><option value="SlashFilm">SlashFilm</option><option value="Taste of Cinema">Taste of Cinema</option><option value="The Film Stage">The Film Stage</option><option value="The Guardian Film">The Guardian Film</option><option value="The Hollywood Reporter">The Hollywood Reporter</option><option value="The Playlist">The Playlist</option><option value="Variety Film">Variety Film</option><option value="Windows on Worlds">Windows on Worlds</option><option value="シネマトゥデイ">シネマトゥデイ</option><option value="映画.com">映画.com</option></select></div>
+        <div class="filter-item"><label for="kindFilter">種別</label><select id="kindFilter"><option value="">すべて</option><option value="インタビュー">インタビュー</option><option value="ニュース">ニュース</option><option value="レビュー">レビュー</option><option value="公開・配信情報">公開・配信情報</option><option value="映画祭・イベント">映画祭・イベント</option><option value="特集">特集</option></select></div>
+        <div class="filter-item"><label for="regionFilter">地域</label><select id="regionFilter"><option value="">すべて</option><option value="国内">国内</option><option value="海外">海外</option></select></div>
+      </div>
+      <div class="toolbar">
+        <div class="count"><span id="visibleCount">0</span>件表示 / 全3件</div>
+        <button type="button" class="reset-btn" id="resetFilters">絞り込みを解除</button>
+      </div>
+    </section>
+    <div id="emptyState" class="empty">該当する記事がありません。</div>
+    <section class="articles" id="articlesList">
+<!-- ARTICLES_START -->
+<article
+  data-id="bc782f696882ca1215d7d6e52e66e53d"
+  data-date="2027-01-01"
+  data-month="2027-01"
+  data-categories="ドラマ||コメディ"
+  data-region="海外"
+  data-source="Collider"
+  data-kind="特集"
+  data-search="1970年代を定義したミュージカル映画6本――『キャバレー』から『ロッキー・ホラー・ショー』まで 6 Elite Musical Movies That Defined the 1970s, Ranked Colliderが、1970年代を定義したミュージカル映画6本をランキング形式で紹介した。対象は『キャバレー』から『ロッキー・ホラー・ピクチャー・ショー』までと幅広く、同年代のミュージカル映画が観客を熱狂させた時代を振り返る内容になっている。 1970年代は、古典的なミュージカルの形式が揺らぎながらも、個性的な作品が次々と生まれた時期である。記事はその中から時代を象徴する6本を選び、順位付けして紹介しており、ミュージカル映画の変遷をたどる入口として楽しめる特集である。 Collider ドラマ コメディ 海外 特集">
+  <p class="meta">Collider　2027-01-01 09:21</p>
+  <h2 class="article-title">1970年代を定義したミュージカル映画6本――『キャバレー』から『ロッキー・ホラー・ショー』まで</h2>
+  <div class="taxonomy"><span class="chip">カテゴリ: ドラマ</span><span class="chip">カテゴリ: コメディ</span><span class="chip">地域: 海外</span><span class="chip">種別: 特集</span></div>
+  <div class="summary">Colliderが、1970年代を定義したミュージカル映画6本をランキング形式で紹介した。対象は『キャバレー』から『ロッキー・ホラー・ピクチャー・ショー』までと幅広く、同年代のミュージカル映画が観客を熱狂させた時代を振り返る内容になっている。<span class="summary-rest" hidden><br><br>1970年代は、古典的なミュージカルの形式が揺らぎながらも、個性的な作品が次々と生まれた時期である。記事はその中から時代を象徴する6本を選び、順位付けして紹介しており、ミュージカル映画の変遷をたどる入口として楽しめる特集である。</span></div>
+  <button type="button" class="summary-toggle" aria-expanded="false">続きを読む</button>
+  <div class="source-box">
+    <strong>ソース・引用元</strong>
+    配信元：Collider<br>
+    原題：6 Elite Musical Movies That Defined the 1970s, Ranked<br>
+    原文URL：<a href="https://collider.com/musical-movies-defined-the-1970s-ranked/" target="_blank" rel="noopener">https://collider.com/musical-movies-defined-the-1970s-ranked/</a>
+  </div>
+</article>
+<article
+  data-id="8acfc70ba1d5a40bff0ba064c4768e03"
+  data-date="2027-01-01"
+  data-month="2027-01"
+  data-categories="アクション||SF・ファンタジー"
+  data-region="海外"
+  data-source="Screen Rant"
+  data-kind="特集"
+  data-search="『スパイダーマン：ブランド・ニュー・デイ』のマーベル・ヴィラン10人を脅威度でランキング All 10 Marvel Villains In Spider-Man: Brand New Day, Ranked By Threat Level 『スパイダーマン：ブランド・ニュー・デイ』には、トム・ホランド演じるスパイダーマンが最新のMCUでの冒険で立ち向かうヴィランや敵対者が複数登場する。Screen Rantはその全10人を、脅威の大きさという観点から順位付けした。 単なる登場人物紹介ではなく「どれだけ危険か」で比べる形式のため、作品の対立構造を俯瞰する特集となっている。個々のヴィランの位置づけを振り返る読み物としてまとめられている。 Screen Rant アクション SF・ファンタジー 海外 特集">
+  <p class="meta">Screen Rant　2027-01-01 09:15</p>
+  <h2 class="article-title">『スパイダーマン：ブランド・ニュー・デイ』のマーベル・ヴィラン10人を脅威度でランキング</h2>
+  <div class="taxonomy"><span class="chip">カテゴリ: アクション</span><span class="chip">カテゴリ: SF・ファンタジー</span><span class="chip">地域: 海外</span><span class="chip">種別: 特集</span></div>
+  <div class="summary">『スパイダーマン：ブランド・ニュー・デイ』には、トム・ホランド演じるスパイダーマンが最新のMCUでの冒険で立ち向かうヴィランや敵対者が複数登場する。Screen Rantはその全10人を、脅威の大きさという観点から順位付けした。<span class="summary-rest" hidden><br><br>単なる登場人物紹介ではなく「どれだけ危険か」で比べる形式のため、作品の対立構造を俯瞰する特集となっている。個々のヴィランの位置づけを振り返る読み物としてまとめられている。</span></div>
+  <button type="button" class="summary-toggle" aria-expanded="false">続きを読む</button>
+  <div class="source-box">
+    <strong>ソース・引用元</strong>
+    配信元：Screen Rant<br>
+    原題：All 10 Marvel Villains In Spider-Man: Brand New Day, Ranked By Threat Level<br>
+    原文URL：<a href="https://screenrant.com/spiderman-brand-new-day-marvel-villains-ranked-threat/" target="_blank" rel="noopener">https://screenrant.com/spiderman-brand-new-day-marvel-villains-ranked-threat/</a>
+  </div>
+</article>
+<article
+  data-id="9d3c8deb90f063c9391a69d5a81ba33e"
+  data-date="2027-01-01"
+  data-month="2027-01"
+  data-categories="SF・ファンタジー||アクション"
+  data-region="海外"
+  data-source="Collider"
+  data-kind="ニュース"
+  data-search="『ファンタスティック・フォー』の世界へ再び　古典的ヴィランを迎えるスピンオフが『アベンジャーズ：シークレット・ウォーズ』前に登場へ The Fantastic Four Officially Return Ahead of ‘Avengers: Secret Wars’ マーベルが『ファンタスティック・フォー：ファースト・ステップ』の世界へ戻る新たなスピンオフを用意していることが報じられた。新作には古典的なヴィラン4人が登場するという。 このスピンオフは『アベンジャーズ：シークレット・ウォーズ』より前に位置づけられる。大型クロスオーバーへ向けた布石として、ファンタスティック・フォー側の物語がさらに広がる形になる。 Collider SF・ファンタジー アクション 海外 ニュース">
+  <p class="meta">Collider　2027-01-01 09:00</p>
+  <h2 class="article-title">『ファンタスティック・フォー』の世界へ再び　古典的ヴィランを迎えるスピンオフが『アベンジャーズ：シークレット・ウォーズ』前に登場へ</h2>
+  <div class="taxonomy"><span class="chip">カテゴリ: SF・ファンタジー</span><span class="chip">カテゴリ: アクション</span><span class="chip">地域: 海外</span><span class="chip">種別: ニュース</span></div>
+  <div class="summary">マーベルが『ファンタスティック・フォー：ファースト・ステップ』の世界へ戻る新たなスピンオフを用意していることが報じられた。新作には古典的なヴィラン4人が登場するという。<span class="summary-rest" hidden><br><br>このスピンオフは『アベンジャーズ：シークレット・ウォーズ』より前に位置づけられる。大型クロスオーバーへ向けた布石として、ファンタスティック・フォー側の物語がさらに広がる形になる。</span></div>
+  <button type="button" class="summary-toggle" aria-expanded="false">続きを読む</button>
+  <div class="source-box">
+    <strong>ソース・引用元</strong>
+    配信元：Collider<br>
+    原題：The Fantastic Four Officially Return Ahead of ‘Avengers: Secret Wars’<br>
+    原文URL：<a href="https://collider.com/fantastic-four-first-steps-spin-off-the-wizard-release-date/" target="_blank" rel="noopener">https://collider.com/fantastic-four-first-steps-spin-off-the-wizard-release-date/</a>
+  </div>
+</article>
+<!-- ARTICLES_END -->
+    </section>
+    <nav class="pager" aria-label="ページ送り">
+      <label>1ページ <select id="pageSize"><option value="10">10件</option><option value="20" selected>20件</option><option value="50">50件</option><option value="0">すべて</option></select></label>
+      <button type="button" id="prevPage">前へ</button>
+      <span id="pageInfo"></span>
+      <button type="button" id="nextPage">次へ</button>
+    </nav>
+    <!-- CINEMA_ARCHIVE_LINKS_START -->
+    <section class="archive-links">
+      <h2>過去のアーカイブ（月別）</h2>
+      <p>アーカイブ一覧は<a href="cinema-news.html">本体ページ</a>にあります。</p>
+    </section>
+    <!-- CINEMA_ARCHIVE_LINKS_END -->
+  </div>
+  <script>
+    (function(){
+      const els = {
+        search: document.getElementById("searchInput"),
+        month: document.getElementById("monthFilter"),
+        genre: document.getElementById("categoryFilter"),
+        source: document.getElementById("sourceFilter"),
+        kind: document.getElementById("kindFilter"),
+        region: document.getElementById("regionFilter"),
+        reset: document.getElementById("resetFilters"),
+        count: document.getElementById("visibleCount"),
+        empty: document.getElementById("emptyState"),
+        pageSize: document.getElementById("pageSize"),
+        prev: document.getElementById("prevPage"),
+        next: document.getElementById("nextPage"),
+        info: document.getElementById("pageInfo")
+      };
+      const articles = Array.prototype.slice.call(document.querySelectorAll("article[data-id]"));
+      let page = 1;
+      function hasToken(csv, value){
+        if(!value) return true;
+        const arr = String(csv || "").split("||").filter(Boolean);
+        return arr.indexOf(value) !== -1;
+      }
+      function matches(article){
+        const q = String(els.search.value || "").trim().toLowerCase();
+        const haystack = String(article.getAttribute("data-search") || "").toLowerCase();
+        return (!q || haystack.indexOf(q) !== -1)
+          && (!els.month.value || article.getAttribute("data-month") === els.month.value)
+          && hasToken(article.getAttribute("data-categories"), els.genre.value)
+          && (!els.source.value || article.getAttribute("data-source") === els.source.value)
+          && (!els.kind.value || article.getAttribute("data-kind") === els.kind.value)
+          && (!els.region.value || article.getAttribute("data-region") === els.region.value);
+      }
+      function apply(resetPage){
+        if (resetPage) page = 1;
+        const matched = articles.filter(matches);
+        const per = parseInt(els.pageSize.value, 10) || 0;
+        const totalPages = per ? Math.max(1, Math.ceil(matched.length / per)) : 1;
+        if (page > totalPages) page = totalPages;
+        if (page < 1) page = 1;
+        const start = per ? (page - 1) * per : 0;
+        const end = per ? start + per : matched.length;
+        articles.forEach(function(article){
+          const idx = matched.indexOf(article);
+          article.style.display = (idx >= start && idx < end) ? "block" : "none";
+        });
+        els.count.textContent = String(matched.length);
+        els.empty.style.display = matched.length ? "none" : "block";
+        els.info.textContent = matched.length ? (page + " / " + totalPages + " ページ") : "";
+        els.prev.disabled = page <= 1;
+        els.next.disabled = page >= totalPages;
+      }
+      [els.search, els.month, els.genre, els.source, els.kind, els.region].forEach(function(el){
+        el.addEventListener("input", function(){ apply(true); });
+        el.addEventListener("change", function(){ apply(true); });
+      });
+      els.pageSize.addEventListener("change", function(){ apply(true); });
+      els.prev.addEventListener("click", function(){ page -= 1; apply(false); });
+      els.next.addEventListener("click", function(){ page += 1; apply(false); });
+      els.reset.addEventListener("click", function(){
+        els.search.value = ""; els.month.value = ""; els.genre.value = "";
+        els.source.value = ""; els.kind.value = ""; els.region.value = "";
+        apply(true);
+      });
+      apply(true);
+    })();
+  </script>
+  <script>
+    function summaryToggle(btn) {
+      var card = btn.closest ? btn.closest("article") : null;
+      var rest = card ? card.querySelector(".summary-rest") : null;
+      if (!rest) return;
+      if (rest.hasAttribute("hidden")) {
+        rest.removeAttribute("hidden");
+        btn.textContent = "閉じる";
+        btn.setAttribute("aria-expanded", "true");
+      } else {
+        rest.setAttribute("hidden", "");
+        btn.textContent = "続きを読む";
+        btn.setAttribute("aria-expanded", "false");
+      }
+    }
+    document.addEventListener("click", function (e) {
+      var t = e.target;
+      var btn = t && t.closest ? t.closest(".summary-toggle") : null;
+      if (btn) summaryToggle(btn);
+    });
+  </script>
+</body>
+</html>
